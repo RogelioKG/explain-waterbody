@@ -286,21 +286,44 @@ $$V_{\text{mir}} = V_{\text{main}}\,M_{\text{mir}}$$
 
 `OnBeginCamera` 取水面高度、傳進 `UpdateMirrorCamera`；攝影機在水面下時，鏡射攝影機反而在水面上，拍到的不是倒影，這時不畫，給一張黑色的圖。
 
-```csharp Assets/Water/Scripts/PlanarReflection.cs OnBeginCamera 改的部分
-float height = transform.position.y;
-if (cam.transform.position.y <= height)
-{
-    // 攝影機在水面下：鏡射攝影機會在水面上，畫出來的不是倒影。這一格不加倒影。
-    Shader.SetGlobalTexture(ReflectionTextureId, Texture2D.blackTexture);
-    return;
-}
+第一版的 `OnBeginCamera` 改兩處：跳過 Reflection、Preview 攝影機的 `return` 之後，加上取高度、檢查攝影機在不在水面下的幾行；`UpdateMirrorCamera(cam)` 改成 `UpdateMirrorCamera(cam, height)`。其餘不變。改完的整個函式：
 
-if (mirrorCamera == null)
+```csharp Assets/Water/Scripts/PlanarReflection.cs OnBeginCamera
+void OnBeginCamera(ScriptableRenderContext context, Camera cam)
 {
-    mirrorCamera = CreateMirrorCamera();
+    if (cam.cameraType == CameraType.Reflection || cam.cameraType == CameraType.Preview)
+    {
+        return;
+    }
+
+    float height = transform.position.y;
+    if (cam.transform.position.y <= height)
+    {
+        // 攝影機在水面下：鏡射攝影機會在水面上，畫出來的不是倒影。這一格不加倒影。
+        Shader.SetGlobalTexture(ReflectionTextureId, Texture2D.blackTexture);
+        return;
+    }
+
+    if (mirrorCamera == null)
+    {
+        mirrorCamera = CreateMirrorCamera();
+    }
+    RenderTexture rt = GetTexture(cam, resolution);
+    UpdateMirrorCamera(cam, height);
+
+    var request = new UniversalRenderPipeline.SingleCameraRequest { destination = rt };
+    if (!RenderPipeline.SupportsRenderRequest(mirrorCamera, request))
+    {
+        return;
+    }
+    RenderPipeline.SubmitRenderRequest(mirrorCamera, request);   // 同步：回來時已經畫好
+
+    Shader.SetGlobalTexture(ReflectionTextureId, rt);
+    if (cam.cameraType == CameraType.Game)
+    {
+        preview = rt;
+    }
 }
-RenderTexture rt = GetTexture(cam, resolution);
-UpdateMirrorCamera(cam, height);
 ```
 
 ```csharp Assets/Water/Scripts/PlanarReflection.cs UpdateMirrorCamera
@@ -327,7 +350,7 @@ void UpdateMirrorCamera(Camera cam, float height)
 
 `mirror.m11`、`mirror.m13` 是 $M_{\text{mir}}$ 第二列的第二、第四個元素 (從 0 數起)。`cam.worldToCameraMatrix * mirror` 就是 $V_{\text{main}}\,M_{\text{mir}}$。設了 `worldToCameraMatrix` 之後，Unity 不再從 Transform 算 view matrix，所以每格都要重設。
 
-攝影機翻到水面下之後，還要關掉 [[occlusion culling]]：它是 Unity 依烘焙好的資料，不畫被擋住的物體。資料是從一般的視點算的，從水面下往上看時不適用。
+攝影機翻到水面下之後，還要關掉 [[occlusion culling]]：它是 Unity 依烘焙好的資料，不畫被擋住的物體。資料是從一般的視點算的，從水面下往上看時不適用。在 `CreateMirrorCamera` 裡，`c.cameraType = CameraType.Reflection;` 的下一行、`return c;` 之前，加一行：
 
 ```csharp Assets/Water/Scripts/PlanarReflection.cs CreateMirrorCamera 新增的一行
 c.useOcclusionCulling = false;
@@ -393,25 +416,55 @@ GPU 預設不畫背面：從攝影機看，頂點是逆時針排的三角形當�
 
 ### 改腳本
 
-```csharp Assets/Water/Scripts/PlanarReflection.cs 這一步新增的部分
+改三處。第一處，在 `showPreview` 欄位的下一行加入切面的高度與 `reflectionLayers`：
+
+```csharp Assets/Water/Scripts/PlanarReflection.cs 欄位
 const float ClipPlaneOffset = 0.05f;   // 切面比水面高 5 公分，水面附近不會露出水面下的東西
 
 [SerializeField] LayerMask reflectionLayers = ~(1 << 4);   // 倒影裡畫哪些 layer；預設不畫 Water (第 4 層)
-…
-// OnBeginCamera
-GL.invertCulling = true;    // 鏡射讓三角形的繞向反過來，正面會被當成背面剔除
-RenderPipeline.SubmitRenderRequest(mirrorCamera, request);   // 同步：回來時已經畫好
-GL.invertCulling = false;
-…
-// UpdateMirrorCamera
-c.cullingMask = cam.cullingMask & reflectionLayers;
-…
-// near plane 換成水面：水面以下的東西不畫。
-c.projectionMatrix = cam.projectionMatrix;
-c.projectionMatrix = c.CalculateObliqueMatrix(CameraSpacePlane(c, height + ClipPlaneOffset));
 ```
 
 `~(1 << 4)` 是第 4 個 bit 以外全部為 1 的遮罩。
+
+第二處，`OnBeginCamera` 裡原本的 `RenderPipeline.SubmitRenderRequest(mirrorCamera, request);` 前後各加一行 (中間那行是原有的，只標出位置，不要再貼一次)：
+
+```csharp Assets/Water/Scripts/PlanarReflection.cs OnBeginCamera 新增的兩行
+GL.invertCulling = true;    // 鏡射讓三角形的繞向反過來，正面會被當成背面剔除
+RenderPipeline.SubmitRenderRequest(mirrorCamera, request);   // 同步：回來時已經畫好
+GL.invertCulling = false;
+```
+
+第三處，`UpdateMirrorCamera` 改兩行：`cullingMask` 改成和 `reflectionLayers` 取交集；最後一行 `c.projectionMatrix = cam.projectionMatrix;` 之後，再用 `CalculateObliqueMatrix` 換掉 near plane。改完的整個函式：
+
+```csharp Assets/Water/Scripts/PlanarReflection.cs UpdateMirrorCamera
+void UpdateMirrorCamera(Camera cam, float height)
+{
+    Camera c = mirrorCamera;
+    c.clearFlags = cam.clearFlags;
+    c.backgroundColor = cam.backgroundColor;
+    c.cullingMask = cam.cullingMask & reflectionLayers;
+    c.nearClipPlane = cam.nearClipPlane;
+    c.farClipPlane = cam.farClipPlane;
+    c.fieldOfView = cam.fieldOfView;
+    c.allowHDR = cam.allowHDR;
+
+    // 鏡射：(x, y, z) → (x, 2h − y, z)。
+    Matrix4x4 mirror = Matrix4x4.identity;
+    mirror.m11 = -1f;
+    mirror.m13 = 2f * height;
+
+    // 位置給 shader 算視線用；實際怎麼看由 worldToCameraMatrix 決定 (設了之後不再跟著 Transform)。
+    Vector3 forward = cam.transform.forward;
+    c.transform.SetPositionAndRotation(
+        mirror.MultiplyPoint(cam.transform.position),
+        Quaternion.LookRotation(new Vector3(forward.x, -forward.y, forward.z)));
+    c.worldToCameraMatrix = cam.worldToCameraMatrix * mirror;
+
+    // near plane 換成水面：水面以下的東西不畫。
+    c.projectionMatrix = cam.projectionMatrix;
+    c.projectionMatrix = c.CalculateObliqueMatrix(CameraSpacePlane(c, height + ClipPlaneOffset));
+}
+```
 
 ### 現在應該看到
 
@@ -743,6 +796,8 @@ float2 uvP = uv0 + beta * PlanarDistortion * nWS.xz;
 
 ### 改腳本
 
+新增的部分 (`…` 是沒變的部分；`c.useOcclusionCulling = false;` 和 `return c;` 是原有的，只標出位置，不要再貼一次)：
+
 ```csharp Assets/Water/Scripts/PlanarReflection.cs 這一步新增的部分
 [SerializeField] int rendererIndex = -1;   // 鏡射攝影機用 RP Asset 的 Renderer List 第幾個；-1 是預設的那個
 …
@@ -782,7 +837,7 @@ Camera CreateMirrorCamera()
 
 和前幾章一樣，參數的來源是設定資產。這一章的參數有四個：開關、解析度，和 graph 的兩個 Property。
 
-完整檔案在教材 GitHub repo 的 [`Assets/Water/Scripts/WaterSettings.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/Docs/urp-water/unity/Assets/Water/Scripts/WaterSettings.cs)。新增的部分：
+完整檔案在教材 GitHub repo 的 [`Assets/Water/Scripts/WaterSettings.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/Docs/urp-water/unity/Assets/Water/Scripts/WaterSettings.cs)。新增的部分 (`…` 是沒變的部分；`public float fresnelPower = 4f;` 是原有的，只標出位置，不要再貼一次)：
 
 ```csharp Assets/Water/Scripts/WaterSettings.cs 這一章新增的部分
 public const float MinPlanarResolution = 0.1f;
@@ -804,6 +859,8 @@ public float PlanarEdgeFade => Mathf.Max(planarEdgeFade, MinPlanarEdgeFade);
 ```
 
 ### WaterBody.cs：寫進 Material、開關 keyword
+
+新增的部分 (`…` 是沒變的部分)。`WriteMaterial` 原本的最後一行是 `material.SetFloat(FresnelPowerId, settings.FresnelPower);`，新的幾行接在它後面；它是原有的，只標出位置，不要再貼一次：
 
 ```csharp Assets/Water/Scripts/WaterBody.cs 這一章新增的部分
 static readonly int PlanarDistortionId = Shader.PropertyToID("_PlanarDistortion");
@@ -827,7 +884,6 @@ void WriteMaterial()
     {
         material.DisableKeyword(PlanarReflectionKeyword);
     }
-    …
 }
 ```
 
