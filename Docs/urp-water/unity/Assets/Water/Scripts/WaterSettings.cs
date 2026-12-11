@@ -2,7 +2,7 @@ using UnityEngine;
 
 namespace Water
 {
-    // 一片水一份的設定資產：波浪、深淺的顏色與清澈度、泡沫、細波紋與高光、折射、反射、焦散、入水的漣漪。
+    // 一片水一份的設定資產：波浪、深淺的顏色與清澈度、泡沫、細波紋與高光、折射、反射、倒影 (planar reflection)、焦散、入水的漣漪。
     // 水面的 shader 經由 WaterBody 寫進材質讀到這些值；C# 端也讀同一份。
     [CreateAssetMenu(fileName = "WaterSettings_New", menuName = "Water/Water Settings")]
     public class WaterSettings : ScriptableObject
@@ -14,6 +14,8 @@ namespace Water
         public const int RippleLayerCount = 2;
         public const float MinRippleFadeDistance = 1f;
         public const float MinFresnelPower = 1f;
+        public const float MinPlanarResolution = 0.1f;
+        public const float MinPlanarEdgeFade = 0.001f;
         public const int CausticLayerCount = 2;
         public const float MinCausticPower = 1f;
         public const float MinImpactRippleLifetime = 0.1f;
@@ -73,6 +75,10 @@ namespace Water
         public float smoothness = 0.9f;         // 0 到 1，越大高光越小、越銳利
         public float refractionStrength = 0.25f; // 折射的強度：水下的畫面跟著水面的傾斜偏移多少，0 是不扭曲
         public float fresnelPower = 4f;         // 越小，越靠近腳邊就開始像鏡子；4 和 URP Lit 的反射一致
+        public bool planarReflection = true;    // 倒影來自鏡射攝影機 (PlanarReflection)；關掉時退回 Reflection Probe
+        public float planarResolution = 0.5f;   // 倒影的 Render Texture 的寬高是畫面的幾倍，0.1 到 1
+        public float planarDistortion = 0.1f;   // 倒影跟著水面的傾斜偏移多少，0 是不扭曲
+        public float planarEdgeFade = 0.05f;    // 畫面邊緣多寬 (畫面的比例) 之內，倒影的偏移逐漸減到 0
         public CausticLayer[] causticLayers =
         {
             new CausticLayer { velocity = new Vector2(0.3f, 0.1f), density = 0.7f, angleOffset = 2f },
@@ -143,6 +149,14 @@ namespace Water
 
         // graph 裡算 pow(1 − cosθ, FresnelPower)：0 時結果沒有定義，小於 1 也沒有用處，下限 1。
         public float FresnelPower => Mathf.Max(fresnelPower, MinFresnelPower);
+
+        // Render Texture 至少要有幾個像素才看得出東西；大於 1 只是多花成本，畫面本身沒有更多細節。
+        public float PlanarResolution => Mathf.Clamp(planarResolution, MinPlanarResolution, 1f);
+
+        public float PlanarDistortion => Mathf.Max(planarDistortion, 0f);
+
+        // graph 裡會除以 PlanarEdgeFade，不能是 0。
+        public float PlanarEdgeFade => Mathf.Max(planarEdgeFade, MinPlanarEdgeFade);
 
         // graph 裡算 pow(Out, CausticPower)：1 時亮度和距離成正比，看不出網；0 時整片一樣亮。下限 1。
         public float CausticPower => Mathf.Max(causticPower, MinCausticPower);

@@ -7,7 +7,7 @@ using UnityEditor;
 namespace Water
 {
     // 一片水一個，掛在水面物件上 (和 WaterMesh 同一個物件)。
-    // 1. 把設定資產的參數 (波浪、顏色、泡沫、細波紋、高光、折射、反射、焦散、入水的漣漪) 寫進這片水的材質
+    // 1. 把設定資產的參數 (波浪、顏色、泡沫、細波紋、高光、折射、反射、倒影、焦散、入水的漣漪) 寫進這片水的材質
     // 2. 把共用的時間傳給所有水面 shader
     // 3. 依浪高放大 bounds，避免頂點被 shader 抬高後整片水被剔除
     // 4. 讓 C# 查詢任一點的水面高度 (TryFind 找出所在的湖，GetSurfaceHeight 算出高度)
@@ -30,6 +30,8 @@ namespace Water
         static readonly int SmoothnessId = Shader.PropertyToID("_Smoothness");
         static readonly int RefractionStrengthId = Shader.PropertyToID("_RefractionStrength");
         static readonly int FresnelPowerId = Shader.PropertyToID("_FresnelPower");
+        static readonly int PlanarDistortionId = Shader.PropertyToID("_PlanarDistortion");
+        static readonly int PlanarEdgeFadeId = Shader.PropertyToID("_PlanarEdgeFade");
         static readonly int CausticPowerId = Shader.PropertyToID("_CausticPower");
         static readonly int CausticStrengthId = Shader.PropertyToID("_CausticStrength");
         static readonly int CausticDistortionId = Shader.PropertyToID("_CausticDistortion");
@@ -52,6 +54,10 @@ namespace Water
             Shader.PropertyToID("_Wave2"),
             Shader.PropertyToID("_Wave3"),
         };
+
+        // graph 的 Boolean Keyword「PlanarReflection」的 Reference。打開時 Lit 不加自己的 environment reflection，
+        // Emission 改加 PlanarReflection 畫的倒影。
+        const string PlanarReflectionKeyword = "_ENVIRONMENTREFLECTIONS_OFF";
 
         const int SolveIterations = 4;   // 反推原始位置的次數，固定為常數，成本可預估
 
@@ -224,6 +230,16 @@ namespace Water
             material.SetFloat(SmoothnessId, settings.Smoothness);
             material.SetFloat(RefractionStrengthId, settings.RefractionStrength);
             material.SetFloat(FresnelPowerId, settings.FresnelPower);
+            material.SetFloat(PlanarDistortionId, settings.PlanarDistortion);
+            material.SetFloat(PlanarEdgeFadeId, settings.PlanarEdgeFade);
+            if (settings.planarReflection)
+            {
+                material.EnableKeyword(PlanarReflectionKeyword);
+            }
+            else
+            {
+                material.DisableKeyword(PlanarReflectionKeyword);
+            }
             for (int i = 0; i < WaterSettings.CausticLayerCount; i++)
             {
                 material.SetVector(CausticIds[i], settings.GetPackedCaustic(i));

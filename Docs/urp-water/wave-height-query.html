@@ -12,7 +12,7 @@
 
 ### 水面的高度只在 GPU 上
 
-做完 [Reflection](reflection.html)，湖面看起來已經完整。但水面的起伏是 GPU 每一格畫水面時，用 `GerstnerWaves.hlsl` 把 vertex 推上推下算出來的，算完就拿去畫，C# 這一邊不知道水面在哪。想讓一顆浮標跟著浪起落、判斷攝影機在水面上還是水面下，都得先回答一個問題：
+做完 [Planar Reflection](planar-reflection.html)，湖面看起來已經完整。但水面的起伏是 GPU 每一格畫水面時，用 `GerstnerWaves.hlsl` 把 vertex 推上推下算出來的，算完就拿去畫，C# 這一邊不知道水面在哪。想讓一顆浮標跟著浪起落、判斷攝影機在水面上還是水面下，都得先回答一個問題：
 
 > 水平位置 $(x, z)$ 這一點，此刻的水面在多高？
 
@@ -674,7 +674,7 @@ namespace Water
 <script>
 explainer({
   title: 'Wave Height Query',
-  assumes: ['Unity 編輯器的基本操作 (看完 Unity Learn 的 Basic 與 Creative Core)', 'C# 基礎', { t: 'Gerstner Waves (水平位移、陡度上限、多波疊加、WaterSettings 與 WaterBody)', href: 'gerstner-waves.html' }, { t: 'Reflection (做完的湖)', href: 'reflection.html' }, { t: 'URP Waterbody (總覽)', href: 'urp-water.html' }],
+  assumes: ['Unity 編輯器的基本操作 (看完 Unity Learn 的 Basic 與 Creative Core)', 'C# 基礎', { t: 'Gerstner Waves (水平位移、陡度上限、多波疊加、WaterSettings 與 WaterBody)', href: 'gerstner-waves.html' }, { t: 'Planar Reflection (做完的湖)', href: 'planar-reflection.html' }, { t: 'URP Waterbody (總覽)', href: 'urp-water.html' }],
   approach: '重新發明：先讓測試小球停在靜止水面，再照抄波浪公式，由「斜坡上的球懸空」帶出反推原始位置，最後依位置找湖',
   env: 'Windows 11、Unity 6000.3.20f1 (英文介面)、URP 17.3',
   terms: {

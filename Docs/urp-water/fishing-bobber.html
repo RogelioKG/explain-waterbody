@@ -61,7 +61,7 @@
 
 預設的四個點是 $(\pm 0.5,\ 0,\ \pm 0.5)$，跟著 Scale 縮成離浮標的軸 $\pm 0.05$ 公尺，在浮標半高處的外緣。想讓浮標顯眼一點，可以在 `Assets/LakeDemo/Materials/` 建一個紅色的 URP Lit 材質 `M_Bobber` 指派給它。
 
-第 13 章的方塊留著或刪掉都可以，它不影響浮標。`WaterSettings_Lake` 的 Height Scale 先在停止 Play 時改成 0。
+第 14 章的方塊留著或刪掉都可以，它不影響浮標。`WaterSettings_Lake` 的 Height Scale 先在停止 Play 時改成 0。
 
 ### 現在應該看到
 
@@ -79,7 +79,7 @@
 
 到這裡，浮標浮得起來，也不會躺平，但它轉回直立的力道很弱。因為 `Buoyancy` 的浮力加在半高處的四個浮點上，正好和 Unity 自動算出的[[重心]] (均勻的 Capsule 在正中央) 同高，重力加在重心上不會讓浮標轉，所以能讓它轉回直立的，只剩「低的那一側泡得深、推得大」這一點差別。
 
-這一點差別有多大，拿方塊和浮標各斜 30 度、中心在水面時算一次 (各側有兩個浮點，每個浮點分到 $1/4$，所以一側的推力是 $\beta \times \tfrac{1}{2} \times f_{\text{sub}} = f_{\text{sub}}$ 倍重量；$f_{\text{sub}}$ 是第 13 章那根柱子泡進水裡的比例)：
+這一點差別有多大，拿方塊和浮標各斜 30 度、中心在水面時算一次 (各側有兩個浮點，每個浮點分到 $1/4$，所以一側的推力是 $\beta \times \tfrac{1}{2} \times f_{\text{sub}} = f_{\text{sub}}$ 倍重量；$f_{\text{sub}}$ 是第 14 章那根柱子泡進水裡的比例)：
 
 <ex-fig of="bobber-thin-vs-wide-righting" caption="示意：同樣斜 30 度、中心在水面。兩張圖的比例尺相同，箭頭長度和推力成正比" />
 
@@ -206,7 +206,7 @@ Rigidbody 的 **Is Kinematic** (程式裡是 `isKinematic`) 打開時，力和�
 
 ### 拋出去：直接設定速度
 
-拋竿的那一刻，關掉 Is Kinematic，直接把浮標的速度設成拋出去的速度。第 13 章只讀過 `linearVelocity`，它也可以寫：官方文件建議平常用 `AddForce`，像跳躍這種「速度要在一瞬間改變」的情形才直接設定，拋竿正是這種情形。同時把轉動的速度 `angularVelocity` 設成 0，浮標直直地飛出去。
+拋竿的那一刻，關掉 Is Kinematic，直接把浮標的速度設成拋出去的速度。第 14 章只讀過 `linearVelocity`，它也可以寫：官方文件建議平常用 `AddForce`，像跳躍這種「速度要在一瞬間改變」的情形才直接設定，拋竿正是這種情形。同時把轉動的速度 `angularVelocity` 設成 0，浮標直直地飛出去。
 
 方向是竿尖面對的水平方向，往上抬 $\alpha_{\text{cast}}$ 度 (Cast Angle)；速度 $v_{\text{cast}}$ (Cast Speed)：
 
@@ -995,14 +995,14 @@ namespace Water
 | 咬鉤時浮標沒整根沉下去 | Bite Pull 小於 Buoyancy Ratio − 1 | [第四步](#第四步：咬鉤) |
 | 線是直的，不會下垂 | Slack Sag 是 0，或 `tightness` 一直是 1 | [第五步](#第五步：釣線) |
 
-**對應 Final Demo**：「浮標會跟著波浪上下起伏、左右傾斜」完成 (第 13 章做出原理，這一章用在浮標上)；「魚咬鉤時浮標下沉」完成；同一條裡的「浮標入水時產生漣漪」，機制在 [Interactive Ripples](interactive-ripples.html)，浮標掛上 `WaterSplash` 見那一章的[「掛到浮標上」](interactive-ripples.html#掛到浮標上)。
+**對應 Final Demo**：「浮標會跟著波浪上下起伏、左右傾斜」完成 (第 14 章做出原理，這一章用在浮標上)；「魚咬鉤時浮標下沉」完成；同一條裡的「浮標入水時產生漣漪」，機制在 [Interactive Ripples](interactive-ripples.html)，浮標掛上 `WaterSplash` 見那一章的[「掛到浮標上」](interactive-ripples.html#掛到浮標上)。
 
 此時你的專案裡，以下檔案應該和教材 GitHub repo 的[範例程式碼](https://github.com/RogelioKG/explain-waterbody/tree/main/urp-water/unity)相同：
 
 - `Assets/Water/Scripts/FishingRod.cs` (這一章新增)
 - `Assets/Water/Scripts/Buoyancy.cs`、`WaterBody.cs`、`WaterSettings.cs`、`WaterMesh.cs`、`WaterHeightProbe.cs` (這一章沒有改它們)
 
-`Assets/Water/Water.asmdef` 的引用清單裡要有 `Unity.InputSystem`；repo 裡的版本另外還有第 16 章才加的兩個 URP 引用，還沒做到第 16 章時少這兩個是正常的。浮標、`RodTip`、兩個材質在你的 Scene 與 `Assets/LakeDemo/` 裡，不在 repo 裡。
+`Assets/Water/Water.asmdef` 的引用清單裡要有 `Unity.InputSystem`；repo 裡的版本另外還有第 17 章才加的兩個 URP 引用，還沒做到第 17 章時少這兩個是正常的。浮標、`RodTip`、兩個材質在你的 Scene 與 `Assets/LakeDemo/` 裡，不在 repo 裡。
 
 ### 自我檢查
 
