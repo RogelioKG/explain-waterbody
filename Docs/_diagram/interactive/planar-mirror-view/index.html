@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>樹頂在畫面外，倒影會不會被切掉</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="head">
+    <h1>樹頂在畫面外，倒影會不會被切掉</h1>
+    <p class="concl"><b class="k-cam">C</b> 在水面 Q 反彈的視線，就是鏡射攝影機 <b class="k-mir">C′</b> 經過 Q 的直線；只要 Q 在 <b class="k-cam">C</b> 的畫面內，倒影就畫得出來，實物在不在 <b class="k-cam">C</b> 的畫面上都一樣</p>
+  </header>
+
+  <main class="stage card">
+    <p id="status" class="status" aria-live="polite"></p>
+    <div id="view" class="view">
+      <canvas id="cv" aria-label="側視圖：水面、攝影機 C 與它的視野、鏡射攝影機 C′ 與它在水面以上的視野、一棵樹與樹頂 T，以及 C 看向水面 Q 後反彈到 T 的視線"></canvas>
+      <div id="labels" class="labels" aria-hidden="true">
+        <span class="lab k-cam" id="l-c" data-overlay>攝影機 C</span>
+        <span class="lab k-mir" id="l-m" data-overlay>鏡射攝影機 C′</span>
+        <span class="lab k-cam soft" id="l-cv" data-overlay>C 的視野</span>
+        <span class="lab k-mir soft" id="l-mv" data-overlay>C′ 的視野</span>
+        <span class="lab k-cam soft" id="l-seg" data-overlay>C 畫面內的水面</span>
+        <span class="lab plain soft" id="l-w" data-overlay>水面</span>
+        <span class="lab k-tree" id="l-t" data-overlay></span>
+        <span class="lab plain" id="l-q" data-overlay></span>
+        <span class="lab plain" id="l-r" data-overlay></span>
+      </div>
+    </div>
+  </main>
+
+  <section class="params" aria-label="參數">
+    <div class="ctl">
+      <span class="ctl-h"><label class="ctl-n" for="in-h"><i class="dot k-cam"></i>C 的高度</label><output id="o-h" for="in-h"></output></span>
+      <input id="in-h" class="k-cam" type="range" min="1" max="5" step="0.1" value="2" />
+    </div>
+    <div class="ctl">
+      <span class="ctl-h"><label class="ctl-n" for="in-p"><i class="dot k-cam"></i>C 的俯仰</label><output id="o-p" for="in-p"></output></span>
+      <input id="in-p" class="k-cam" type="range" min="-50" max="15" step="1" value="-10" />
+    </div>
+    <div class="ctl">
+      <span class="ctl-h"><label class="ctl-n" for="in-x"><i class="dot k-tree"></i>樹的位置</label><output id="o-x" for="in-x"></output></span>
+      <input id="in-x" class="k-tree" type="range" min="-8" max="16" step="0.5" value="14" />
+    </div>
+  </section>
+
+  <script src="./script.js"></script>
+</body>
+</html>
