@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>水面傾斜一點，取倒影的位置移多少</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="top">
+    <p class="concl"><span class="k-n">水面傾斜 ψ</span>，取倒影的位置就<span class="k-off">移 <span class="num">k<sub>p</sub>·n</span></span>：取到的，正是<span class="k-ray">反彈的視線</span>轉過去之後看到的東西</p>
+  </header>
+
+  <main class="stage card">
+    <p class="cap">側視圖：攝影機離水面 2 m；樹很遠，打不打得到只看視線的方向</p>
+    <div class="plot"><canvas id="cv" role="img" aria-label="側視圖"></canvas></div>
+  </main>
+
+  <section class="rt card" aria-label="Render Texture">
+    <p class="cap">Render Texture<span class="long">：鏡射攝影機拍的畫面，上下顛倒</span>；u<sub>0</sub> 是 P 在畫面上的位置</p>
+    <div class="plot"><canvas id="rt" role="img" aria-label="Render Texture"></canvas></div>
+  </section>
+
+  <aside class="panel card" aria-label="讀數與參數">
+    <div class="read">
+      <div class="r-off">
+        <span class="lab">倒影位移 u<sub>p</sub> − u<sub>0</sub></span>
+        <span class="val"><output id="o-off"></output> <span class="unit">畫面高</span></span>
+        <span class="eq">= 2ψ ÷ 1.05，和距離無關</span>
+      </div>
+      <div class="r-hit">
+        <span class="lab">取到的顏色</span>
+        <span class="val"><i id="sw" class="swatch" aria-hidden="true"></i> <output id="o-hit"></output></span>
+      </div>
+    </div>
+    <div class="controls" role="group" aria-label="參數">
+    <div class="ctl">
+      <label class="name" for="s-psi"><i class="dot k-n"></i><span>水面傾斜 ψ</span></label>
+      <output id="o-psi" for="s-psi"></output>
+      <input type="range" id="s-psi" class="k-n" aria-label="水面傾斜角 ψ，度；負值是 normal 往遠離攝影機那側倒" min="-6" max="6" step="1" value="-4" />
+    </div>
+    <div class="ctl">
+      <label class="name" for="s-d"><i class="dot k-d"></i><span>P 離攝影機</span></label>
+      <output id="o-d" for="s-d"></output>
+      <input type="range" id="s-d" class="k-d" aria-label="水面上的點 P 離攝影機的水平距離，公尺" min="3" max="7.5" step="0.1" value="6" />
+    </div>
+    </div>
+  </aside>
+
+  <script src="./script.js"></script>
+</body>
+</html>

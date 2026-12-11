@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3830045fe3ccbb143b5c63079f8cd25d, type: 3}
+  m_Name: WaterSettings_Lake
+  m_EditorClassIdentifier: Assembly-CSharp::Water.WaterSettings
+  heightScale: 0.55
+  waves:
+  - direction: {x: 1, y: 0.3}
+    steepness: 0.16
+    wavelength: 9
+  - direction: {x: -0.4, y: 1}
+    steepness: 0.12
+    wavelength: 6
+  - direction: {x: 0.7, y: -0.6}
+    steepness: 0.1
+    wavelength: 4
+  - direction: {x: -0.9, y: -0.5}
+    steepness: 0.02
+    wavelength: 3
+  shallowColor: {r: 0, g: 0.94052887, b: 1, a: 1}
+  deepColor: {r: 0, g: 0.31500947, b: 0.4264151, a: 1}
+  clarity: 20
+  foamColor: {r: 1, g: 1, b: 1, a: 0.21568628}
+  foamWidth: 0.6
+  foamNoiseScale: 1
+  rippleLayers:
+  - velocity: {x: 0.2, y: 0.4}
+    scale: 0.4
+    strength: 0.15
+  - velocity: {x: 0.6, y: 0.2}
+    scale: 0.2
+    strength: 0.25
+  rippleStrength: 0.2
+  rippleFadeDistance: 60
+  smoothness: 0.9
+  refractionStrength: 0.1
+  fresnelPower: 4
+  planarReflection: 1
+  planarResolution: 0.5
+  planarDistortion: 0.1
+  planarEdgeFade: 0.05
+  causticLayers:
+  - velocity: {x: 0.6, y: 0.2}
+    density: 0.7
+    angleOffset: 2
+  - velocity: {x: 0.2, y: 0.4}
+    density: 1.1
+    angleOffset: 2
+  causticPower: 3
+  causticStrength: 8
+  causticDistortion: 1
+  impactRippleSpeed: 0.8
+  impactRippleLifetime: 2.5
+  impactRippleWidth: 0.3
+  impactRippleSlope: 0.4
+  impactFoamWidth: 0.1
