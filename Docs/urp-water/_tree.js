@@ -11,12 +11,11 @@ window.EX_TREE = [
   { "t": "9 Reflection", "href": "reflection.html", "d": 1 },
   { "t": "10 Planar Reflection", "href": "planar-reflection.html", "d": 1 },
   { "t": "11 Caustics", "href": "caustics.html", "d": 1 },
-  { "t": "12 Official Water Sample", "href": "official-sample.html", "d": 1 },
-  { "t": "13 Wave Height Query", "href": "wave-height-query.html", "d": 1 },
-  { "t": "14 Buoyancy", "href": "buoyancy.html", "d": 1 },
-  { "t": "15 Fishing Bobber", "href": "fishing-bobber.html", "d": 1 },
-  { "t": "16 Interactive Ripples", "href": "interactive-ripples.html", "d": 1 },
-  { "t": "17 Underwater Fog and Visibility", "href": "underwater-fog.html", "d": 1 },
-  { "t": "18 Surface from Below", "d": 1 },
-  { "t": "19 Waterline", "d": 1 }
+  { "t": "12 Wave Height Query", "href": "wave-height-query.html", "d": 1 },
+  { "t": "13 Buoyancy", "href": "buoyancy.html", "d": 1 },
+  { "t": "14 Fishing Bobber", "href": "fishing-bobber.html", "d": 1 },
+  { "t": "15 Interactive Ripples", "href": "interactive-ripples.html", "d": 1 },
+  { "t": "16 Underwater Fog and Visibility", "href": "underwater-fog.html", "d": 1 },
+  { "t": "17 Surface from Below", "d": 1 },
+  { "t": "18 Waterline", "d": 1 }
 ];

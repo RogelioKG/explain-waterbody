@@ -19,7 +19,6 @@
 - 幾顆石頭與幾條魚的替身 (參照物)
 - 一片平的水面，由腳本產生，格數可調；水體的資料夾自成一個程式集 (`Water.asmdef`)，不會偷偷依賴示範湖
 - 在場景裡逛的兩種方式：Scene 視窗的飛行，和你自己的第三人稱角色
-- 匯入專案、還沒打開的官方水體範例
 
 每一步之後有「現在應該看到」。幾個段落結束時有檢查點：做對時的現象、預期與常見錯誤並排的示意圖、看到錯誤時對照原因的表，以及此時哪些檔案應該和教材 GitHub repo 的[範例程式碼資料夾](https://github.com/RogelioKG/explain-waterbody/tree/main/Docs/urp-water/unity)裡的相同。
 
@@ -52,7 +51,6 @@ Assets/
 │   ├── Materials/                (3)  M_Terrain、M_WaterTemp、M_Rock、M_Fish；(5) M_LakeWater
 │   └── Models/                   (3)  你自己的石頭、魚 .fbx (SM_Rock、SM_Fish)
 ├── ShaderGraphPractice/         Shader Graph 的操作練習，練習作品不會用在水上，可整包刪
-├── Samples/                     Unity 匯入官方範例時自動建立
 ├── Settings/                    專案範本附的 URP 設定
 └── <character>/                 你的角色與它的套件，照套件預設的位置
 ```
@@ -646,24 +644,6 @@ Scene 視窗的攝影機可以貼近水面、半入水、潛到水下，不用�
 | 按 Play 後 Game 視窗一片黑 | Scene 裡沒有啟用的攝影機 | 確認角色的攝影機 GameObject 是啟用的；Main Camera 刪掉前先確認角色已經在 Scene 裡 |
 | Console 警告 AudioListener 太多，或 Game 視窗的畫面被別台攝影機蓋住 | 原本的 Main Camera 還在 | 刪掉 Main Camera |
 
-## 匯入官方的水體範例
-
-### 匯入步驟
-
-Shader Graph 附了一組範例 Production Ready Shaders，裡面有幾個水體 shader (WaterLake 等)。先匯入放著，不用打開。
-
-1. Window > Package Management > **Package Manager**，在清單裡選 **Shader Graph**
-
-2. 在 **Samples** 區找到 **Production Ready Shaders**，按 **Import**
-
-   它依賴的兩個共用範例會一起匯入。
-
-3. 現在應該看到
-
-   Project 視窗多了 `Assets/Samples/Shader Graph/<版本>/`。在 Project 視窗搜尋 `WaterLake` 找得到 `WaterLake.shadergraph`。
-
-4. 現在先不要打開它的 Scene (第 12 章會帶你看)，也不要把它的檔案搬進 `Assets/Water/`
-
 ## 回頭看
 
 ### 最終檢查點
@@ -674,7 +654,6 @@ Shader Graph 附了一組範例 Production Ready Shaders，裡面有幾個水體
 - Scene 視窗看得到半透明的水面停在水邊線，半泡的石頭穿出水面。
 - 在 Scene 視窗按住右鍵飛行，能穿過水面到水下；按 Play 時 Game 視窗是角色的攝影機。
 - Project 視窗有 `Assets/Water/Water.asmdef`、`Assets/LakeDemo/Lake.unity`。
-- Project 視窗有 `Assets/Samples/Shader Graph/<版本>/`。
 - 這一章不完成 Final Demo 的任何一條。
 
 以下兩個檔案應該和教材 GitHub repo 裡的相同：[`Assets/Water/Scripts/WaterMesh.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/Docs/urp-water/unity/Assets/Water/Scripts/WaterMesh.cs)、[`Assets/Water/Water.asmdef`](https://github.com/RogelioKG/explain-waterbody/blob/main/Docs/urp-water/unity/Assets/Water/Water.asmdef)。
@@ -697,7 +676,6 @@ Shader Graph 附了一組範例 Production Ready Shaders，裡面有幾個水體
 | 6 | 你的 .fbx 的 Inspector：Materials 分頁 | 還沒按 Extract Materials 前，材質欄位是不是灰的、不能改；按下去之後有沒有跳出選資料夾的視窗 |
 | 7 | 拖進 Scene 的 .fbx，Scale 是 (1, 1, 1) | 大小是不是接近真實大小；需要調 Scale Factor 時，改成了多少 |
 | 8 | 你的角色的 Hierarchy | 帶 Camera Component 的 GameObject 名稱；角色有沒有用 Cinemachine |
-| 9 | 匯入 Production Ready Shaders 後的 Project 視窗與 Console | `WaterLake.shadergraph` 的完整路徑；Console 有沒有紅字，有的話第一行是什麼 |
 
 ## 來源
 
@@ -723,7 +701,6 @@ Shader Graph 附了一組範例 Production Ready Shaders，裡面有幾個水體
 - Blender 匯出 FBX 的 Apply Transform (Export > Transform)：https://docs.blender.org/manual/en/5.0/files/import_export/fbx.html
 - Render Pipeline Converter：`M/render-pipelines/universal-render-pipeline/introduction/installing-and-configuring-urp/upgrading-from-birp/rp-converter`
 - URP Lit 的 Surface Options：`M/materials-and-shaders/built-in/shaders-in-universalrp/reference/lit-shader`
-- Production Ready Shaders 範例與匯入：https://docs.unity3d.com/Packages/com.unity.shadergraph@17.3/manual/Shader-Graph-Sample-Production-Ready-Water.html 、https://docs.unity3d.com/Packages/com.unity.shadergraph@17.3/manual/ShaderGraph-Samples-Import.html
 </script>
 <script>
 explainer({
