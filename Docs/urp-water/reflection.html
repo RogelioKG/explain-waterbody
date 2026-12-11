@@ -447,7 +447,7 @@ Lit 在「太陽 (Scene 的 Directional Light) 的光被表面反彈後剛好射
 
 和前幾章一樣，參數的來源是設定資產。在 Material 上調過的 FresnelPower 先記下來，掛上新程式後會被蓋掉。
 
-完整檔案在 教材 GitHub repo 的 [`Assets/Water/Scripts/WaterSettings.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/urp-water/unity/Assets/Water/Scripts/WaterSettings.cs)。新增的部分 (`…` 是沒變的部分)：
+完整檔案在教材 GitHub repo 的 [`Assets/Water/Scripts/WaterSettings.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/Docs/urp-water/unity/Assets/Water/Scripts/WaterSettings.cs)。新增的部分 (`…` 是沒變的部分)：
 
 ```csharp Assets/Water/Scripts/WaterSettings.cs 這一章新增的部分
 public const float MinFresnelPower = 1f;
@@ -562,7 +562,7 @@ Final Demo「水面上視角」的每一條到這裡都做完了。用下表對�
 | 透過水面看水下物體會有折射扭曲 | 貼近水面看水面下 0.5 公尺的魚與沉底的石頭：輪廓跟著細波紋晃 |
 | 低角度看水面時反射天空，俯視時較透明 | 壓低攝影機看遠處像鏡子；俯視看得到湖底 |
 
-此時你的專案裡，以下檔案應該和教材 GitHub repo 的[範例程式碼](https://github.com/RogelioKG/explain-waterbody/tree/main/urp-water/unity)相同：
+此時你的專案裡，以下檔案應該和教材 GitHub repo 的[範例程式碼](https://github.com/RogelioKG/explain-waterbody/tree/main/Docs/urp-water/unity)相同：
 
 - `Assets/Water/Scripts/WaterMesh.cs` (這一章沒有改它)
 - `Assets/Water/Scripts/WaterSettings.cs`
