@@ -21,6 +21,7 @@
 6. cameraType：新建的 Camera 預設 `Game`；建議設成 `CameraType.Reflection`：URP 內建的 Full Screen Pass Renderer Feature 會略過它、renderScale 固定 1。自訂的 Renderer Feature 用 `renderingData.cameraData.cameraType == CameraType.Reflection` 略過；本專案 `PC_Renderer` 上的 SSAO 不會自動略過。
 7. 效能旋鈕：Render Texture 用畫面的 1/2、Culling Mask 排除水面所在的 layer、`UniversalAdditionalCameraData` 的 `renderShadows`、`renderPostProcessing` 關閉、`requiresColorOption`、`requiresDepthOption` 設 Off、`SetRenderer(index)` 指一個沒有 Renderer Feature 的 Renderer；6000.3 都還在。
 8. (使用者提問) 樹頂在畫面外，倒影會不會被切掉：planar reflection **不會**。鏡射攝影機從水面下把整個場景重畫一次，只要倒影本身落在畫面內就畫得出來；只能用畫面內資訊的是 screen space reflection。planar 唯一的切邊來自第 5 題：波紋偏移讓 UV 超出畫面。
+9. 對其他章節的影響：焦散、漣漪的算法都不受影響；過時的是文字。要改的是 `caustics.html` 接回 Emission 的兩處與兩條 Emission 式子、`interactive-ripples.html` normal 的接收者清單與圖、六個檔案裡的章節編號。`underwater-fog.html` 不用改，前提是鏡射攝影機設成 `CameraType.Reflection`，它的霧 feature 已經略過這種攝影機。清單在「章節提案 > 對其他章節的影響」。
 
 ## 章節提案
 
@@ -61,7 +62,7 @@
 | 第一步 | 寫 `PlanarReflection.cs`：每台攝影機畫之前，用 `SingleCameraRequest` 把一台複製的攝影機畫進 Render Texture；先不鏡射，在 Inspector 看 RT | RT 裡是同一個畫面，不是倒影 |
 | 第二步 | 用反射矩陣把攝影機翻到水面下；比較 planar 與 screen space reflection (樹頂問題) | 倒影裡的物體裡外顛倒；水面下的湖底、石頭擋在前面 |
 | 第三步 | 反轉 culling；oblique near plane 切掉水面以下 | 水面還沒用到這張 RT |
-| 第四步 | `SG_Lake` 取 RT：Screen Position Default + Sample Texture 2D，F_r × 倒影加進 Emission | Lit 自己的反射還疊在上面，倒影亮了一倍 |
+| 第四步 | `SG_Lake` 取 RT：Screen Position Default + Sample Texture 2D，F_r × 倒影用新的 Add「Emission + 倒影」加進 Emission (取代 Multiply「Emission × (1 − F_r)」接 Emission 的線) | Lit 自己的反射還疊在上面，倒影亮了一倍 |
 | 第五步 | Boolean Keyword `_ENVIRONMENTREFLECTIONS_OFF` 關掉 Lit 的反射；同一個 keyword 用 Keyword node 切換 planar 與 probe | 倒影平得像玻璃，不跟著波紋 |
 | 第六步 | 用 n_ws 的 (x, z) 偏移倒影的 UV | 畫面上下左右邊緣被拉長 |
 | 第七步 | Clamp + 邊緣附近淡出偏移量 | 每格多畫一次整個場景 |
@@ -80,9 +81,75 @@
 - 第四步之後，Reflection 第四步的 probe 對水面不再有作用 (keyword 開著時)，留著當「planar 關掉時的退路」：Mobile 或 WebGL 太慢時，關掉 keyword 和腳本就回到 probe。
 - 若在你的 Unity 6000.3.20f1 上 `SubmitRenderRequest` 在 callback 裡仍報 "Recursive rendering is not supported in SRP"：退回 `RenderSingleCamera` 加 `#pragma warning disable CS0618`，或讓鏡射攝影機當一般的 enabled 攝影機 (depth 比主攝影機小、`targetTexture` 指向 RT，在它自己的 `beginCameraRendering` 裡更新矩陣)；後者 Scene 視窗只會看到 Game 攝影機的倒影。
 
+### 對其他章節的影響
+
+逐章對照 `_tree.js` 裡 Reflection 之後的章節 (`underwater-fog.html` 照你的意思不改，`official-sample.html` 照舊不動)，再加上章節編號會跟著變的較前面的頁面。行號是 `main` 目前的行號。
+
+**章節編號 (插入第 10 章，原本第 10 章以後 +1)**
+
+| 檔案:行 | 過時的地方 | 建議 |
+| --- | --- | --- |
+| `Docs/urp-water/urp-water.html:73–82` | 章節表從「第 10 章 Caustics」起的編號 | 插入「✅ 第 10 章 [Planar Reflection](planar-reflection.html)」，後面各 +1 |
+| `Docs/urp-water/urp-water.html:39` | 「水面上」那列的連結只有 Reflection | 加上 Planar Reflection |
+| `Docs/urp-water/caustics.html:807–808` | 「第 11 章」「第 12 章」 | 改 12、13 |
+| `Docs/urp-water/fishing-bobber.html:64、82、209、998` | 「第 13 章」(Buoyancy) | 改 14 |
+| `Docs/urp-water/fishing-bobber.html:1005` | 「第 16 章」兩處 (Underwater Fog) | 改 17 |
+| `Docs/urp-water/gerstner-waves.html:1409` | 「第 11 章」(Official Water Sample) | 改 12 |
+| `Docs/urp-water/urp-setup.html:665` | 「第 11 章」 | 改 12 |
+
+`official-sample.html`、`underwater-fog.html` 裡沒有寫章節編號，不受影響。
+
+**caustics.html：接 Emission 的線**
+
+planar 那章做完，接 Emission 的會是 Add「Emission + 倒影」，不再是 Multiply「Emission × (1 − F_r)」。焦散本身插在 $C_{	ext{scene}}$ 的位置，算法不受影響。
+
+| 檔案:行 | 過時的地方 | 建議 |
+| --- | --- | --- |
+| `caustics.html:112` | 「暫時取代 Multiply「Emission × (1 − F_r)」的線」 | 改成 Add「Emission + 倒影」 |
+| `caustics.html:140` | 「Emission 接回 Multiply「Emission × (1 − F_r)」」，照做會把倒影弄丟 | 改成接回 Add「Emission + 倒影」 |
+| `caustics.html:236–240` | 「現在接 Emission 的是 $E = (1 - F_r)\tau(1-f)C_{\text{tint}}C_{\text{scene}}$」，少了 $F_r\,C_{\text{planar}}$ | 改成「Emission 裡水下畫面的那一項是…」，並說倒影那一項不變 |
+| `caustics.html:764–768` | 「合起來，接 Emission 的值變成」同上 | 同上 |
+| `caustics.html:15`、`869` | 開頭「做完 Reflection」；assumes 的「Reflection (做完的湖)」 | 改成 Planar Reflection (開頭原本就在任務範圍) |
+| `caustics.html:635–660`、`676–695` | `WaterSettings.cs`、`WaterBody.cs` 節錄用 `fresnelPower`、`SetFloat(FresnelPowerId, …)` 當前後文，planar 的欄位會插在它們後面 | 前後文改成 planar 新增的最後一個欄位與 `SetFloat`。只在 planar 章照第九步把參數放進設定資產時需要 |
+
+**interactive-ripples.html：normal 接到哪裡**
+
+| 檔案:行 | 過時的地方 | 建議 |
+| --- | --- | --- |
+| `interactive-ripples.html:515–518` | 「細波紋的 normal 現在接到兩個地方」；第 1 點說 Normal block 讓「天空的倒影」跟著環彎 | 第 1 點改成只管太陽的亮點；倒影改由第 2 點的 Transform 帶動。第 2 點的清單加 `SSG_PlanarReflection` (原本就在任務範圍) |
+| `interactive-ripples.html:534` | 表格「Transform (接 `SSG_RefractionUV`、`SSG_Fresnel`、`SSG_SunPath` 的 NormalWS 的那個)」 | 加 `SSG_PlanarReflection` |
+| `interactive-ripples.html:1136` | assumes 只列 Reflection 的接法 | 加 Planar Reflection (`SSG_PlanarReflection` 的接法) |
+| `Docs/_diagram/static/impact-ripples-graph.js` | 圖上「Out → 兩個 NormalWS」，aria-label 只列 `SSG_RefractionUV` 與 `SSG_Fresnel` (原本就少了 `SSG_SunPath`) | 改成實際的接收者，含 `SSG_PlanarReflection`；要重畫圖 |
+| `interactive-ripples.html:29、398、543、1028` | 「天空的倒影」 | 可改成「倒影」(現在也有湖岸與船)；選擇性 |
+
+**較不重要 (選擇性)**
+
+| 檔案:行 | 過時的地方 | 建議 |
+| --- | --- | --- |
+| `wave-height-query.html:15`、`677` | 「做完 Reflection，湖面看起來已經完整」；assumes「Reflection (做完的湖)」 | 改成 Planar Reflection，或不動 (這章和倒影無關) |
+| `buoyancy.html:620` | assumes「Reflection (做完的湖)」 | 同上 |
+
+`fishing-bobber.html` 除了章節編號，沒有和倒影相關的內容。
+
+**underwater-fog.html (不改，只記下)**
+
+- `UnderwaterFogFeature.AddRenderPasses` (第 288–292、636 行) 已經略過 `CameraType.Reflection`。鏡射攝影機在水面下，若 cameraType 留在 Game，Wave Height Query 會判定它在水下，倒影就被加上霧。所以 planar 章**一定要**把鏡射攝影機設成 `CameraType.Reflection`，這章才不用改。
+- 第 288、310、636、829 行的說明寫「Reflection 是 Reflection Probe 烘焙用的攝影機」，planar 之後還多了鏡射攝影機；照你的意思不改。
+
+**Unity 專案的腳本 (不在原任務清單)**
+
+- 章節的「完整檔案」連到 `Docs/urp-water/unity/Assets/Water/Scripts/` 那份 (根目錄 `Assets/Water/Scripts/` 另有一份，兩份已經不同步)。planar 章若把參數放進設定資產，`WaterSettings.cs`、`WaterBody.cs` 要加欄位，`WaterSettingsPanel.cs` 已有 Fresnel Power 的 slider，也該加 planar 的；另外新增 `PlanarReflection.cs`。要不要在第二階段一起改，請你決定。
+- `SG_Lake.shadergraph` 這裡沒辦法在 Unity 裡確認，第二階段不改。
+- 順帶發現 (和 planar 無關)：「完整檔案」的連結是 `blob/main/urp-water/unity/...`，repo 根目錄沒有 `urp-water/`，實際在 `Docs/urp-water/unity/`，連結可能打不開。
+
 ### 第二階段會改的既有檔案
 
-照任務規格：`Docs/urp-water/_tree.js` 插入第 10 章，`reflection.html` 的「更準的反射」與「下一步」，`caustics.html` 開頭，`interactive-ripples.html` 約第 515–518 行補上倒影取樣的 NormalWS。explainer skill 的 `SKILL.md`、`references/page/brief.md`、`scripts/check.py` 在 `RogelioKG/agent-config` 裡讀得到。
+- 原任務範圍：`Docs/urp-water/_tree.js` 插入第 10 章；`reflection.html` 的「更準的反射」與「下一步」；`caustics.html` 開頭；`interactive-ripples.html` 約第 515–518 行補上倒影取樣的 NormalWS。
+- 這次新增 (上一節的表)：`urp-water.html`、`caustics.html` (第 112、140、236–240、764–768、869 行與兩段程式節錄的前後文)、`interactive-ripples.html` (第 534、1136 行與 `impact-ripples-graph.js`)、`fishing-bobber.html`、`gerstner-waves.html`、`urp-setup.html` 的章節編號。
+- 待你決定：「選擇性」的幾處、`Docs/urp-water/unity/` 的腳本。
+- 不改：`underwater-fog.html`、`official-sample.html`、`SG_Lake.shadergraph`。
+
+explainer skill 的 `SKILL.md`、`references/page/brief.md`、`scripts/check.py` 在 `RogelioKG/agent-config` 裡讀得到。
 
 ## 細節與來源
 
