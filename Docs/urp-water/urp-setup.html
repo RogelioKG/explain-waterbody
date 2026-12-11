@@ -21,7 +21,7 @@
 - 在場景裡逛的兩種方式：Scene 視窗的飛行，和你自己的第三人稱角色
 - 匯入專案、還沒打開的官方水體範例
 
-每一步之後有「現在應該看到」。幾個段落結束時有檢查點：做對時的現象、預期與常見錯誤並排的示意圖、看到錯誤時對照原因的表，以及此時哪些檔案應該和教材 GitHub repo 的[範例程式碼資料夾](https://github.com/RogelioKG/explain-waterbody/tree/main/urp-water/unity)裡的相同。
+每一步之後有「現在應該看到」。幾個段落結束時有檢查點：做對時的現象、預期與常見錯誤並排的示意圖、看到錯誤時對照原因的表，以及此時哪些檔案應該和教材 GitHub repo 的[範例程式碼資料夾](https://github.com/RogelioKG/explain-waterbody/tree/main/Docs/urp-water/unity)裡的相同。
 
 ## 建立練習專案
 
@@ -307,11 +307,11 @@ Assets/
 
    `Assets/Water/` 底下多了一個 `Water` (Assembly Definition 資產，檔名 `Water.asmdef`)，Unity 重新編譯一次，Console 沒有紅字。資料夾裡還沒有腳本，如果 Console 有黃色警告提到這個程式集沒有腳本，等下一步建好 `WaterMesh.cs` 就會消失。
 
-完整檔案在 教材 GitHub repo 的 [`Assets/Water/Water.asmdef`](https://github.com/RogelioKG/explain-waterbody/blob/main/urp-water/unity/Assets/Water/Water.asmdef)。
+完整檔案在教材 GitHub repo 的 [`Assets/Water/Water.asmdef`](https://github.com/RogelioKG/explain-waterbody/blob/main/Docs/urp-water/unity/Assets/Water/Water.asmdef)。
 
 ### WaterMesh.cs：類別與欄位
 
-在 `Assets/Water/Scripts/` 建立 `WaterMesh.cs`，完整檔案在 教材 GitHub repo 的 [`Assets/Water/Scripts/WaterMesh.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/urp-water/unity/Assets/Water/Scripts/WaterMesh.cs)。下面逐段看。
+在 `Assets/Water/Scripts/` 建立 `WaterMesh.cs`，完整檔案在教材 GitHub repo 的 [`Assets/Water/Scripts/WaterMesh.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/Docs/urp-water/unity/Assets/Water/Scripts/WaterMesh.cs)。下面逐段看。
 
 ```csharp Assets/Water/Scripts/WaterMesh.cs WaterMesh (類別與欄位)
 using System.Collections.Generic;
@@ -583,7 +583,7 @@ if (logBuildInfo)
 | Console 紅字：找不到某個型別或命名空間 | 少寫了 `using`，或用到 `Assets/Water/` 以外的類別 (`Water.asmdef` 不讓它引用外面) | 補上 `using`；外面的類別不要用，也不要在 asmdef 加引用去指向示範湖 |
 | 改了 Cells，Console 沒有印新的一行 | Edit mode 下要等 Scene 重畫 | 在 Scene 視窗點一下或移動視角 |
 
-此時 [`Assets/Water/Scripts/WaterMesh.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/urp-water/unity/Assets/Water/Scripts/WaterMesh.cs) 與 [`Assets/Water/Water.asmdef`](https://github.com/RogelioKG/explain-waterbody/blob/main/urp-water/unity/Assets/Water/Water.asmdef) 應該和教材 GitHub repo 裡對應的檔案相同。
+此時 [`Assets/Water/Scripts/WaterMesh.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/Docs/urp-water/unity/Assets/Water/Scripts/WaterMesh.cs) 與 [`Assets/Water/Water.asmdef`](https://github.com/RogelioKG/explain-waterbody/blob/main/Docs/urp-water/unity/Assets/Water/Water.asmdef) 應該和教材 GitHub repo 裡對應的檔案相同。
 
 ## 在場景裡逛：Scene 視窗與你的角色
 
@@ -677,7 +677,7 @@ Shader Graph 附了一組範例 Production Ready Shaders，裡面有幾個水體
 - Project 視窗有 `Assets/Samples/Shader Graph/<版本>/`。
 - 這一章不完成 Final Demo 的任何一條。
 
-以下兩個檔案應該和教材 GitHub repo 裡的相同：[`Assets/Water/Scripts/WaterMesh.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/urp-water/unity/Assets/Water/Scripts/WaterMesh.cs)、[`Assets/Water/Water.asmdef`](https://github.com/RogelioKG/explain-waterbody/blob/main/urp-water/unity/Assets/Water/Water.asmdef)。
+以下兩個檔案應該和教材 GitHub repo 裡的相同：[`Assets/Water/Scripts/WaterMesh.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/Docs/urp-water/unity/Assets/Water/Scripts/WaterMesh.cs)、[`Assets/Water/Water.asmdef`](https://github.com/RogelioKG/explain-waterbody/blob/main/Docs/urp-water/unity/Assets/Water/Water.asmdef)。
 
 ### 下一步
 

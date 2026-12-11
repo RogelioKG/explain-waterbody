@@ -78,9 +78,9 @@ URP Lit 的 Smoothness block 是 0 到 1 的值 (超出範圍會被截斷)。官
 
 1. 下載
 
-   從教材 GitHub repo 下載 [`Assets/Water/Textures/T_WaterNormal_N.png`](https://github.com/RogelioKG/explain-waterbody/blob/main/urp-water/unity/Assets/Water/Textures/T_WaterNormal_N.png)，放進專案的 `Assets/Water/Textures/`。
+   從教材 GitHub repo 下載 [`Assets/Water/Textures/T_WaterNormal_N.png`](https://github.com/RogelioKG/explain-waterbody/blob/main/Docs/urp-water/unity/Assets/Water/Textures/T_WaterNormal_N.png)，放進專案的 `Assets/Water/Textures/`。
 
-   它是用 Python 腳本產生的，想改花紋可以改 [`Tools/gen_water_normal.py`](https://github.com/RogelioKG/explain-waterbody/blob/main/urp-water/unity/Tools/gen_water_normal.py) 重新產生。任何可以無縫平鋪的水波 normal map 都能換上。
+   它是用 Python 腳本產生的，想改花紋可以改 [`Tools/gen_water_normal.py`](https://github.com/RogelioKG/explain-waterbody/blob/main/Docs/urp-water/unity/Tools/gen_water_normal.py) 重新產生。任何可以無縫平鋪的水波 normal map 都能換上。
 
 2. 匯入設定
 
@@ -256,7 +256,7 @@ cross 算出 $-z$，和要的 $+z$ 相反，所以 $w$ 要是 −1：$B = w\,(N 
 
 2. 在 `WaterMesh.cs` 寫入 tangent
 
-   完整檔案在 教材 GitHub repo 的 [`Assets/Water/Scripts/WaterMesh.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/urp-water/unity/Assets/Water/Scripts/WaterMesh.cs)。新增的部分：
+   完整檔案在教材 GitHub repo 的 [`Assets/Water/Scripts/WaterMesh.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/Docs/urp-water/unity/Assets/Water/Scripts/WaterMesh.cs)。新增的部分：
 
    ```csharp Assets/Water/Scripts/WaterMesh.cs Build() 這一章新增的部分
    mesh.SetVertices(vertices);
@@ -430,7 +430,7 @@ float strength = RippleStrength * F;                         // 接到 Normal St
 
 和上一章一樣，參數的來源是設定資產。在 Material 上調過的值先記下來，掛上新程式後會被蓋掉。
 
-完整檔案在 教材 GitHub repo 的 [`Assets/Water/Scripts/WaterSettings.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/urp-water/unity/Assets/Water/Scripts/WaterSettings.cs)。新增的部分 (`…` 是沒變的部分)：
+完整檔案在教材 GitHub repo 的 [`Assets/Water/Scripts/WaterSettings.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/Docs/urp-water/unity/Assets/Water/Scripts/WaterSettings.cs)。新增的部分 (`…` 是沒變的部分)：
 
 ```csharp Assets/Water/Scripts/WaterSettings.cs 這一章新增的部分
 public const int RippleLayerCount = 2;
@@ -574,7 +574,7 @@ ID 的名字就是這一章建立的 Property 的 Reference (`RippleNormalTex` �
 
 檢查完把 Directional Light 的 Rotation 改回原本的值。
 
-此時你的專案裡，以下檔案應該和教材 GitHub repo 的[範例程式碼](https://github.com/RogelioKG/explain-waterbody/tree/main/urp-water/unity)相同：
+此時你的專案裡，以下檔案應該和教材 GitHub repo 的[範例程式碼](https://github.com/RogelioKG/explain-waterbody/tree/main/Docs/urp-water/unity)相同：
 
 - `Assets/Water/Scripts/WaterMesh.cs`
 - `Assets/Water/Scripts/WaterSettings.cs`

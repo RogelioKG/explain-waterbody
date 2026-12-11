@@ -786,7 +786,7 @@ Unity 用 [[bounds]] (包住物體的盒子) 判斷物體在不在畫面裡，�
 
 ### WaterSettings.cs
 
-在 `Assets/Water/Scripts/` 建立 `WaterSettings.cs`。完整檔案在 教材 GitHub repo 的 [`Assets/Water/Scripts/WaterSettings.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/urp-water/unity/Assets/Water/Scripts/WaterSettings.cs)，那是[第七步](#第七步：浪高總控)做完後的版本；這一步先不寫 `heightScale` 相關的部分，下面的擷取已經拿掉它。
+在 `Assets/Water/Scripts/` 建立 `WaterSettings.cs`。完整檔案在教材 GitHub repo 的 [`Assets/Water/Scripts/WaterSettings.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/Docs/urp-water/unity/Assets/Water/Scripts/WaterSettings.cs)，那是[第七步](#第七步：浪高總控)做完後的版本；這一步先不寫 `heightScale` 相關的部分，下面的擷取已經拿掉它。
 
 ```csharp Assets/Water/Scripts/WaterSettings.cs WaterSettings (第六步的版本)
 using UnityEngine;
@@ -895,7 +895,7 @@ shader 裡的 Time node，值等於 C# 的 `Time.time` (URP 下)。既然一樣�
 
 ### WaterBody.cs：欄位
 
-在 `Assets/Water/Scripts/` 建立 `WaterBody.cs`。完整檔案 ([第七步](#第七步：浪高總控)之後的版本) 在 教材 GitHub repo 的 [`Assets/Water/Scripts/WaterBody.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/urp-water/unity/Assets/Water/Scripts/WaterBody.cs)；這一步的版本沒有浪高總控與陡度警告，下面的擷取已經拿掉。
+在 `Assets/Water/Scripts/` 建立 `WaterBody.cs`。完整檔案 ([第七步](#第七步：浪高總控)之後的版本) 在教材 GitHub repo 的 [`Assets/Water/Scripts/WaterBody.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/Docs/urp-water/unity/Assets/Water/Scripts/WaterBody.cs)；這一步的版本沒有浪高總控與陡度警告，下面的擷取已經拿掉。
 
 ```csharp Assets/Water/Scripts/WaterBody.cs WaterBody (類別與欄位，第六步的版本)
 using UnityEngine;
@@ -1171,7 +1171,7 @@ $$h \sum_i S_i \le 1$$
    }
    ```
 
-   `HeightScale` 放在所有輸入的最後、輸出之前，和 node 上 Inputs 的順序一致。陡度乘上它之後，振幅 `a = steepness / k`、tangent 裡的每一項都跟著變，不必再改別處。完整檔案 (加上了註解) 就是 教材 GitHub repo 的 [`Assets/Water/Shaders/GerstnerWaves.hlsl`](https://github.com/RogelioKG/explain-waterbody/blob/main/urp-water/unity/Assets/Water/Shaders/GerstnerWaves.hlsl)。
+   `HeightScale` 放在所有輸入的最後、輸出之前，和 node 上 Inputs 的順序一致。陡度乘上它之後，振幅 `a = steepness / k`、tangent 裡的每一項都跟著變，不必再改別處。完整檔案 (加上了註解) 就是 教材 GitHub repo 的 [`Assets/Water/Shaders/GerstnerWaves.hlsl`](https://github.com/RogelioKG/explain-waterbody/blob/main/Docs/urp-water/unity/Assets/Water/Shaders/GerstnerWaves.hlsl)。
 
    按 Save Asset。
 
@@ -1311,7 +1311,7 @@ $$h \sum_i S_i \le 1$$
 
 **對應 Final Demo**：「水面 mesh 本身會上下起伏，不是只靠 texture 捲動假裝在動」。這一章完成了這一條。
 
-此時你的專案裡，以下檔案應該和教材 GitHub repo 的[範例程式碼](https://github.com/RogelioKG/explain-waterbody/tree/main/urp-water/unity)相同：
+此時你的專案裡，以下檔案應該和教材 GitHub repo 的[範例程式碼](https://github.com/RogelioKG/explain-waterbody/tree/main/Docs/urp-water/unity)相同：
 
 - `Assets/Water/Scripts/WaterMesh.cs` (這一章沒有改它)
 - `Assets/Water/Scripts/WaterSettings.cs`

@@ -630,7 +630,7 @@ float2 uvC = pXZ - Caustic0.xy * WaterTime;                  // 兩層都改用 
 
 和前幾章一樣，參數的來源是設定資產。在 Material 上調過的值先記下來，掛上新程式後會被蓋掉。
 
-完整檔案在 教材 GitHub repo 的 [`Assets/Water/Scripts/WaterSettings.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/urp-water/unity/Assets/Water/Scripts/WaterSettings.cs)。新增的部分 (`…` 是沒變的部分)：
+完整檔案在教材 GitHub repo 的 [`Assets/Water/Scripts/WaterSettings.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/Docs/urp-water/unity/Assets/Water/Scripts/WaterSettings.cs)。新增的部分 (`…` 是沒變的部分)：
 
 ```csharp Assets/Water/Scripts/WaterSettings.cs 這一章新增的部分
 public const int CausticLayerCount = 2;
@@ -794,7 +794,7 @@ $$E = (1 - F_{\text{r}})\,\tau\,(1 - f)\,C_{\text{tint}}\,(1 + \eta)\,C_{\text{s
 
 這一章不在 Final Demo 的清單上，是額外加的水面上效果。
 
-此時你的專案裡，以下檔案應該和教材 GitHub repo 的[範例程式碼](https://github.com/RogelioKG/explain-waterbody/tree/main/urp-water/unity)相同：
+此時你的專案裡，以下檔案應該和教材 GitHub repo 的[範例程式碼](https://github.com/RogelioKG/explain-waterbody/tree/main/Docs/urp-water/unity)相同：
 
 - `Assets/Water/Scripts/WaterMesh.cs` (這一章沒有改它)
 - `Assets/Water/Scripts/WaterSettings.cs`

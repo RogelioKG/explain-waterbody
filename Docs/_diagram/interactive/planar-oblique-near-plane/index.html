@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>鏡射攝影機的 near plane 換成水面</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="top">
+    <p class="concl"><span class="k-near">near plane</span> 換成水面：<span class="k-mir">C′</span> 視野裡水面下的東西整片不畫，水面以上照畫</p>
+  </header>
+  <main class="stage card">
+    <div class="meta" aria-live="polite">
+      <p class="read"><span class="k-near">near plane</span><output id="onear" class="k-near"></output></p>
+      <p class="read"><span class="rl"><span class="k-mir">C′</span> 的視線先碰到</span><span id="hits" class="hits"></span><em class="badge" id="badge">水面下的東西進了倒影</em></p>
+    </div>
+    <div class="plot" id="plot"><svg id="sv" role="img" aria-label=""></svg></div>
+    <p class="cap scale"><span class="sb"><i class="bar" id="bar" aria-hidden="true"></i><span class="num">1 m</span></span><span>側面看</span></p>
+  </main>
+  <section class="ctl card" aria-label="控制">
+    <div class="seg" role="group" aria-label="鏡射攝影機的 near plane">
+      <button type="button" id="mNormal" aria-pressed="true">一般 near plane</button>
+      <button type="button" id="mWater" aria-pressed="false">換成水面</button>
+    </div>
+    <div class="sl">
+      <label for="h"><i class="dot" style="--tone: var(--cam)"></i><span><span class="k-cam">C</span> 的高度</span></label>
+      <input id="h" type="range" min="1.5" max="4" step="0.1" value="2.5" style="--tone: var(--cam)">
+      <output id="oh" for="h">2.5 m</output>
+    </div>
+  </section>
+  <script src="./script.js"></script>
+</body>
+</html>

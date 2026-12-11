@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>β 讓偏移到畫面邊緣歸零，取倒影的位置不出界</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="top">
+    <p class="concl"><span class="t-beta">β</span> 讓<span class="t-off">偏移</span>到畫面邊緣剛好歸零，取倒影的位置就不會跑出畫面</p>
+    <p class="cap">橫軸是畫面橫向的位置 u<sub>0</sub>，只畫左半；右半與上下邊緣同理</p>
+  </header>
+
+  <section class="controls card" aria-label="參數">
+    <div class="ctl ctl-seg">
+      <span class="name" id="n-beta"><i class="dot k-beta"></i><span>β</span></span>
+      <div class="seg" role="group" aria-labelledby="n-beta">
+        <button type="button" id="beta-off" aria-pressed="false">不乘 β</button>
+        <button type="button" id="beta-on" aria-pressed="true">乘上 β</button>
+      </div>
+    </div>
+    <div class="ctl">
+      <label class="name" for="s-b"><i class="dot k-beta"></i><span>淡出寬度 b</span></label>
+      <output id="o-b" for="s-b"></output>
+      <input type="range" id="s-b" class="k-beta" aria-label="淡出寬度 b，以畫面的比例計" min="0.001" max="0.5" step="0.001" value="0.05" />
+    </div>
+    <div class="ctl">
+      <label class="name" for="s-k"><i class="dot k-off"></i><span>偏移係數 k<sub>p</sub></span></label>
+      <output id="o-k" for="s-k"></output>
+      <input type="range" id="s-k" class="k-off" aria-label="偏移係數 k p" min="0" max="2" step="0.01" value="0.1" />
+    </div>
+    <div class="ctl">
+      <label class="name" for="s-n"><i class="dot k-off"></i><span>最大傾斜 |n<sub>xz</sub>|</span></label>
+      <output id="o-n" for="s-n"></output>
+      <input type="range" id="s-n" class="k-off" aria-label="normal 最大傾斜，xz 分量的長度" min="0" max="1" step="0.01" value="0.5" />
+    </div>
+  </section>
+
+  <main class="stage card">
+    <p id="status" class="status" aria-live="polite"></p>
+    <div class="plot"><canvas id="cv" role="img" aria-label=""></canvas></div>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>

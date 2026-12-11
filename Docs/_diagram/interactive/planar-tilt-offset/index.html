@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>水面傾斜時，倒影在畫面上移多少</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="top">
+    <p class="concl"><span class="k-n">水面傾斜 ψ</span>，<span class="k-ray">反彈的視線</span>就轉 2ψ；<span class="k-off">倒影在畫面上的位移</span>只看這個角度，和那一點離攝影機多遠無關</p>
+    <p class="cap">側視圖：攝影機離水面 2 m，倒影裡的樹很遠</p>
+  </header>
+
+  <main class="stage card">
+    <canvas id="cv" role="img" aria-label=""></canvas>
+  </main>
+
+  <aside class="screen card" aria-label="畫面">
+    <p class="cap">畫面</p>
+    <div class="strip"><canvas id="sc" role="img" aria-label=""></canvas></div>
+    <div class="read">
+      <span class="lab">倒影位移</span>
+      <span class="val"><output id="o-off" class="k-off"></output> <span class="unit">畫面高</span></span>
+      <span class="eq num">2ψ ÷ 1.05</span>
+    </div>
+  </aside>
+
+  <section class="controls card" aria-label="參數">
+    <div class="ctl">
+      <label class="name" for="s-psi"><i class="dot k-n"></i><span>水面傾斜 ψ</span></label>
+      <output id="o-psi" for="s-psi"></output>
+      <input type="range" id="s-psi" class="k-n" aria-label="水面傾斜角 ψ，度；正值是 normal 往攝影機那側倒" min="-6" max="6" step="1" value="5" />
+    </div>
+    <div class="ctl">
+      <label class="name" for="s-d"><i class="dot k-d"></i><span>那一點離攝影機</span></label>
+      <output id="o-d" for="s-d"></output>
+      <input type="range" id="s-d" class="k-d" aria-label="水面上那一點離攝影機的水平距離，公尺" min="2" max="9" step="0.1" value="4" />
+    </div>
+  </section>
+
+  <script src="./script.js"></script>
+</body>
+</html>

@@ -547,7 +547,7 @@ public static bool TryFind(Vector3 worldPosition, out WaterBody body)
 - 湖彼此不重疊，找到第一個就回傳。
 - `candidate != null` 是保險：Unity 的元件被 Destroy 之後，和 `null` 比較會得到 true。正常情況下 `OnDisable` 早就把它移出清單，這一行只防萬一。
 
-`WaterBody.cs` 這一步加的東西 (清單、`OnEnable` 與 `OnDisable` 的兩行、`TryFind`、`Covers`) 都在上面；完整檔案在 教材 GitHub repo 的 [`Assets/Water/Scripts/WaterBody.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/urp-water/unity/Assets/Water/Scripts/WaterBody.cs)，類別開頭的註解也多了第 4 點。
+`WaterBody.cs` 這一步加的東西 (清單、`OnEnable` 與 `OnDisable` 的兩行、`TryFind`、`Covers`) 都在上面；完整檔案在教材 GitHub repo 的 [`Assets/Water/Scripts/WaterBody.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/Docs/urp-water/unity/Assets/Water/Scripts/WaterBody.cs)，類別開頭的註解也多了第 4 點。
 
 ### WaterHeightProbe.cs：最後的版本
 
@@ -626,7 +626,7 @@ namespace Water
 
 **對應 Final Demo**：這一章本身不完成任何一條；它讓 C# 拿到「浮標會跟著波浪上下起伏、左右傾斜」需要的水面高度。
 
-此時你的專案裡，以下檔案應該和教材 GitHub repo 的[範例程式碼](https://github.com/RogelioKG/explain-waterbody/tree/main/urp-water/unity)相同：
+此時你的專案裡，以下檔案應該和教材 GitHub repo 的[範例程式碼](https://github.com/RogelioKG/explain-waterbody/tree/main/Docs/urp-water/unity)相同：
 
 - `Assets/Water/Scripts/WaterMesh.cs` (這一章沒有改它)
 - `Assets/Water/Scripts/WaterSettings.cs` (這一章沒有改它)

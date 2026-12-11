@@ -717,7 +717,7 @@ float2 uv1 = screenPos.xy + o;                                        // Add
 
 和前幾章一樣，參數的來源是設定資產。在 Material 上調過的 RefractionStrength 先記下來，掛上新程式後會被蓋掉。
 
-完整檔案在 教材 GitHub repo 的 [`Assets/Water/Scripts/WaterSettings.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/urp-water/unity/Assets/Water/Scripts/WaterSettings.cs)。新增的部分 (`…` 是沒變的部分)：
+完整檔案在教材 GitHub repo 的 [`Assets/Water/Scripts/WaterSettings.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/Docs/urp-water/unity/Assets/Water/Scripts/WaterSettings.cs)。新增的部分 (`…` 是沒變的部分)：
 
 ```csharp Assets/Water/Scripts/WaterSettings.cs 這一章新增的部分
 public float smoothness = 0.9f;         // 0 到 1，越大高光越小、越銳利
@@ -832,7 +832,7 @@ ID 的名字就是[第三步](#第三步：依細波紋-offset-sampling-的位�
 
 **對應 Final Demo**：「透過水面看水下物體會有折射扭曲」。這一章完成了這一條。前面完成的「水面 mesh 本身會上下起伏」、「近岸淺水偏透明、能看到水底，越深越暗、越偏藍綠色」、「岸邊與物體接觸處有白色泡沫」仍然成立。
 
-此時你的專案裡，以下檔案應該和教材 GitHub repo 的[範例程式碼](https://github.com/RogelioKG/explain-waterbody/tree/main/urp-water/unity)相同：
+此時你的專案裡，以下檔案應該和教材 GitHub repo 的[範例程式碼](https://github.com/RogelioKG/explain-waterbody/tree/main/Docs/urp-water/unity)相同：
 
 - `Assets/Water/Scripts/WaterMesh.cs` (這一章沒有改它)
 - `Assets/Water/Scripts/WaterSettings.cs`

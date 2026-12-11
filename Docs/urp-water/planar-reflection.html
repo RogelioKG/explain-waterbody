@@ -18,7 +18,7 @@
 - 拍完就不變：角色、船、之後章節丟進水裡的球都不在倒影裡。
 - 岸邊的東西越高越明顯：probe 只比水面高 0.3 公尺，岸上的樹在它的地平線附近擠成一條。
 
-這一章改用[[planar reflection]] (平面反射)：每一格把整個場景從水面下鏡射的位置再畫一次，當作倒影。水面是平的，所以「鏡子裡的世界」可以照著真的算出來，倒影的位置、會動的東西都對。代價是場景多畫一遍；這一章也處理怎麼把這個成本壓下來，並保留一個開關，關掉時退回 Reflection Probe。
+這一章改用 [[planar reflection]] (平面反射)：每一格把整個場景從水面下鏡射的位置再畫一次，當作倒影。水面是平的，所以「鏡子裡的世界」可以照著真的算出來，倒影的位置、會動的東西都對。代價是場景多畫一遍；這一章也處理怎麼把這個成本壓下來，並保留一個開關，關掉時退回 Reflection Probe。
 
 做出來的東西有三樣：一支腳本 `PlanarReflection.cs` (鏡射攝影機與 [[Render Texture]])、`SG_Lake` 裡取倒影的 node，和設定資產 `WaterSettings_Lake` 裡的四個新參數。章末把算倒影 UV 的 node 收成一個 Sub Graph。
 
@@ -33,7 +33,7 @@
 | [第五步](#第五步：關掉-Lit-自己的反射) | 用 Boolean Keyword 關掉 Lit 的反射，同一個開關切換倒影與 probe | 倒影平得像玻璃，不跟著波紋 |
 | [第六步](#第六步：讓倒影跟著波紋晃) | 用 world space 的 normal 偏移取倒影的位置 | 畫面邊緣的倒影被拉長 |
 | [第七步](#第七步：處理畫面邊緣) | 越靠近畫面邊緣，偏移越小 | 每格多畫一次整個場景 |
-| [第八步](#第八步：降低多畫一次的成本) | 解析度、layer、陰影、後處理、較輕的 Renderer | 參數散在腳本與 Material 上 |
+| [第八步](#第八步：降低多畫一次的成本) | 解析度、layer、陰影、較輕的 Renderer | 參數散在腳本與 Material 上 |
 | [第九步](#第九步：參數搬進設定資產、收成-Sub-Graph) | 參數搬進設定資產；算 UV 的 node 收成 `SSG_PlanarReflectionUV` | |
 
 [第一步](#第一步：讓另一台攝影機畫進-Render-Texture)到[第三步](#第三步：切掉水面下、把裡外翻回來)只寫腳本，水面不變，在 Game 視窗左上角的預覽看結果；[第四步](#第四步：在水面上取倒影)起才改 graph。
@@ -65,8 +65,6 @@ if (RenderPipeline.SupportsRenderRequest(mirrorCamera, request))
 }
 ```
 
-舊的教學常用 `UniversalRenderPipeline.RenderSingleCamera`，它在 URP 17.3 標成已過時，改用上面這個。
-
 被請求的攝影機不必自己每格畫，所以把它的 Camera component 關掉 (`enabled = false`)，只在送出請求時畫。
 
 ### 哪幾台攝影機會觸發
@@ -83,13 +81,11 @@ if (RenderPipeline.SupportsRenderRequest(mirrorCamera, request))
 
 最後一列最重要：`SubmitRenderRequest` 畫鏡射攝影機時，也會為它觸發一次 `beginCameraRendering`。不略過的話，它又送出一次請求、再觸發一次，永遠停不下來。所以腳本建立鏡射攝影機時把 `cameraType` 設成 `Reflection`，事件一開頭略過 `Reflection` 與 `Preview`。
 
-`Reflection` 也讓 URP 把它當成倒影用的攝影機：解析度不再乘 URP Asset 的 Render Scale，完全由 Render Texture 決定；[Underwater Fog and Visibility](underwater-fog.html) 的霧也略過這種攝影機。
-
 Scene 視窗和 Game 視窗大小不同，所以 Render Texture 依攝影機各建一張，攝影機的大小變了才重建。
 
 ### PlanarReflection.cs 第一版
 
-在 `Assets/Water/Scripts/` 建立 `PlanarReflection.cs`。最後的完整檔案在 教材 GitHub repo 的 [`Assets/Water/Scripts/PlanarReflection.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/Docs/urp-water/unity/Assets/Water/Scripts/PlanarReflection.cs)；這一步先寫下面這個版本，後面幾步逐段改。
+在 `Assets/Water/Scripts/` 建立 `PlanarReflection.cs`。最後的完整檔案在教材 GitHub repo 的 [`Assets/Water/Scripts/PlanarReflection.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/Docs/urp-water/unity/Assets/Water/Scripts/PlanarReflection.cs)；這一步先寫下面這個版本，後面幾步逐段改。
 
 ```csharp Assets/Water/Scripts/PlanarReflection.cs 第一版
 using System.Collections.Generic;
@@ -138,7 +134,6 @@ namespace Water
 
         void OnBeginCamera(ScriptableRenderContext context, Camera cam)
         {
-            // 鏡射攝影機自己一定要略過：送出的請求會為它再觸發一次這個事件，不略過就無限遞迴。
             if (cam.cameraType == CameraType.Reflection || cam.cameraType == CameraType.Preview)
             {
                 return;
@@ -167,15 +162,13 @@ namespace Water
         Camera CreateMirrorCamera()
         {
             var go = new GameObject("PlanarReflectionCamera", typeof(Camera), typeof(UniversalAdditionalCameraData));
-            go.hideFlags = HideFlags.HideAndDontSave;   // 不出現在 Hierarchy、不存進 Scene
+            go.hideFlags = HideFlags.HideAndDontSave;
             Camera c = go.GetComponent<Camera>();
-            c.enabled = false;                          // 不自己每格畫，只在送出請求時畫
+            c.enabled = false;
             c.cameraType = CameraType.Reflection;
-            c.useOcclusionCulling = false;              // 烘焙的遮擋資料是從水面上的視點算的，不適用水面下
             return c;
         }
 
-        // 每台攝影機各一張：Scene 視窗和 Game 視窗大小不同，共用一張會每格重配。
         RenderTexture GetTexture(Camera cam, float scale)
         {
             int width = Mathf.Max(1, Mathf.RoundToInt(cam.pixelWidth * scale));
@@ -197,7 +190,7 @@ namespace Water
             {
                 name = "PlanarReflection " + cam.name,
                 hideFlags = HideFlags.HideAndDontSave,
-                wrapMode = TextureWrapMode.Clamp,   // UV 超出 0 到 1 時取最邊緣的像素 (第七步)
+                wrapMode = TextureWrapMode.Clamp,   // UV 超出 0~1 時取最邊緣的像素
             };
             textures[cam] = rt;
             return rt;
@@ -231,8 +224,7 @@ namespace Water
 
 - `[ExecuteAlways]`：編輯時也執行，Scene 視窗不必按 Play 就有倒影。
 - `HideFlags.HideAndDontSave`：鏡射攝影機與 Render Texture 只在記憶體裡，不出現在 Hierarchy、不存進 Scene；`OnDisable` 自己清掉。
-- 鏡射攝影機的 `projectionMatrix` 直接複製主攝影機的，兩台的畫面範圍、長寬比才一致；[第三步](#第三步：切掉水面下、把裡外翻回來)會在這上面改 near plane。
-- `useOcclusionCulling` 關掉：[[occlusion culling]] 是 Unity 依烘焙好的資料，不畫被擋住的物體。資料是從一般的視點算的，攝影機翻到水面下之後不適用。
+- 鏡射攝影機的 `projectionMatrix` 直接複製主攝影機的，兩台的畫面範圍、長寬比才一致。
 
 ### 掛上腳本
 
@@ -248,7 +240,7 @@ namespace Water
 | --- | --- | --- |
 | 沒有小圖 | 沒勾 Show Preview；或腳本掛在別的物件上、沒有啟用 | 照「掛上腳本」 |
 | 編輯器卡住，或 Console 不停出現 stack overflow | 事件開頭沒有略過 `Reflection`，或 `cameraType` 沒設成 `Reflection` | 對照第一版 |
-| Console 紅字 `Recursive rendering is not supported in SRP` | 這個 Unity 版本不允許在事件裡送出請求 | 見「請回報」 |
+| Console 紅字 `Recursive rendering is not supported in SRP` | 這個 Unity 版本不允許在事件裡送出請求 | 升級到 Unity 6000.0.12f1 以後的版本 |
 
 ### 拿到了畫面，但不是倒影
 
@@ -278,13 +270,13 @@ $$V_{\text{mir}} = V_{\text{main}}\,M_{\text{mir}}$$
 
 世界裡的一點 $\mathbf{p}$，鏡射攝影機看到它在 $V_{\text{main}}\,(M_{\text{mir}}\,\mathbf{p})$：就是主攝影機看翻過去的 $M_{\text{mir}}\,\mathbf{p}$ 時的位置。所以場景不用動，鏡射攝影機拍到的就是「主攝影機看翻過去的世界」，同一個螢幕位置上是同一條反彈後的視線看到的東西。這一點[第四步](#第四步：在水面上取倒影)取倒影時會用到。
 
-鏡射攝影機的 Transform 也放到鏡射的位置 $M_{\text{mir}}\,\mathbf{p}_{\text{cam}}$ (朝向的 $y$ 取負)：畫的時候用的是 `worldToCameraMatrix`，但 shader 算視線方向用的攝影機位置來自 Transform，倒影裡太陽的亮點才在對的地方。
+鏡射攝影機的 Transform 也放到鏡射的位置 $M_{\text{mir}}\,\mathbf{p}_{\text{cam}}$ (朝向的 $y$ 取負)。畫的時候用的是 `worldToCameraMatrix`，但倒影裡的物體一樣要打光：shader 算 specular 用的視線方向，來自 Transform 給的攝影機位置。位置不跟著翻，倒影裡物體上的亮點就畫在錯的地方。
 
 ### 樹頂在畫面外，倒影會不會被切掉
 
-<ex-fig of="planar-tree-top" at="1" caption="側面看。灰色帶是攝影機 C 的視野，紫色帶是鏡射攝影機 C′ 在水面以上的視野" />
+<iframe src="../_diagram/interactive/planar-mirror-view/index.html" title="樹頂在畫面外，倒影會不會被切掉？" style="height:500px"></iframe>
 
-圖裡樹頂 $T$ 在攝影機 $C$ 的視野上緣之外，畫面上看不到。但 $C$ 看向水面上 $Q$ 的視線反彈後正好射到 $T$，所以 $Q$ 這個像素該映出樹頂。
+圖的預設情況，樹頂 $T$ 在攝影機 $C$ 的視野上緣之外，畫面上看不到。但 $C$ 看向水面上 $Q$ 的視線反彈後正好射到 $T$，所以 $Q$ 這個像素該映出樹頂。
 
 鏡射攝影機 $C'$ 的視野是 $C$ 的視野對水面的鏡像：$C$ 往下看水面的那一半，翻過來就成了 $C'$ 往上看的那一半。從 $C'$ 經 $Q$ 的直線直接射到 $T$，$T$ 在 $C'$ 的視野裡，所以樹頂的倒影畫得出來。
 
@@ -335,13 +327,17 @@ void UpdateMirrorCamera(Camera cam, float height)
 
 `mirror.m11`、`mirror.m13` 是 $M_{\text{mir}}$ 第二列的第二、第四個元素 (從 0 數起)。`cam.worldToCameraMatrix * mirror` 就是 $V_{\text{main}}\,M_{\text{mir}}$。設了 `worldToCameraMatrix` 之後，Unity 不再從 Transform 算 view matrix，所以每格都要重設。
 
+攝影機翻到水面下之後，還要關掉 [[occlusion culling]]：它是 Unity 依烘焙好的資料，不畫被擋住的物體。資料是從一般的視點算的，從水面下往上看時不適用。
+
+```csharp Assets/Water/Scripts/PlanarReflection.cs CreateMirrorCamera 新增的一行
+c.useOcclusionCulling = false;
+```
+
 ### 現在應該看到
 
 - 左上角的預覽變成上下顛倒的畫面：地平線和 Game 視窗在同一個高度，地平線以下是倒過來的天空和湖岸；地平線以上是翻上來的湖底與地形。
 - 預覽裡的物體看起來怪怪的：像被挖空、只剩背面，或整個不見。
 - 攝影機壓低、抬高，預覽的地平線跟著和 Game 視窗一起動。
-
-實際的樣子請見「請回報」。
 
 | 看到的現象 | 原因通常是 | 怎麼修 |
 | --- | --- | --- |
@@ -365,14 +361,14 @@ void UpdateMirrorCamera(Camera cam, float height)
 
 ### near plane 換成水面
 
-<ex-fig of="planar-tree-top" at="2" caption="水面下的石頭擋在 C′ 和 Q 之間。綠線是換上的 near plane：只畫它上面的東西" />
+<iframe src="../_diagram/interactive/planar-oblique-near-plane/index.html" title="鏡射攝影機的 near plane 換成水面後，倒影還會畫到水面下的東西嗎？" style="height:470px"></iframe>
 
 攝影機的 near plane 是視野最前面的那個切面，比它近的東西不畫。一般的 near plane 垂直於視線，離攝影機 Near Clip Plane 那麼遠。把它斜過來、換成水面，水面以下的東西就整片不畫，這種投影叫 [[oblique near plane]]。
 
 Unity 的 `Camera.CalculateObliqueMatrix(clipPlane)` 做這件事：給它一個 camera space 的平面，它還你一個 projection matrix，near plane 換成那個平面，其餘照舊。平面寫成 $(n_x,\ n_y,\ n_z,\ d)$，$\mathbf{n}$ 是平面的 normal，平面上的點 $\mathbf{q}$ 滿足 $\mathbf{n} \cdot \mathbf{q} + d = 0$，所以 $d = -\,\mathbf{n} \cdot \mathbf{q}$。
 
 ```csharp Assets/Water/Scripts/PlanarReflection.cs CameraSpacePlane
-// 高度 y 的水平面換到 c 的 camera space，排成 (法線, 距離)：CalculateObliqueMatrix 要的格式。
+// 高度 y 的水平面換到 c 的 camera space，排成 (normal, 距離)：CalculateObliqueMatrix 要的格式。
 static Vector4 CameraSpacePlane(Camera c, float y)
 {
     Matrix4x4 view = c.worldToCameraMatrix;
@@ -393,7 +389,7 @@ static Vector4 CameraSpacePlane(Camera c, float y)
 
 ### culling 反轉
 
-GPU 預設不畫背面：從攝影機看，頂點是逆時針排的三角形當作背面，直接丟掉 (back-face culling)。鏡射把左右翻過來，每個三角形的頂點順序也跟著反過來，正面全變成背面。`GL.invertCulling` 設成 `true` 時，GPU 改成剔除另一面；`SubmitRenderRequest` 是同步的，所以在送出前設 `true`、回來後設回 `false`，只影響鏡射攝影機這一次。
+GPU 預設不畫背面：從攝影機看，頂點是逆時針排的三角形當作背面，直接丟掉 (back-face culling)。鏡射和照鏡子一樣，左手變成右手：每個三角形的頂點繞向跟著反過來，正面全變成背面。`GL.invertCulling` 設成 `true` 時，GPU 改成剔除另一面；`SubmitRenderRequest` 是同步的，所以在送出前設 `true`、回來後設回 `false`，只影響鏡射攝影機這一次。
 
 ### 改腳本
 
@@ -428,7 +424,7 @@ c.projectionMatrix = c.CalculateObliqueMatrix(CameraSpacePlane(c, height + ClipP
 | 預覽上半還看得到湖底 | `CalculateObliqueMatrix` 前沒有先複製 `projectionMatrix`，或高度沒有加 `ClipPlaneOffset` | 對照程式碼 |
 | 預覽整片空白 (只有天空色) | 平面的方向反了：`normal` 用了 `Vector3.down` | 改成 `Vector3.up` |
 | 預覽裡有一片水面 | `WaterSurface` 的 Layer 不是 Water | 改成 Water |
-| 物體仍然像被挖空 | `GL.invertCulling` 沒有生效 | 見「請回報」 |
+| 物體仍然像被挖空 | `GL.invertCulling` 沒有生效 | 改用[不靠 GL.invertCulling](#不靠-GL.invertCulling) 的做法 |
 
 ### Render Texture 對了，水面還沒用它
 
@@ -485,7 +481,7 @@ $C_{\text{planar}}$ 是從 Render Texture 取到的倒影。它加在 Emission�
    | Add「Emission + 倒影」 | | A ← Multiply「F_r × 倒影」；B ← Multiply「Emission × (1 − F_r)」 | $E_{\text{lake}}$ |
    | Fragment 的 Emission | | ← Add「Emission + 倒影」(取代原本的線) | |
 
-   Sampler 不接，用腳本給 Render Texture 設的 Clamp ([第七步](#第七步：處理畫面邊緣)用到)。
+   Sampler 不接，用腳本給 Render Texture 設的 Clamp。
 
 3. 按 Save Asset
 
@@ -509,7 +505,7 @@ emission = (1 - Fr) * emission + Fr * planar;
 
 ### 倒影對了，但疊了兩份
 
-倒影裡有了湖岸、石頭與角色，位置也對。但 Lit 自己的 environment reflection ([Reflection 第一步](reflection.html#第一步：找出水面上的天空色從哪來)) 仍然把 $F_{\text{lit}}\,C_{\text{env}}$ 加在上面，兩份倒影疊在一起，所以低角度過亮。Lit 的反射在 Lit 內部，graph 碰不到，所以下一步用 Lit 自己留的開關關掉它。
+倒影裡有了湖岸、石頭與角色，位置也對。但 Lit 自己的 environment reflection ([Reflection 第一步](reflection.html#第一步：找出水面上的天空色從哪來)) 仍然把 $F_{\text{lit}}\,C_{\text{env}}$ 加在上面 ($C_{\text{env}}$ 是 probe 的 cubemap 顏色，$F_{\text{lit}}$ 是 Lit 內部的 Fresnel)，兩份倒影疊在一起，所以低角度過亮。Lit 的反射在 Lit 內部，graph 碰不到，所以下一步用 Lit 自己留的開關關掉它。
 
 ## 第五步：關掉 Lit 自己的反射
 
@@ -544,9 +540,9 @@ Blackboard **+** > **Keyword** > **Boolean**：
 | Name | `PlanarReflection` | |
 | Reference | `_ENVIRONMENTREFLECTIONS_OFF` | 必須和 Lit 讀的名字一字不差 |
 | Definition | **Multi Compile** | 開和關兩個版本都編進 build；Shader Feature 只編 Material 上用到的那個，執行時切換會找不到另一個版本 |
-| Allow Definition Override | 不勾 | 不勾時 Keyword node 產生 `#if defined(...)`，和 Lit 的寫法一致 |
-| Allow State Override | 不勾 | keyword 只在這個 Material 上開關 |
-| Generate Material Property | 不勾 | 由 `WaterBody` 開關，Material 上不放開關 |
+| Allow Definition Override | 不勾 | |
+| Allow State Override | 不勾 | |
+| Generate Material Property | 不勾 | |
 | Default Value | 不勾 | |
 
 Reference 填好後，確認它沒有被自動加上別的字。
@@ -576,16 +572,7 @@ keyword 由腳本開關：`WaterBody` 在[第九步](#第九步：參數搬進�
 
 ### 關掉之後剩下的一層
 
-上面的 `#else` 不是 0：keyword 打開時，Lit 改加一個不分方向的顏色 `_GlossyEnvironmentColor` (記作 $C_{\text{glossy}}$)，同樣乘上 $F_{\text{lit}}$。$C_{\text{glossy}}$ 是天空環境光的平均色乘上 Lighting 視窗 Environment Reflections 的 Intensity Multiplier，所以低角度可能蒙上一層均勻的霧。合起來：
-
-$$C_{\text{out}} = E_{\text{lake}} + \mathcal{L}_{\text{diff}}(C_{\text{base}}) + \mathcal{L}_{\text{sun}} + F_{\text{lit}}\,C_{\text{glossy}}$$
-
-$\mathcal{L}_{\text{diff}}$、$\mathcal{L}_{\text{sun}}$ 和 Reflection 第二步相同。這層霧多明顯沒有核實 (見「請回報」)；明顯的話有兩種去法：
-
-| 做法 | 效果 | 代價 |
-| --- | --- | --- |
-| Lighting 視窗 Environment Reflections 的 Intensity Multiplier 改成 0 | 霧消失 | 全場景用天空盒反射的物體都失去天空的反射；這個場景的岸與石頭本來幾乎不反光 |
-| graph 的 Fragment 加 **Ambient Occlusion** block，填 0 | 只去掉水面的霧 | 水面的環境光 diffuse 也沒了，背光處的深水色變暗，要調亮 DeepColor |
+上面的 `#else` 不是 0：keyword 打開時，Lit 改加一個不分方向的顏色 `_GlossyEnvironmentColor`，同樣乘上 $F_{\text{lit}}$，所以低角度的遠處可能蒙上一層均勻的淡霧。看得出來時怎麼去掉，見[去掉 Lit 剩下的那一層霧](#去掉-Lit-剩下的那一層霧)。
 
 ### 現在應該看到
 
@@ -623,7 +610,11 @@ $$\mathbf{u}_{\text{p}} = \mathbf{u}_0 + k_{\text{p}}\,(n_{\text{ws},x},\ n_{\te
 
 $x$ 對到螢幕的左右、$z$ 對到上下，和 Refraction 一樣是近似。
 
-不除以距離：水面傾斜一個小角度 $\psi$，反彈的方向就轉 $2\psi$。倒影裡的東西大多很遠，畫面上的位移只看這個角度，和那一點的水面離攝影機多遠無關。照這個算，垂直視野 60 度時倒影移動約 $2\psi / 1.05 \approx 1.9\,\psi$ 個畫面高，$k_{\text{p}}$ 約 1.9；但細波紋是一張重複的 normal map，比真的小浪密得多，照這個值倒影會碎到看不出形狀。所以 $k_{\text{p}}$ 當成風格參數，預設 0.1。
+<iframe src="../_diagram/interactive/planar-tilt-offset/index.html" title="水面傾斜一點，倒影在畫面上移多少？" style="height:460px"></iframe>
+
+不除以距離：水面傾斜一個小角度 $\psi$，反彈的方向就轉 $2\psi$。倒影裡的東西大多很遠，畫面上的位移只看這個角度，和那一點的水面離攝影機多遠無關。
+
+照這個算，垂直視野 60 度時倒影移動約 $2\psi / 1.05 \approx 1.9\,\psi$ 個畫面高，$k_{\text{p}}$ 約 1.9。但細波紋是一張重複的 normal map，比真的小浪密得多，照這個值倒影會碎到看不出形狀，所以 $k_{\text{p}}$ 當成風格參數，預設 0.1。
 
 ### 接線
 
@@ -678,6 +669,8 @@ $$\beta = \operatorname{saturate}\!\left(\frac{\min(u_0,\ 1 - u_0,\ v_0,\ 1 - v_
 
 離邊緣 $\ell$ 處，偏移最多 $(\ell / b)\,k_{\text{p}}\,|(n_{\text{ws},x},\ n_{\text{ws},z})|$。細波紋的傾斜大多不超過 0.5，預設值 $k_{\text{p}} = 0.1$、$b = 0.05$ 時這個量不超過 $\ell$，所以取的位置不會出界；偶爾出界的，由 Clamp 接住。
 
+<iframe src="../_diagram/interactive/planar-edge-fade/index.html" title="β 怎麼讓取倒影的位置不跑出畫面？" style="height:560px"></iframe>
+
 ### 接線
 
 <ex-fig of="planar-edge-fade-graph" caption="這一步的 graph。綠框是新加的 node 與線" />
@@ -730,22 +723,23 @@ float2 uvP = uv0 + beta * PlanarDistortion * nWS.xz;
 
 ### 倒影用不到的都不畫
 
-**倒影只佔水面的一部分、又會被波紋打碎，不需要和主畫面一樣精細。降低解析度、只畫要映出來的 layer、不算陰影與後處理、改用沒有 Renderer Feature 的 Renderer，鏡射攝影機的成本就小得多。**
+**倒影只佔水面的一部分、又會被波紋打碎，不需要和主畫面一樣精細。降低解析度、只畫要映出來的 layer、不算陰影、改用沒有 Renderer Feature 的 Renderer，鏡射攝影機的成本就小得多。**
 
 | 旋鈕 | 在哪裡設 | 省下什麼 | 代價 |
 | --- | --- | --- | --- |
 | 解析度 | `resolution` (第九步搬進設定資產)，預設 0.5 | 像素數變成 $0.5^2 = 0.25$ 倍 | 倒影較糊；被波紋打碎後幾乎看不出 |
 | Reflection Layers | `PlanarReflection` 的 Inspector | 不畫的 layer (例：小草、粒子) | 那些東西不在倒影裡 |
 | 陰影 | `renderShadows = false` | 鏡射攝影機不算陰影 | 倒影裡沒有影子 |
-| 後處理 | `renderPostProcessing = false` | 不做 bloom、tone mapping | 不是代價：主攝影機最後會對整個畫面 (含倒影) 做一次，倒影先做一次反而變成兩次 |
 | Opaque / Depth Texture | `requiresColorOption`、`requiresDepthOption` 設 Off | 不複製 opaque texture 與 depth texture | 倒影裡沒有水，用不到 |
 | Renderer | `rendererIndex` 指向沒有 Renderer Feature 的 Renderer | 例如 SSAO 不會為鏡射攝影機再算一次 | 要多建一個 Renderer |
 
-最後一列：URP 內建的 Full Screen Pass 會略過 `Reflection` 攝影機，但 SSAO 這類 Renderer Feature 不會。這個專案的 PC 用 Renderer 上有 SSAO 時，鏡射攝影機也會算一次。要省的話：
+最後一列：SSAO 這類 Renderer Feature 會為鏡射攝影機再算一次。這個專案的 PC 用 Renderer 上有 SSAO 時，要省的話：
 
 1. Project 視窗 Create > Rendering > **URP Universal Renderer**，命名 `Reflection_Renderer`，不加任何 Renderer Feature。
 2. 選取 URP Asset (PC 與 Mobile 的都要)，**Rendering > Renderer List** 按 **+**，放進 `Reflection_Renderer`，記下它的索引 (清單從 0 數)。
 3. 在 `PlanarReflection` 的 Renderer Index 填這個索引；-1 是用 URP Asset 預設的那個。
+
+表裡沒有後處理：用腳本建的攝影機本來就不做後處理 (`renderPostProcessing` 預設是 false)。腳本仍然明寫成 false，後處理留給主攝影機對整個畫面 (含倒影) 做一次。
 
 ### 改腳本
 
@@ -775,12 +769,11 @@ Camera CreateMirrorCamera()
 
 ### 現在應該看到
 
-- 倒影的樣子幾乎不變：倒影裡的物體沒有影子，亮的天空不再被 tone mapping 兩次而偏灰。
+- 倒影的樣子幾乎不變，只是倒影裡的物體沒有影子。
 - Window > Analysis > **Frame Debugger** 按 Enable：主攝影機前面多一段 `PlanarReflectionCamera` 的繪製，裡面沒有陰影、後處理；指向 `Reflection_Renderer` 時也沒有 SSAO。
 
 | 看到的現象 | 原因通常是 | 怎麼修 |
 | --- | --- | --- |
-| 倒影偏灰、亮處發白 | `renderPostProcessing` 還是 true | 設成 false |
 | Console 警告 Renderer 索引無效 | Renderer Index 超出 Renderer List 的範圍 | 填清單裡的索引，或 -1 |
 
 ## 第九步：參數搬進設定資產、收成 Sub Graph
@@ -789,7 +782,7 @@ Camera CreateMirrorCamera()
 
 和前幾章一樣，參數的來源是設定資產。這一章的參數有四個：開關、解析度，和 graph 的兩個 Property。
 
-完整檔案在 教材 GitHub repo 的 [`Assets/Water/Scripts/WaterSettings.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/Docs/urp-water/unity/Assets/Water/Scripts/WaterSettings.cs)。新增的部分：
+完整檔案在教材 GitHub repo 的 [`Assets/Water/Scripts/WaterSettings.cs`](https://github.com/RogelioKG/explain-waterbody/blob/main/Docs/urp-water/unity/Assets/Water/Scripts/WaterSettings.cs)。新增的部分：
 
 ```csharp Assets/Water/Scripts/WaterSettings.cs 這一章新增的部分
 public const float MinPlanarResolution = 0.1f;
@@ -809,8 +802,6 @@ public float PlanarDistortion => Mathf.Max(planarDistortion, 0f);
 // graph 裡會除以 PlanarEdgeFade，不能是 0。
 public float PlanarEdgeFade => Mathf.Max(planarEdgeFade, MinPlanarEdgeFade);
 ```
-
-類別開頭的註解也改成現在的內容。
 
 ### WaterBody.cs：寫進 Material、開關 keyword
 
@@ -915,7 +906,7 @@ public class PlanarReflection : MonoBehaviour
 | [第五步](#第五步：關掉-Lit-自己的反射) | 倒影疊了兩份 | Boolean Keyword `_ENVIRONMENTREFLECTIONS_OFF`；Keyword node 在倒影與 probe 之間切換 |
 | [第六步](#第六步：讓倒影跟著波紋晃) | 倒影平得像玻璃 | $\mathbf{u}_{\text{p}} = \mathbf{u}_0 + k_{\text{p}}\,(n_{\text{ws},x},\ n_{\text{ws},z})$，不除以距離 |
 | [第七步](#第七步：處理畫面邊緣) | 邊緣被拉長 | 偏移乘上 $\beta$；Render Texture 用 Clamp |
-| [第八步](#第八步：降低多畫一次的成本) | 每格多畫一次整個場景 | 半解析度；不畫陰影、後處理、opaque / depth texture；可指定較輕的 Renderer |
+| [第八步](#第八步：降低多畫一次的成本) | 每格多畫一次整個場景 | 半解析度；不畫陰影、opaque / depth texture；可指定較輕的 Renderer |
 | [第九步](#第九步：參數搬進設定資產、收成-Sub-Graph) | 參數散在腳本與 Material 上 | `planarReflection` 等四個欄位放進 `WaterSettings`；`SSG_PlanarReflectionUV` |
 
 ### 檢查點：倒影在實物正下方，跟著波紋晃
@@ -993,9 +984,18 @@ public class PlanarReflection : MonoBehaviour
 
 [第七步](#第七步：處理畫面邊緣)讓邊緣附近的倒影少晃。另一種做法是讓鏡射攝影機看得比主攝影機寬一點：projection matrix 的 `m00`、`m11` 乘上 $1/s$ ($s > 1$，例如 1.1)，再算 oblique near plane；取倒影時把位置往中間縮，$\mathbf{u}' = (\mathbf{u}_{\text{p}} - 0.5)/s + 0.5$。偏移不超過 $(s - 1)/(2s)$ 個畫面就不會出界，邊緣也照樣晃。代價是倒影的解析度降成 $1/s$，還多畫一圈畫面外的東西。
 
+### 去掉 Lit 剩下的那一層霧
+
+[第五步](#第五步：關掉-Lit-自己的反射)打開 keyword 之後，Lit 不再取 cubemap，改加 $F_{\text{lit}}\,C_{\text{glossy}}$。$C_{\text{glossy}}$ 是 `_GlossyEnvironmentColor`：天空環境光的平均色乘上 Lighting 視窗 Environment Reflections 的 Intensity Multiplier，不分方向，所以低角度的遠處會蒙上一層均勻的霧。明顯的話有兩種去法：
+
+| 做法 | 效果 | 代價 |
+| --- | --- | --- |
+| Lighting 視窗 Environment Reflections 的 Intensity Multiplier 改成 0 | 霧消失 | 全場景用天空盒反射的物體都失去天空的反射；這個場景的岸與石頭本來幾乎不反光 |
+| graph 的 Fragment 加 **Ambient Occlusion** block，填 0 | 只去掉水面的霧 | 水面的環境光 diffuse 也沒了，背光處的深水色變暗，要調亮 DeepColor |
+
 ### 不靠 GL.invertCulling
 
-`GL.invertCulling` 是一個全域的狀態，URP 的原始碼完全不碰它。如果它在你的版本沒有作用，可以不反轉 culling，改成讓鏡射攝影機的畫面左右翻：projection matrix 的第一列乘 $-1$，三角形的頂點順序被翻第二次，正面又朝外；取倒影時位置的 $u$ 改成 $1 - u$。
+如果 `GL.invertCulling` 在你的版本沒有作用，可以不反轉 culling，改成讓鏡射攝影機的畫面左右翻：projection matrix 的第一列乘 $-1$，三角形的頂點順序被翻第二次，正面又朝外；取倒影時位置的 $u$ 改成 $1 - u$。
 
 ### 這一章沒有做的
 
