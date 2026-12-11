@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 656 252" width="656" height="252" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  cost: amber / amber-soft
+  f1: blue / blue-soft
+  f2: violet / violet-soft</desc>
+  <rect x="1" y="1" width="654" height="250" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1" />
+  <rect x="38" y="56" width="260" height="150" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <rect x="38" y="126" width="260" height="80" fill="#14233c" stroke="none" />
+  <ellipse cx="168" cy="148" rx="48" ry="50" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <ellipse cx="168" cy="148" rx="48" ry="50" fill="#1d203c" stroke="#a78bfa" stroke-width="1.75" />
+  <path d="M 124.9 126 A 48 50 0 1 0 211.1 126 Z" fill="#14233c" stroke="none" fill-opacity=".85" />
+  <ellipse cx="168" cy="148" rx="48" ry="50" fill="none" stroke="#a78bfa" stroke-width="1.75" />
+  <path d="M 38 126 H 298" fill="none" stroke="#334155" stroke-width="1.4" />
+  <text x="168" y="42" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">水最後畫</text>
+  <text x="168" y="228" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="500">水裡那一段透出水色</text>
+  <rect x="358" y="56" width="260" height="150" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <rect x="358" y="126" width="260" height="80" fill="#14233c" stroke="none" />
+  <ellipse cx="488" cy="148" rx="48" ry="50" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <ellipse cx="488" cy="148" rx="48" ry="50" fill="#1d203c" stroke="#a78bfa" stroke-width="1.75" />
+  <path d="M 438.9 130 A 54 56 0 1 0 537.1 130" stroke-dasharray="4 3" fill="none" stroke="#fbbf24" stroke-width="2" />
+  <path d="M 358 126 H 618" fill="none" stroke="#334155" stroke-width="1.4" />
+  <text x="488" y="42" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">水先畫、石頭後畫</text>
+  <text x="488" y="228" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="600">水裡那一段像沒泡在水裡</text>
+</svg>

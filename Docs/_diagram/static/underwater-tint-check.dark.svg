@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 226" width="840" height="226" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  cost: amber / amber-soft
+  f1: blue / blue-soft
+  f2: violet / violet-soft
+  f3: pink / pink-soft
+  f4: cyan / cyan-soft</desc>
+  <rect x="1" y="1" width="838" height="224" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1" />
+  <text x="138.7" y="32" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">預期</text>
+<defs><clipPath id="ufc1"><rect x="4" y="42" width="269.3" height="124" rx="6" /></clipPath></defs>
+<g clip-path="url(#ufc1)">
+<rect x="4" y="42" width="269.3" height="53.1" fill="#60a5fa" fill-opacity="0.16" stroke="none" />
+<rect x="4" y="94.1" width="269.3" height="71.9" fill="#e2e8f0" fill-opacity="0.2" stroke="none" />
+<path d="M 4 148 H 273.3" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" />
+<path d="M 4 133.3 H 273.3" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" />
+<path d="M 4 121 H 273.3" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" />
+<path d="M 4 112.1 H 273.3" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" />
+<path d="M 4 104.9 H 273.3" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" />
+<path d="M 4 100.2 H 273.3" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" />
+<ellipse cx="36.3" cy="113" rx="14.4" ry="7.2" fill="#e2e8f0" fill-opacity="0.45" stroke="none" />
+<path d="M 53.2 124.9 C 59.4 116.4 76.3 117.2 80.2 124.9 C 76.3 132.6 59.4 133.4 53.2 124.9 Z M 79.4 124.9 L 86.4 119 L 86.4 130.8 Z" fill="#f472b6" stroke="none" />
+<path d="M 144.9 108.5 C 147.8 104.5 155.7 104.9 157.5 108.5 C 155.7 112.1 147.8 112.4 144.9 108.5 Z M 157.1 108.5 L 160.4 105.7 L 160.4 111.2 Z" fill="#f472b6" stroke="none" />
+<path d="M 215.8 101.3 C 217.3 99.3 221.2 99.5 222.1 101.3 C 221.2 103.1 217.3 103.2 215.8 101.3 Z M 222 101.3 L 223.6 99.9 L 223.6 102.6 Z" fill="#f472b6" stroke="none" />
+<path d="M 97.9 97.7 C 99.1 96 102.4 96.2 103.2 97.7 C 102.4 99.2 99.1 99.3 97.9 97.7 Z M 103 97.7 L 104.4 96.5 L 104.4 98.8 Z" fill="#f472b6" stroke="none" />
+<rect x="4" y="42" width="269.3" height="53.1" fill="#22d3ee" fill-opacity="0.380" stroke="none" />
+<defs><linearGradient id="ufg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0.000" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.025" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.050" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.075" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.100" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.125" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.150" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.175" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.200" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.225" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.250" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.275" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.300" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.325" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.350" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.375" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.400" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.425" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.450" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.475" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.500" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.525" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.550" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.575" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.600" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.625" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.650" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.675" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.700" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.725" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.750" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.775" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.800" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.825" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.850" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.875" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.900" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.925" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.950" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="0.975" stop-color="#22d3ee" stop-opacity="0.380" /><stop offset="1.000" stop-color="#22d3ee" stop-opacity="0.380" /></linearGradient></defs>
+<rect x="4" y="94.1" width="269.3" height="71.9" fill="url(#ufg2)" stroke="none" />
+<ellipse cx="36.3" cy="113" rx="14.4" ry="7.2" fill="#22d3ee" fill-opacity="0.380" stroke="none" />
+<path d="M 53.2 124.9 C 59.4 116.4 76.3 117.2 80.2 124.9 C 76.3 132.6 59.4 133.4 53.2 124.9 Z M 79.4 124.9 L 86.4 119 L 86.4 130.8 Z" fill="#22d3ee" fill-opacity="0.380" stroke="none" />
+<path d="M 144.9 108.5 C 147.8 104.5 155.7 104.9 157.5 108.5 C 155.7 112.1 147.8 112.4 144.9 108.5 Z M 157.1 108.5 L 160.4 105.7 L 160.4 111.2 Z" fill="#22d3ee" fill-opacity="0.380" stroke="none" />
+<path d="M 215.8 101.3 C 217.3 99.3 221.2 99.5 222.1 101.3 C 221.2 103.1 217.3 103.2 215.8 101.3 Z M 222 101.3 L 223.6 99.9 L 223.6 102.6 Z" fill="#22d3ee" fill-opacity="0.380" stroke="none" />
+<path d="M 97.9 97.7 C 99.1 96 102.4 96.2 103.2 97.7 C 102.4 99.2 99.1 99.3 97.9 97.7 Z M 103 97.7 L 104.4 96.5 L 104.4 98.8 Z" fill="#22d3ee" fill-opacity="0.380" stroke="none" />
+</g>
+<rect x="4" y="42" width="269.3" height="124" rx="6" fill="none" stroke="#334155" stroke-width="1" />
+<text x="138.7" y="183" text-anchor="middle" fill="#94a3b8" font-size="11">整片變暗、偏藍綠</text>
+<text x="138.7" y="198" text-anchor="middle" fill="#94a3b8" font-size="11">水上水下都一樣</text>
+<text x="420" y="32" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="600">錯誤：沒有變化</text>
+<defs><clipPath id="ufc3"><rect x="285.3" y="42" width="269.3" height="124" rx="6" /></clipPath></defs>
+<g clip-path="url(#ufc3)">
+<rect x="285.3" y="42" width="269.3" height="53.1" fill="#60a5fa" fill-opacity="0.16" stroke="none" />
+<rect x="285.3" y="94.1" width="269.3" height="71.9" fill="#e2e8f0" fill-opacity="0.2" stroke="none" />
+<path d="M 285.3 148 H 554.6" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" />
+<path d="M 285.3 133.3 H 554.6" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" />
+<path d="M 285.3 121 H 554.6" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" />
+<path d="M 285.3 112.1 H 554.6" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" />
+<path d="M 285.3 104.9 H 554.6" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" />
+<path d="M 285.3 100.2 H 554.6" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" />
+<ellipse cx="317.6" cy="113" rx="14.4" ry="7.2" fill="#e2e8f0" fill-opacity="0.45" stroke="none" />
+<path d="M 334.5 124.9 C 340.7 116.4 357.6 117.2 361.5 124.9 C 357.6 132.6 340.7 133.4 334.5 124.9 Z M 360.7 124.9 L 367.7 119 L 367.7 130.8 Z" fill="#f472b6" stroke="none" />
+<path d="M 426.2 108.5 C 429.1 104.5 437 104.9 438.8 108.5 C 437 112.1 429.1 112.4 426.2 108.5 Z M 438.4 108.5 L 441.7 105.7 L 441.7 111.2 Z" fill="#f472b6" stroke="none" />
+<path d="M 497.1 101.3 C 498.6 99.3 502.5 99.5 503.4 101.3 C 502.5 103.1 498.6 103.2 497.1 101.3 Z M 503.3 101.3 L 504.9 99.9 L 504.9 102.6 Z" fill="#f472b6" stroke="none" />
+<path d="M 379.2 97.7 C 380.4 96 383.7 96.2 384.5 97.7 C 383.7 99.2 380.4 99.3 379.2 97.7 Z M 384.3 97.7 L 385.7 96.5 L 385.7 98.8 Z" fill="#f472b6" stroke="none" />
+</g>
+<rect x="285.3" y="42" width="269.3" height="124" rx="6" fill="none" stroke="#334155" stroke-width="1" />
+<text x="420" y="183" text-anchor="middle" fill="#94a3b8" font-size="11">和加 feature 之前一樣</text>
+<text x="701.3" y="32" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="600">錯誤：看不到場景</text>
+<defs><clipPath id="ufc4"><rect x="566.7" y="42" width="269.3" height="124" rx="6" /></clipPath></defs>
+<g clip-path="url(#ufc4)">
+<defs><linearGradient id="ufn5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa" /><stop offset="0.5" stop-color="#60a5fa" /><stop offset="1" stop-color="#f472b6" /></linearGradient></defs>
+<rect x="566.7" y="42" width="269.3" height="124" fill="url(#ufn5)" fill-opacity="0.55" stroke="none" />
+<path d="M 566.7 102.1 C 647.49 88.1 728.28 114.1 836 98.1" fill="none" stroke="#e2e8f0" stroke-opacity=".25" />
+</g>
+<rect x="566.7" y="42" width="269.3" height="124" rx="6" fill="none" stroke="#334155" stroke-width="1" />
+<text x="701.3" y="183" text-anchor="middle" fill="#94a3b8" font-size="11">一片奇怪的顏色</text>
+</svg>

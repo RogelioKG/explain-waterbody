@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 796 282" width="796" height="282" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  f1: blue / blue-soft
+  f2: violet / violet-soft
+  f3: pink / pink-soft</desc>
+  <rect x="1" y="1" width="794" height="280" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1" />
+  <path d="M 122 95 C 142 95 122 95 142 95" fill="none" stroke="#334155" stroke-width="1.4" />
+  <path d="M 238 95 C 258 95 238 181 258 181" fill="none" stroke="#334155" stroke-width="1.4" />
+  <path d="M 122 163 C 176.4 163 203.6 149 258 149" fill="none" stroke="#334155" stroke-width="1.4" />
+  <path d="M 122 229 C 176.4 229 203.6 165 258 165" fill="none" stroke="#334155" stroke-width="1.4" />
+  <path d="M 338 149 C 358 149 338 163 358 163" fill="none" stroke="#334155" stroke-width="1.4" />
+  <path d="M 570 81 C 590 81 566 81 586 81" fill="none" stroke="#334155" stroke-width="1.4" />
+  <path d="M 570 151 C 590 151 566 97 586 97" fill="none" stroke="#334155" stroke-width="1.4" />
+  <path d="M 666 81 C 686 81 566 157 586 157" fill="none" stroke="#334155" stroke-width="1.4" />
+  <path d="M 666 157 C 686 157 566 215 586 215" fill="none" stroke="#334155" stroke-width="1.4" />
+  <path d="M 666 215 C 686 215 662 81 682 81" fill="none" stroke="#334155" stroke-width="1.4" />
+  <path d="M 762 81 C 782 81 662 157 682 157" fill="none" stroke="#334155" stroke-width="1.4" />
+  <text x="26" y="36" fill="#e2e8f0" font-size="13" font-weight="600">SG_ColorPulse 裡</text>
+  <rect x="26" y="52" width="96" height="56" rx="4" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+  <text x="33" y="67" fill="#e2e8f0" font-size="13" font-weight="600">Speed</text>
+  <text x="33" y="82" fill="#cbd5e1" font-size="11">Property</text>
+  <text x="115" y="99" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="26" y="120" width="96" height="56" rx="4" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+  <text x="33" y="135" fill="#e2e8f0" font-size="13" font-weight="600">ColorA</text>
+  <text x="33" y="150" fill="#cbd5e1" font-size="11">Property</text>
+  <text x="115" y="167" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="26" y="186" width="96" height="56" rx="4" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+  <text x="33" y="201" fill="#e2e8f0" font-size="13" font-weight="600">ColorB</text>
+  <text x="33" y="216" fill="#cbd5e1" font-size="11">Property</text>
+  <text x="115" y="233" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="142" y="52" width="96" height="56" rx="4" fill="#14233c" stroke="#60a5fa" stroke-width="1.25" />
+  <text x="149" y="67" fill="#e2e8f0" font-size="13" font-weight="600">SSG_Pulse</text>
+  <text x="149" y="82" fill="#cbd5e1" font-size="11">Sub Graph</text>
+  <text x="149" y="99" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Speed</text>
+  <text x="231" y="99" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Pulse</text>
+  <rect x="258" y="120" width="80" height="74" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <text x="265" y="135" fill="#e2e8f0" font-size="13" font-weight="600">Lerp</text>
+  <text x="265" y="153" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">A</text>
+  <text x="265" y="169" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B</text>
+  <text x="265" y="185" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">T</text>
+  <text x="331" y="153" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="358" y="120" width="96" height="56" rx="4" fill="#1d203c" stroke="#a78bfa" stroke-width="1.25" />
+  <text x="365" y="135" fill="#e2e8f0" font-size="13" font-weight="600">Fragment</text>
+  <text x="365" y="150" fill="#cbd5e1" font-size="11">Master Stack</text>
+  <text x="365" y="167" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Base Color</text>
+  <path d="M 474 26 V 266" stroke-dasharray="4 3" fill="none" stroke="#334155" stroke-width="1.4" />
+  <text x="490" y="36" fill="#e2e8f0" font-size="13" font-weight="600">SSG_Pulse 裡面</text>
+  <rect x="490" y="52" width="80" height="42" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <text x="497" y="67" fill="#e2e8f0" font-size="13" font-weight="600">Time</text>
+  <text x="563" y="85" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Time</text>
+  <rect x="490" y="108" width="80" height="56" rx="4" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+  <text x="497" y="123" fill="#e2e8f0" font-size="13" font-weight="600">Speed</text>
+  <text x="497" y="138" fill="#cbd5e1" font-size="11">輸入</text>
+  <text x="563" y="155" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="586" y="52" width="80" height="58" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <text x="593" y="67" fill="#e2e8f0" font-size="13" font-weight="600">Multiply</text>
+  <text x="593" y="85" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">A</text>
+  <text x="593" y="101" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B</text>
+  <text x="659" y="85" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="586" y="128" width="80" height="42" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <text x="593" y="143" fill="#e2e8f0" font-size="13" font-weight="600">Sine</text>
+  <text x="593" y="161" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">In</text>
+  <text x="659" y="161" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="586" y="186" width="80" height="58" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <text x="593" y="201" fill="#e2e8f0" font-size="13" font-weight="600">Multiply</text>
+  <text x="593" y="219" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">A</text>
+  <text x="593" y="235" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B = 0.5</text>
+  <text x="659" y="219" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="682" y="52" width="80" height="58" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <text x="689" y="67" fill="#e2e8f0" font-size="13" font-weight="600">Add</text>
+  <text x="689" y="85" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">A</text>
+  <text x="689" y="101" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B = 0.5</text>
+  <text x="755" y="85" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="682" y="128" width="80" height="42" rx="4" fill="#14233c" stroke="#60a5fa" stroke-width="1.25" />
+  <text x="689" y="143" fill="#e2e8f0" font-size="13" font-weight="600">Output</text>
+  <text x="689" y="161" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Pulse</text>
+</svg>

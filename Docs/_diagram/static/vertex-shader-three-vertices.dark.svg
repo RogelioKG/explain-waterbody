@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 362" width="840" height="362" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  f3: pink / pink-soft</desc>
+  <defs><marker id="ah-line-strong" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#334155" /></marker></defs>
+  <rect x="1" y="1" width="838" height="360" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1" />
+  <circle cx="665" cy="136" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="675" cy="136" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="685" cy="136" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="745" cy="136" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="755" cy="136" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="765" cy="136" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="775" cy="136" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="785" cy="136" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="795" cy="136" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="805" cy="136" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="815" cy="136" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="665" cy="146" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="675" cy="146" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="685" cy="146" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="745" cy="146" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="755" cy="146" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="765" cy="146" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="775" cy="146" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="785" cy="146" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="795" cy="146" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="805" cy="146" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="815" cy="146" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="665" cy="156" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="675" cy="156" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="685" cy="156" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="745" cy="156" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="755" cy="156" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="765" cy="156" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="775" cy="156" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="785" cy="156" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="795" cy="156" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="805" cy="156" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="815" cy="156" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="665" cy="166" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="675" cy="166" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="685" cy="166" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="695" cy="166" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="705" cy="166" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="715" cy="166" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="725" cy="166" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="735" cy="166" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="745" cy="166" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="755" cy="166" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="765" cy="166" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="775" cy="166" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="785" cy="166" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="795" cy="166" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="805" cy="166" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="815" cy="166" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="665" cy="176" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="675" cy="176" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="685" cy="176" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="695" cy="176" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="705" cy="176" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="715" cy="176" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="725" cy="176" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="735" cy="176" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="745" cy="176" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="755" cy="176" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="765" cy="176" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="775" cy="176" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="785" cy="176" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="795" cy="176" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="805" cy="176" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="815" cy="176" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="665" cy="186" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="675" cy="186" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="685" cy="186" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="695" cy="186" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="705" cy="186" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="715" cy="186" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="725" cy="186" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="735" cy="186" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="745" cy="186" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="755" cy="186" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="765" cy="186" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="775" cy="186" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="785" cy="186" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="795" cy="186" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="805" cy="186" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="815" cy="186" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="665" cy="196" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="675" cy="196" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="685" cy="196" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="695" cy="196" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="705" cy="196" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="715" cy="196" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="725" cy="196" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="735" cy="196" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="745" cy="196" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="755" cy="196" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="815" cy="196" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="665" cy="206" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="675" cy="206" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="725" cy="206" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="735" cy="206" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="745" cy="206" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="755" cy="206" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="815" cy="206" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="665" cy="216" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="675" cy="216" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="725" cy="216" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="735" cy="216" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="745" cy="216" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="755" cy="216" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="765" cy="216" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="775" cy="216" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="785" cy="216" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="795" cy="216" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="805" cy="216" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="815" cy="216" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="665" cy="226" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="675" cy="226" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="725" cy="226" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="735" cy="226" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="745" cy="226" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="755" cy="226" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="765" cy="226" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="775" cy="226" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="785" cy="226" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="795" cy="226" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="805" cy="226" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <circle cx="815" cy="226" r="1.1" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <rect x="10" y="40" width="610" height="68" rx="8" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 3" />
+  <path d="M 140 74 H 170 M 300 74 H 330 M 460 74 H 490" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+  <path d="M 610 74 L 689 143.5" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+  <rect x="10" y="140" width="610" height="68" rx="8" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 3" />
+  <path d="M 140 174 H 170 M 300 174 H 330 M 460 174 H 490" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+  <path d="M 610 174 L 671.5 214.75" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+  <rect x="10" y="240" width="610" height="68" rx="8" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 3" />
+  <path d="M 140 274 H 170 M 300 274 H 330 M 460 274 H 490" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+  <path d="M 610 274 L 804 211" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+  <rect x="20" y="48" width="120" height="52" rx="6" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <text x="80" y="70" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">4321</text>
+  <text x="80" y="88" text-anchor="middle" fill="#94a3b8" font-size="11">(0, 0, −23.7)</text>
+  <rect x="170" y="48" width="130" height="52" rx="6" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+  <text x="235" y="70" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">y = 0.10</text>
+  <text x="235" y="88" text-anchor="middle" fill="#cbd5e1" font-size="11">波浪抬高</text>
+  <rect x="330" y="48" width="130" height="52" rx="6" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="4 3" />
+  <text x="395" y="70" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">攝影機換算</text>
+  <text x="395" y="88" text-anchor="middle" fill="#94a3b8" font-size="11">黑盒子</text>
+  <rect x="490" y="48" width="120" height="52" rx="6" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <text x="550" y="70" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">clip space</text>
+  <text x="550" y="88" text-anchor="middle" fill="#94a3b8" font-size="11">給 GPU 的座標</text>
+  <circle cx="695" cy="143.5" r="4.5" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+  <rect x="20" y="148" width="120" height="52" rx="6" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <text x="80" y="170" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">4120</text>
+  <text x="80" y="188" text-anchor="middle" fill="#94a3b8" font-size="11">(0, 0, −24)</text>
+  <rect x="170" y="148" width="130" height="52" rx="6" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+  <text x="235" y="170" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">y = 0.30</text>
+  <text x="235" y="188" text-anchor="middle" fill="#cbd5e1" font-size="11">波浪抬高</text>
+  <rect x="330" y="148" width="130" height="52" rx="6" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="4 3" />
+  <text x="395" y="170" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">攝影機換算</text>
+  <text x="395" y="188" text-anchor="middle" fill="#94a3b8" font-size="11">黑盒子</text>
+  <rect x="490" y="148" width="120" height="52" rx="6" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <text x="550" y="170" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">clip space</text>
+  <text x="550" y="188" text-anchor="middle" fill="#94a3b8" font-size="11">給 GPU 的座標</text>
+  <circle cx="677.5" cy="214.75" r="4.5" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+  <rect x="20" y="248" width="120" height="52" rx="6" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <text x="80" y="270" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">4121</text>
+  <text x="80" y="288" text-anchor="middle" fill="#94a3b8" font-size="11">(0.3, 0, −24)</text>
+  <rect x="170" y="248" width="130" height="52" rx="6" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+  <text x="235" y="270" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">y = 0.20</text>
+  <text x="235" y="288" text-anchor="middle" fill="#cbd5e1" font-size="11">波浪抬高</text>
+  <rect x="330" y="248" width="130" height="52" rx="6" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="4 3" />
+  <text x="395" y="270" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">攝影機換算</text>
+  <text x="395" y="288" text-anchor="middle" fill="#94a3b8" font-size="11">黑盒子</text>
+  <rect x="490" y="248" width="120" height="52" rx="6" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <text x="550" y="270" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">clip space</text>
+  <text x="550" y="288" text-anchor="middle" fill="#94a3b8" font-size="11">給 GPU 的座標</text>
+  <circle cx="810" cy="211" r="4.5" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+  <text x="80" y="32" text-anchor="middle" fill="#94a3b8" font-size="11">輸入：object space</text>
+  <text x="235" y="32" text-anchor="middle" fill="#94a3b8" font-size="11">Shader Graph 裡改</text>
+  <text x="395" y="32" text-anchor="middle" fill="#94a3b8" font-size="11">Unity 自動加上</text>
+  <text x="550" y="32" text-anchor="middle" fill="#94a3b8" font-size="11">交給 GPU</text>
+  <text x="703" y="147" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">4321</text>
+  <text x="686" y="220" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">4120</text>
+  <text x="802" y="206" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">4121</text>
+  <text x="740" y="78" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">GPU 換成畫面上的位置</text>
+  <text x="315" y="336" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="500">三個 vertex 各走一條，互不相通</text>
+</svg>

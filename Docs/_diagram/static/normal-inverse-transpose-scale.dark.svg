@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 342" width="840" height="342" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  cost: amber / amber-soft
+  f1: blue / blue-soft
+  f2: violet / violet-soft</desc>
+  <defs><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#fbbf24" /></marker><marker id="ah-line-strong" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#334155" /></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#a78bfa" /></marker></defs>
+  <rect x="1" y="1" width="838" height="340" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1" />
+  <circle cx="130" cy="186" r="100" fill="#14233c" stroke="#60a5fa" fill-opacity="0.5" />
+  <ellipse cx="530" cy="186" rx="200" ry="100" fill="#14233c" stroke="#60a5fa" fill-opacity="0.5" />
+  <path d="M 257.3 171.9 L 144.1 58.7" stroke-dasharray="4 3" fill="none" stroke="#334155" stroke-width="1.4" />
+  <path d="M 200.7 115.3 L 257.3 58.7" fill="#1d203c" stroke="#a78bfa" stroke-width="2" marker-end="url(#ah-violet)" />
+  <circle cx="200.7" cy="115.3" r="3.5" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <text x="262.7" y="57.3" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">n</text>
+  <text x="140.7" y="53.3" text-anchor="middle" fill="#94a3b8" font-size="11">表面的方向 t</text>
+  <path d="M 760.8 160 L 582 70.6" stroke-dasharray="4 3" fill="none" stroke="#334155" stroke-width="1.4" />
+  <path d="M 671.4 115.3 L 742.9 79.5" fill="none" stroke="#fbbf24" stroke-width="2" marker-end="url(#ah-amber)" />
+  <path d="M 671.4 115.3 L 707.2 43.8" fill="#1d203c" stroke="#a78bfa" stroke-width="2" marker-end="url(#ah-violet)" />
+  <circle cx="671.4" cy="115.3" r="3.5" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <text x="748.9" y="83.5" fill="#fbbf24" font-size="11" font-weight="600">直接乘 M</text>
+  <text x="713.2" y="45.8" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">inverse transpose</text>
+  <text x="578" y="64.6" text-anchor="end" fill="#94a3b8" font-size="11">表面的方向 Mt</text>
+  <path d="M 245 186 L 318 186" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+  <text x="281" y="176" text-anchor="middle" fill="#94a3b8" font-size="11">x 乘 2</text>
+  <text x="130" y="312" text-anchor="middle" fill="#94a3b8" font-size="11">原本的球：n 垂直於表面</text>
+  <text x="530" y="312" text-anchor="middle" fill="#94a3b8" font-size="11">Scale X 2、Y 1 之後：只有 inverse transpose 仍垂直</text>
+</svg>

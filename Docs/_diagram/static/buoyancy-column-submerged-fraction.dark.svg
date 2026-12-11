@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 342" width="840" height="342" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  f1: blue / blue-soft
+  f2: violet / violet-soft
+  f3: pink / pink-soft</desc>
+  <defs><marker id="ah-line-strong" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#334155" /></marker><marker id="ah-pink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#f472b6" /></marker></defs>
+  <rect x="1" y="1" width="838" height="340" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1" />
+  <path d="M 30 186 H 810 V 306 H 30 Z" fill="#14233c" stroke="#60a5fa" />
+  <path d="M 30 186 H 810" fill="none" stroke="#60a5fa" stroke-width="2" />
+  <text x="805" y="178" text-anchor="end" fill="#94a3b8" font-size="11">水面</text>
+  <rect x="100" y="66" width="100" height="100" fill="#1d203c" stroke="#a78bfa" stroke-width="1.25" />
+  <circle cx="150" cy="116" r="5" fill="#1d203c" stroke="#a78bfa" />
+  <path d="M 214 116 v 60" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+  <text x="220" y="164" fill="#94a3b8" font-size="11">重力</text>
+  <text x="150" y="40" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">沒碰到水</text>
+  <rect x="370" y="136" width="100" height="100" fill="#1d203c" stroke="#a78bfa" stroke-width="1.25" />
+  <rect x="370" y="186" width="100" height="50.0" fill="#14233c" stroke="#60a5fa" opacity="0.55" />
+  <circle cx="420" cy="186" r="5" fill="#1d203c" stroke="#a78bfa" />
+  <path d="M 484 186 v 60" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+  <text x="490" y="234" fill="#94a3b8" font-size="11">重力</text>
+  <path d="M 356 186 v -60" fill="#261d34" stroke="#f472b6" stroke-width="1.4" marker-end="url(#ah-pink)" />
+  <text x="350" y="142" text-anchor="end" fill="#94a3b8" font-size="11">浮力</text>
+  <text x="420" y="40" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">泡進一半</text>
+  <rect x="640" y="186" width="100" height="100" fill="#1d203c" stroke="#a78bfa" stroke-width="1.25" />
+  <rect x="640" y="186" width="100" height="100.0" fill="#14233c" stroke="#60a5fa" opacity="0.55" />
+  <circle cx="690" cy="236" r="5" fill="#1d203c" stroke="#a78bfa" />
+  <path d="M 754 236 v 60" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+  <text x="760" y="284" fill="#94a3b8" font-size="11">重力</text>
+  <path d="M 626 236 v -120" fill="#261d34" stroke="#f472b6" stroke-width="1.4" marker-end="url(#ah-pink)" />
+  <text x="620" y="132" text-anchor="end" fill="#94a3b8" font-size="11">浮力</text>
+  <text x="690" y="40" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">整個泡進去</text>
+  <path d="M 86 66 v 100 M 82 66 h 8 M 82 166 h 8" fill="none" stroke="#334155" stroke-width="1.4" />
+  <text x="80" y="120" text-anchor="end" fill="#94a3b8" font-size="11">柱高</text>
+  <text x="80" y="170" text-anchor="end" fill="#94a3b8" font-size="11">柱底</text>
+  <text x="142" y="106" text-anchor="end" fill="#cbd5e1" font-size="11">浮點</text>
+  <text x="150" y="226" text-anchor="middle" fill="#94a3b8" font-size="11">浮力 0</text>
+  <text x="420" y="286" text-anchor="middle" fill="#94a3b8" font-size="11">浮力 = 重量</text>
+  <text x="690" y="316" text-anchor="middle" fill="#94a3b8" font-size="11">浮力 = 2 倍重量</text>
+</svg>

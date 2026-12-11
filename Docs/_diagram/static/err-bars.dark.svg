@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" width="640" height="270" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+    cost: amber
+    f2: violet
+    f1: blue
+  </desc>
+  <rect x="1" y="1" width="638" height="268" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1"/>
+  <text x="18.0" y="33.5" font-size="13" font-weight="400" fill="#cbd5e1">直接代公式</text>
+  <rect x="151.0" y="23.0" width="339.1" height="12" rx="6" fill="#fbbf24"/>
+  <text x="500.1" y="34.2" font-size="15" font-weight="600" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" fill="#e2e8f0">45 cm</text>
+  <text x="18.0" y="63.5" font-size="13" font-weight="400" fill="#cbd5e1">反推 1 次</text>
+  <rect x="151.0" y="53.0" width="246.9" height="12" rx="6" fill="#94a3b8"/>
+  <text x="407.9" y="64.2" font-size="15" font-weight="600" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" fill="#e2e8f0">13 cm</text>
+  <text x="18.0" y="93.5" font-size="13" font-weight="400" fill="#cbd5e1">反推 2 次</text>
+  <rect x="151.0" y="83.0" width="170.2" height="12" rx="6" fill="#94a3b8"/>
+  <text x="331.2" y="94.2" font-size="15" font-weight="600" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" fill="#e2e8f0">4.8 cm</text>
+  <text x="18.0" y="123.5" font-size="13" font-weight="400" fill="#cbd5e1">反推 3 次</text>
+  <rect x="151.0" y="113.0" width="100.5" height="12" rx="6" fill="#94a3b8"/>
+  <text x="261.5" y="124.2" font-size="15" font-weight="600" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" fill="#e2e8f0">1.9 cm</text>
+  <text x="18.0" y="153.6" font-size="13" font-weight="400" fill="#cbd5e1">反推 4 次</text>
+  <rect x="151.0" y="143.0" width="36.3" height="12" rx="6" fill="#a78bfa"/>
+  <text x="197.4" y="154.2" font-size="15" font-weight="600" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" fill="#e2e8f0">8 mm</text>
+  <text x="18.0" y="183.6" font-size="13" font-weight="400" fill="#cbd5e1">mesh 三角形 vs 公式</text>
+  <rect x="151.0" y="173.0" width="73.1" height="12" rx="6" fill="#60a5fa"/>
+  <text x="234.1" y="184.2" font-size="15" font-weight="600" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" fill="#e2e8f0">1.3 cm</text>
+  <!-- 圖例 -->
+  <rect x="18" y="216.0" width="10" height="10" rx="3" fill="#fbbf24"/>
+  <text x="34" y="225.0" font-size="13" font-weight="400" fill="#cbd5e1">直接代公式：誤差最大</text>
+  <rect x="184" y="216.0" width="10" height="10" rx="3" fill="#a78bfa"/>
+  <text x="200" y="225.0" font-size="13" font-weight="400" fill="#cbd5e1">採用：反推 4 次</text>
+  <rect x="311.041" y="216.0" width="10" height="10" rx="3" fill="#60a5fa"/>
+  <text x="327.041" y="225.0" font-size="13" font-weight="400" fill="#cbd5e1">對照：畫面本身的誤差</text>
+  <text x="18.0" y="249.0" font-size="11" font-weight="400" fill="#94a3b8">長度採對數刻度</text>
+</svg>

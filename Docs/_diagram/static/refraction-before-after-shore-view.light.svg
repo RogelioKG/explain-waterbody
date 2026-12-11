@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 566 242" width="566" height="242" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  f2: violet / violet-soft
+  f4: cyan / cyan-soft</desc>
+  <rect x="1" y="1" width="564" height="240" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+  <text x="143" y="30" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="600">現在：水下的東西是筆直的</text>
+<defs><clipPath id="lk0_0"><rect x="22" y="68" width="242" height="118" /></clipPath></defs>
+<rect x="22" y="40" width="242" height="28" fill="#0f172a" fill-opacity="0.13" stroke="none" />
+<rect x="22" y="68" width="242" height="118" fill="#0e7490" fill-opacity="0.28" stroke="none" />
+<g clip-path="url(#lk0_0)">
+<ellipse cx="153" cy="120" rx="90" ry="34" fill="#0e7490" fill-opacity="0.38" stroke="none" />
+<path d="M 190 104 L 189.9 104.9 L 189.4 105.8 L 188.7 106.7 L 187.7 107.5 L 186.5 108.3 L 185 108.9 L 183.3 109.6 L 181.5 110.1 L 179.5 110.5 L 177.4 110.8 L 175.2 110.9 L 173 111 L 170.8 110.9 L 168.6 110.8 L 166.5 110.5 L 164.5 110.1 L 162.7 109.6 L 161 108.9 L 159.5 108.3 L 158.3 107.5 L 157.3 106.7 L 156.6 105.8 L 156.1 104.9 L 156 104 L 156.1 103.1 L 156.6 102.2 L 157.3 101.3 L 158.3 100.5 L 159.5 99.7 L 161 99.1 L 162.7 98.4 L 164.5 97.9 L 166.5 97.5 L 168.6 97.2 L 170.8 97.1 L 173 97 L 175.2 97.1 L 177.4 97.2 L 179.5 97.5 L 181.5 97.9 L 183.3 98.4 L 185 99.1 L 186.5 99.7 L 187.7 100.5 L 188.7 101.3 L 189.4 102.2 L 189.9 103.1 L 190 104 Z" fill="#0f172a" fill-opacity="0.17" stroke="none" />
+<path d="M 215 156 L 214.9 156.7 L 214.4 157.3 L 213.7 157.9 L 212.7 158.5 L 211.5 159 L 210 159.5 L 208.3 160 L 206.5 160.3 L 204.5 160.6 L 202.4 160.8 L 200.2 161 L 198 161 L 195.8 161 L 193.6 160.8 L 191.5 160.6 L 189.5 160.3 L 187.7 160 L 186 159.5 L 184.5 159 L 183.3 158.5 L 182.3 157.9 L 181.6 157.3 L 181.1 156.7 L 181 156 L 181.1 155.3 L 181.6 154.7 L 182.3 154.1 L 183.3 153.5 L 184.5 153 L 186 152.5 L 187.7 152 L 189.5 151.7 L 191.5 151.4 L 193.6 151.2 L 195.8 151 L 198 151 L 200.2 151 L 202.4 151.2 L 204.5 151.4 L 206.5 151.7 L 208.3 152 L 210 152.5 L 211.5 153 L 212.7 153.5 L 213.7 154.1 L 214.4 154.7 L 214.9 155.3 L 215 156 Z" fill="#7e22ce" fill-opacity="0.75" stroke="none" />
+<path d="M 109 132 L 108.9 133 L 108.8 134 L 108.5 134.9 L 108.1 135.9 L 107.6 136.8 L 106.9 137.7 L 106.2 138.6 L 105.4 139.5 L 104.4 140.3 L 103.4 141.1 L 102.3 141.9 L 101.1 142.6 L 99.8 143.3 L 98.4 143.9 L 97 144.5 L 95.5 145 L 93.9 145.5 L 92.3 145.9 L 90.7 146.2 L 89 146.5 L 87.3 146.7 L 85.5 146.9 L 83.8 147 L 82 147 L 80.2 147 L 78.5 146.9 L 76.7 146.7 L 75 146.5 L 73.3 146.2 L 71.7 145.9 L 70.1 145.5 L 68.5 145 L 67 144.5 L 65.6 143.9 L 64.2 143.3 L 62.9 142.6 L 61.7 141.9 L 60.6 141.1 L 59.6 140.3 L 58.6 139.5 L 57.8 138.6 L 57.1 137.7 L 56.4 136.8 L 55.9 135.9 L 55.5 134.9 L 55.2 134 L 55.1 133 L 55 132 Z" fill="#0f172a" fill-opacity="0.25" stroke="none" />
+</g>
+<path d="M 57 132 C 58 110 106 110 107 132 Z" fill="#0f172a" fill-opacity="0.42" stroke="none" />
+<ellipse cx="28.4" cy="71.9" rx="4.4" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="39.2" cy="71.5" rx="4.1" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="50" cy="71.2" rx="3.5" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="59.3" cy="70.8" rx="3.1" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="72.7" cy="71.1" rx="4.4" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="82.2" cy="70.1" rx="2.1" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="90.5" cy="71.8" rx="3" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="100.3" cy="70" rx="2.6" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="108.7" cy="72" rx="3.3" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="119" cy="71.6" rx="4.2" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="132.7" cy="71.6" rx="3.9" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="147" cy="70.3" rx="4.4" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="159.4" cy="71.1" rx="3.2" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="171.5" cy="71.7" rx="3.3" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="184.5" cy="70.9" rx="4.2" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="198.3" cy="71" rx="3.8" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="209.1" cy="70.3" rx="3.7" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="220.2" cy="70.6" rx="4.3" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="232.6" cy="71" rx="3.3" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="243" cy="70.4" rx="2.8" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="255.1" cy="70.2" rx="3.6" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="110" cy="134" rx="4" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="107.9" cy="135.9" rx="3" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="101.8" cy="137.5" rx="2.7" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="92.7" cy="138.6" rx="3" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="82" cy="139" rx="3.3" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="71.3" cy="138.6" rx="3.2" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="62.2" cy="137.5" rx="2.7" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="56.1" cy="135.9" rx="4" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="54" cy="134" rx="4.1" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<text x="143" y="204" text-anchor="middle" fill="#5b6578" font-size="11">石頭在水下的部分、沉底的石頭、魚，</text>
+<text x="143" y="219" text-anchor="middle" fill="#5b6578" font-size="11">輪廓穩穩的，不跟著波紋動</text>
+<text x="423" y="30" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="600">這一章做完</text>
+<defs><clipPath id="lk280_0"><rect x="302" y="68" width="242" height="118" /></clipPath></defs>
+<rect x="302" y="40" width="242" height="28" fill="#0f172a" fill-opacity="0.13" stroke="none" />
+<rect x="302" y="68" width="242" height="118" fill="#0e7490" fill-opacity="0.28" stroke="none" />
+<g clip-path="url(#lk280_0)">
+<ellipse cx="433" cy="120" rx="90" ry="34" fill="#0e7490" fill-opacity="0.38" stroke="none" />
+<path d="M 469.8 104 L 465.4 104.7 L 463.5 105.7 L 463.7 106.8 L 465 107.7 L 467.2 108.4 L 469.6 109.3 L 470.4 110.4 L 468.4 111 L 464.5 110.4 L 460.7 109.4 L 458.2 109.2 L 456.3 110.2 L 454.2 111.4 L 452.1 111.8 L 450.9 111.2 L 449.8 110.3 L 447.5 109.8 L 443.7 109.3 L 439.8 108.3 L 437.1 107 L 435.5 106 L 434.3 105.5 L 434.2 105 L 435.8 104 L 438.5 102.9 L 439.9 102.1 L 438.4 101.4 L 435.5 100.7 L 434.4 99.9 L 436.6 99.4 L 440.8 99.3 L 444.6 98.8 L 447.4 97.5 L 450.1 95.9 L 453.4 95.3 L 456.4 96.2 L 458.3 97.6 L 459.1 98.3 L 459.7 98.2 L 460 98.2 L 459.3 98.7 L 458.8 99.4 L 460.9 99.8 L 466.4 100 L 473 100.7 L 476.4 101.9 L 474.6 103.1 L 469.8 104 Z" fill="#0f172a" fill-opacity="0.17" stroke="none" />
+<path d="M 493.3 156 L 492 156.8 L 490 157.2 L 489.5 157.5 L 491.7 158 L 494.9 158.8 L 496.2 159.7 L 494.8 160.3 L 492 160.5 L 489.2 160.9 L 486.5 161.5 L 483.4 161.6 L 480.7 161 L 479.2 160 L 478.2 159.6 L 476.6 160 L 474 160.7 L 471.5 160.7 L 469.9 160 L 468.3 159.2 L 465.1 158.6 L 460.8 158 L 457.9 157.3 L 457.9 156.6 L 459.3 156 L 460.1 155.4 L 460.1 154.6 L 461.3 153.7 L 464.8 153 L 469.2 152.7 L 472 152.7 L 472.7 152.3 L 472.8 151.9 L 473.4 151.7 L 474.6 151.8 L 475.9 151.7 L 477.6 151 L 480.4 150.1 L 484 149.9 L 486.8 150.8 L 488.7 152 L 490.8 152.7 L 493.9 152.9 L 496.5 153.1 L 497.1 153.6 L 495.5 154.2 L 493.8 154.7 L 493.4 155.3 L 493.3 156 Z" fill="#7e22ce" fill-opacity="0.75" stroke="none" />
+<path d="M 391.9 132 L 395 133.1 L 395.2 134 L 391.8 134.9 L 386.6 135.9 L 382.7 136.9 L 382 137.8 L 384.1 138.7 L 386.8 139.3 L 387.8 139.6 L 385.9 139.8 L 381.7 140 L 376.9 140.4 L 373.2 141.2 L 371.2 142.5 L 371.1 144.3 L 372.1 146.2 L 373.2 148 L 373.8 149.2 L 373.5 149.7 L 372.6 149.4 L 371.1 148.6 L 369.5 147.5 L 367.9 146.4 L 366.3 145.7 L 364.6 145.4 L 362.6 145.4 L 360.3 145.6 L 357.5 145.7 L 354.5 145.5 L 351.3 144.9 L 348.2 144.2 L 345.4 143.5 L 343.2 143 L 341.8 142.8 L 341.4 142.9 L 341.8 143.1 L 342.1 143.3 L 341.4 143.1 L 339 142.4 L 335.1 141.3 L 331.2 139.8 L 329.6 138.2 L 332 136.7 L 337.6 135.4 L 343.5 134.4 L 346.2 133.6 L 343.9 132.8 L 337.9 132 Z" fill="#0f172a" fill-opacity="0.25" stroke="none" />
+</g>
+<path d="M 337 132 C 338 110 386 110 387 132 Z" fill="#0f172a" fill-opacity="0.42" stroke="none" />
+<ellipse cx="308.4" cy="71.9" rx="4.4" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="319.2" cy="71.5" rx="4.1" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="330" cy="71.2" rx="3.5" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="339.3" cy="70.8" rx="3.1" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="352.7" cy="71.1" rx="4.4" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="362.2" cy="70.1" rx="2.1" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="370.5" cy="71.8" rx="3" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="380.3" cy="70" rx="2.6" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="388.7" cy="72" rx="3.3" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="399" cy="71.6" rx="4.2" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="412.7" cy="71.6" rx="3.9" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="427" cy="70.3" rx="4.4" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="439.4" cy="71.1" rx="3.2" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="451.5" cy="71.7" rx="3.3" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="464.5" cy="70.9" rx="4.2" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="478.3" cy="71" rx="3.8" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="489.1" cy="70.3" rx="3.7" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="500.2" cy="70.6" rx="4.3" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="512.6" cy="71" rx="3.3" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="523" cy="70.4" rx="2.8" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="535.1" cy="70.2" rx="3.6" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="390" cy="134" rx="4" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="387.9" cy="135.9" rx="3" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="381.8" cy="137.5" rx="2.7" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="372.7" cy="138.6" rx="3" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="362" cy="139" rx="3.3" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="351.3" cy="138.6" rx="3.2" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="342.2" cy="137.5" rx="2.7" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="336.1" cy="135.9" rx="4" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<ellipse cx="334" cy="134" rx="4.1" ry="1.6" fill="#ffffff" fill-opacity="0.95" stroke="none" />
+<text x="423" y="204" text-anchor="middle" fill="#5b6578" font-size="11">水下的輪廓跟著細波紋晃動、扭曲；</text>
+<text x="423" y="219" text-anchor="middle" fill="#5b6578" font-size="11">露出水面的部分和泡沫不變</text>
+</svg>

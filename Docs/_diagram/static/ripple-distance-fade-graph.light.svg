@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 232" width="840" height="232" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  f3: pink / pink-soft
+  這一步新增: emerald (新增的 node 與 line)</desc>
+  <rect x="1" y="1" width="838" height="230" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+  <g>
+<path d="M 112 55 C 134.4 55 145.6 89 168 89" fill="none" stroke="#047857" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 142 129 C 164 129 146 105 168 105" fill="none" stroke="#047857" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 260 89 C 289.6 89 304.4 117 334 117" fill="none" stroke="#047857" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 308 189 C 330 189 312 101 334 101" fill="none" stroke="#047857" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 452 85 C 474 85 454 107 476 107" fill="none" stroke="#047857" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 594 199 C 616 199 578 115 600 115" fill="none" stroke="#047857" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 568 107 C 590 107 578 131 600 131" fill="none" stroke="#047857" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 684 115 C 706 115 690 85 712 85" fill="none" stroke="#047857" stroke-width="1.4" />
+</g>
+<g>
+<rect x="8" y="26" width="104" height="42" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+<rect x="5" y="23" width="110" height="48" rx="8" fill="none" stroke="#047857" stroke-width="1.75" />
+<text x="15" y="41" fill="#0f172a" font-size="13" font-weight="600">Camera</text>
+<text x="105" y="59" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Position</text>
+</g>
+<rect x="8" y="86" width="134" height="56" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+<text x="15" y="101" fill="#0f172a" font-size="13" font-weight="600">Position</text>
+<text x="15" y="116" fill="#5b6578" font-size="11">Space: World (已有)</text>
+<text x="135" y="133" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<g>
+<rect x="168" y="46" width="92" height="72" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+<rect x="165" y="43" width="98" height="78" rx="8" fill="none" stroke="#047857" stroke-width="1.75" />
+<text x="175" y="61" fill="#0f172a" font-size="13" font-weight="600">Distance</text>
+<text x="175" y="76" fill="#5b6578" font-size="11">d</text>
+<text x="175" y="93" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">A</text>
+<text x="175" y="109" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B</text>
+<text x="253" y="93" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+</g>
+<g>
+<rect x="168" y="146" width="140" height="56" rx="4" fill="#fdf2f8" stroke="#be185d" stroke-width="1.25" />
+<rect x="165" y="143" width="146" height="62" rx="8" fill="none" stroke="#047857" stroke-width="1.75" />
+<text x="175" y="161" fill="#0f172a" font-size="13" font-weight="600">RippleFadeDistance</text>
+<text x="175" y="176" fill="#334155" font-size="11">Property</text>
+<text x="301" y="193" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+</g>
+<g>
+<rect x="334" y="56" width="118" height="74" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+<rect x="331" y="53" width="124" height="80" rx="8" fill="none" stroke="#047857" stroke-width="1.75" />
+<text x="341" y="71" fill="#0f172a" font-size="13" font-weight="600">Smoothstep</text>
+<text x="341" y="89" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Edge1 = 0</text>
+<text x="341" y="105" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Edge2</text>
+<text x="341" y="121" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">In</text>
+<text x="445" y="89" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+</g>
+<g>
+<rect x="476" y="64" width="92" height="56" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+<rect x="473" y="61" width="98" height="62" rx="8" fill="none" stroke="#047857" stroke-width="1.75" />
+<text x="483" y="79" fill="#0f172a" font-size="13" font-weight="600">One Minus</text>
+<text x="483" y="94" fill="#5b6578" font-size="11">F</text>
+<text x="483" y="111" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">In</text>
+<text x="561" y="111" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+</g>
+<rect x="476" y="156" width="118" height="56" rx="4" fill="#fdf2f8" stroke="#be185d" stroke-width="1.25" />
+<text x="483" y="171" fill="#0f172a" font-size="13" font-weight="600">RippleStrength</text>
+<text x="483" y="186" fill="#334155" font-size="11">Property (已有)</text>
+<text x="587" y="203" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<g>
+<rect x="600" y="86" width="84" height="58" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+<rect x="597" y="83" width="90" height="64" rx="8" fill="none" stroke="#047857" stroke-width="1.75" />
+<text x="607" y="101" fill="#0f172a" font-size="13" font-weight="600">Multiply</text>
+<text x="607" y="119" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">A</text>
+<text x="607" y="135" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B</text>
+<text x="677" y="119" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+</g>
+<rect x="712" y="26" width="120" height="72" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+<text x="719" y="41" fill="#0f172a" font-size="13" font-weight="600">Normal Strength</text>
+<text x="719" y="56" fill="#5b6578" font-size="11">第四步的</text>
+<text x="719" y="73" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">In</text>
+<text x="719" y="89" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Strength</text>
+<text x="825" y="73" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+</svg>

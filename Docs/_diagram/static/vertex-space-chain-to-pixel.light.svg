@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 152" width="840" height="152" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  f1: blue / blue-soft
+  f2: violet / violet-soft</desc>
+  <defs><marker id="ah-line-strong" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#cbd5e1" /></marker></defs>
+  <rect x="1" y="1" width="838" height="150" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+  <path d="M 116 65 L 148 65" fill="none" stroke="#cbd5e1" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+  <path d="M 260 65 L 292 65" fill="none" stroke="#cbd5e1" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+  <path d="M 404 65 L 436 65" fill="none" stroke="#cbd5e1" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+  <path d="M 548 65 L 580 65" fill="none" stroke="#cbd5e1" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+  <path d="M 692 65 L 724 65" fill="none" stroke="#cbd5e1" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+  <rect x="4" y="30" width="112" height="70" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.25" />
+  <text x="12" y="52" fill="#0f172a" font-size="13" font-weight="600">object space</text>
+  <text x="12" y="72" fill="#334155" font-size="11">物件自己的</text>
+  <text x="12" y="88" fill="#334155" font-size="11">原點與軸</text>
+  <rect x="148" y="30" width="112" height="70" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+  <text x="156" y="52" fill="#0f172a" font-size="13" font-weight="600">world space</text>
+  <text x="156" y="72" fill="#5b6578" font-size="11">整個場景共用</text>
+  <text x="156" y="88" fill="#5b6578" font-size="11">單位公尺</text>
+  <rect x="292" y="30" width="112" height="70" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+  <text x="300" y="52" fill="#0f172a" font-size="13" font-weight="600">view space</text>
+  <text x="300" y="72" fill="#5b6578" font-size="11">攝影機在原點</text>
+  <text x="300" y="88" fill="#5b6578" font-size="11">看向 −Z</text>
+  <rect x="436" y="30" width="112" height="70" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+  <text x="444" y="52" fill="#0f172a" font-size="13" font-weight="600">clip space</text>
+  <text x="444" y="72" fill="#5b6578" font-size="11">(x, y, z, w)</text>
+  <text x="444" y="88" fill="#5b6578" font-size="11">w = 距離</text>
+  <rect x="580" y="30" width="112" height="70" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+  <text x="588" y="52" fill="#0f172a" font-size="13" font-weight="600">NDC</text>
+  <text x="588" y="72" fill="#5b6578" font-size="11">畫面內的 x、y</text>
+  <text x="588" y="88" fill="#5b6578" font-size="11">在 −1 到 1</text>
+  <rect x="724" y="30" width="112" height="70" rx="4" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.25" />
+  <text x="732" y="52" fill="#0f172a" font-size="13" font-weight="600">螢幕</text>
+  <text x="732" y="72" fill="#334155" font-size="11">像素位置</text>
+  <text x="132" y="58" text-anchor="middle" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">M</text>
+  <text x="276" y="58" text-anchor="middle" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">V</text>
+  <text x="420" y="58" text-anchor="middle" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">P</text>
+  <text x="564" y="58" text-anchor="middle" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">÷ w</text>
+  <text x="708" y="58" text-anchor="middle" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">換算</text>
+  <text x="276" y="126" text-anchor="middle" fill="#5b6578" font-size="11">前三步：乘上 4 × 4 矩陣</text>
+  <text x="564" y="126" text-anchor="middle" fill="#5b6578" font-size="11">第四步：除以 w</text>
+</svg>

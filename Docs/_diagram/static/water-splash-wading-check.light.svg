@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 244" width="840" height="244" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  cost: amber / amber-soft
+  f4: cyan / cyan-soft</desc>
+  <defs><marker id="ah-line-strong" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#cbd5e1" /></marker></defs>
+  <rect x="1" y="1" width="838" height="242" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+  <text x="140" y="30" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="600">預期</text>
+<defs><clipPath id="wsw0"><rect x="19" y="40" width="242" height="148" /></clipPath></defs>
+<rect x="19" y="40" width="242" height="148" fill="#0e7490" fill-opacity="0.3" stroke="none" />
+<defs><clipPath id="wsw0L0"><rect x="19" y="40" width="160" height="148" /></clipPath><clipPath id="wsw0R0"><rect x="179" y="40" width="82" height="148" /></clipPath></defs>
+<defs><clipPath id="wsw0L1"><rect x="19" y="40" width="130" height="148" /></clipPath><clipPath id="wsw0R1"><rect x="149" y="40" width="112" height="148" /></clipPath></defs>
+<defs><clipPath id="wsw0L2"><rect x="19" y="40" width="100" height="148" /></clipPath><clipPath id="wsw0R2"><rect x="119" y="40" width="142" height="148" /></clipPath></defs>
+<defs><clipPath id="wsw0L3"><rect x="19" y="40" width="70" height="148" /></clipPath><clipPath id="wsw0R3"><rect x="89" y="40" width="172" height="148" /></clipPath></defs>
+<g clip-path="url(#wsw0)">
+<g clip-path="url(#wsw0L0)"><circle cx="179" cy="116" r="20" fill="none" stroke="#ffffff" stroke-opacity="0.60" stroke-width="2" /><circle cx="179" cy="116" r="12" fill="none" stroke="#0f172a" stroke-opacity="0.40" stroke-width="2" /></g>
+<g clip-path="url(#wsw0R0)"><circle cx="179" cy="116" r="20" fill="none" stroke="#0f172a" stroke-opacity="0.40" stroke-width="2" /><circle cx="179" cy="116" r="12" fill="none" stroke="#ffffff" stroke-opacity="0.60" stroke-width="2" /></g>
+<g clip-path="url(#wsw0L1)"><circle cx="149" cy="116" r="36" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="2" /><circle cx="149" cy="116" r="28" fill="none" stroke="#0f172a" stroke-opacity="0.30" stroke-width="2" /></g>
+<g clip-path="url(#wsw0R1)"><circle cx="149" cy="116" r="36" fill="none" stroke="#0f172a" stroke-opacity="0.30" stroke-width="2" /><circle cx="149" cy="116" r="28" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="2" /></g>
+<g clip-path="url(#wsw0L2)"><circle cx="119" cy="116" r="52" fill="none" stroke="#ffffff" stroke-opacity="0.30" stroke-width="2" /><circle cx="119" cy="116" r="44" fill="none" stroke="#0f172a" stroke-opacity="0.20" stroke-width="2" /></g>
+<g clip-path="url(#wsw0R2)"><circle cx="119" cy="116" r="52" fill="none" stroke="#0f172a" stroke-opacity="0.20" stroke-width="2" /><circle cx="119" cy="116" r="44" fill="none" stroke="#ffffff" stroke-opacity="0.30" stroke-width="2" /></g>
+<g clip-path="url(#wsw0L3)"><circle cx="89" cy="116" r="68" fill="none" stroke="#ffffff" stroke-opacity="0.17" stroke-width="2" /><circle cx="89" cy="116" r="60" fill="none" stroke="#0f172a" stroke-opacity="0.11" stroke-width="2" /></g>
+<g clip-path="url(#wsw0R3)"><circle cx="89" cy="116" r="68" fill="none" stroke="#0f172a" stroke-opacity="0.11" stroke-width="2" /><circle cx="89" cy="116" r="60" fill="none" stroke="#ffffff" stroke-opacity="0.17" stroke-width="2" /></g>
+</g>
+<circle cx="209" cy="116" r="5" fill="#0f172a" fill-opacity="0.7" stroke="none" />
+<path d="M 218 116 H 241" fill="none" stroke="#cbd5e1" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+<text x="140" y="206" text-anchor="middle" fill="#5b6578" font-size="11">身後連成一串只有起伏的環，</text>
+<text x="140" y="221" text-anchor="middle" fill="#5b6578" font-size="11">越舊越大越淡</text>
+<text x="420" y="30" text-anchor="middle" fill="#b25209" font-size="11" font-weight="600">錯誤：站著不動也一直冒</text>
+<defs><clipPath id="wsw1"><rect x="299" y="40" width="242" height="148" /></clipPath></defs>
+<rect x="299" y="40" width="242" height="148" fill="#0e7490" fill-opacity="0.3" stroke="none" />
+<defs><clipPath id="wsw1L0"><rect x="299" y="40" width="121" height="148" /></clipPath><clipPath id="wsw1R0"><rect x="420" y="40" width="121" height="148" /></clipPath></defs>
+<defs><clipPath id="wsw1L1"><rect x="299" y="40" width="121" height="148" /></clipPath><clipPath id="wsw1R1"><rect x="420" y="40" width="121" height="148" /></clipPath></defs>
+<defs><clipPath id="wsw1L2"><rect x="299" y="40" width="121" height="148" /></clipPath><clipPath id="wsw1R2"><rect x="420" y="40" width="121" height="148" /></clipPath></defs>
+<defs><clipPath id="wsw1L3"><rect x="299" y="40" width="121" height="148" /></clipPath><clipPath id="wsw1R3"><rect x="420" y="40" width="121" height="148" /></clipPath></defs>
+<g clip-path="url(#wsw1)">
+<g clip-path="url(#wsw1L0)"><circle cx="420" cy="116" r="14" fill="none" stroke="#ffffff" stroke-opacity="0.60" stroke-width="2" /><circle cx="420" cy="116" r="6" fill="none" stroke="#0f172a" stroke-opacity="0.40" stroke-width="2" /></g>
+<g clip-path="url(#wsw1R0)"><circle cx="420" cy="116" r="14" fill="none" stroke="#0f172a" stroke-opacity="0.40" stroke-width="2" /><circle cx="420" cy="116" r="6" fill="none" stroke="#ffffff" stroke-opacity="0.60" stroke-width="2" /></g>
+<g clip-path="url(#wsw1L1)"><circle cx="420" cy="116" r="28" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="2" /><circle cx="420" cy="116" r="20" fill="none" stroke="#0f172a" stroke-opacity="0.30" stroke-width="2" /></g>
+<g clip-path="url(#wsw1R1)"><circle cx="420" cy="116" r="28" fill="none" stroke="#0f172a" stroke-opacity="0.30" stroke-width="2" /><circle cx="420" cy="116" r="20" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="2" /></g>
+<g clip-path="url(#wsw1L2)"><circle cx="420" cy="116" r="42" fill="none" stroke="#ffffff" stroke-opacity="0.30" stroke-width="2" /><circle cx="420" cy="116" r="34" fill="none" stroke="#0f172a" stroke-opacity="0.20" stroke-width="2" /></g>
+<g clip-path="url(#wsw1R2)"><circle cx="420" cy="116" r="42" fill="none" stroke="#0f172a" stroke-opacity="0.20" stroke-width="2" /><circle cx="420" cy="116" r="34" fill="none" stroke="#ffffff" stroke-opacity="0.30" stroke-width="2" /></g>
+<g clip-path="url(#wsw1L3)"><circle cx="420" cy="116" r="56" fill="none" stroke="#ffffff" stroke-opacity="0.17" stroke-width="2" /><circle cx="420" cy="116" r="48" fill="none" stroke="#0f172a" stroke-opacity="0.11" stroke-width="2" /></g>
+<g clip-path="url(#wsw1R3)"><circle cx="420" cy="116" r="56" fill="none" stroke="#0f172a" stroke-opacity="0.11" stroke-width="2" /><circle cx="420" cy="116" r="48" fill="none" stroke="#ffffff" stroke-opacity="0.17" stroke-width="2" /></g>
+</g>
+<circle cx="420" cy="116" r="5" fill="#0f172a" fill-opacity="0.7" stroke="none" />
+<text x="420" y="206" text-anchor="middle" fill="#5b6578" font-size="11">Bottom、Top 沒有</text>
+<text x="420" y="221" text-anchor="middle" fill="#5b6578" font-size="11">夾住水面</text>
+<text x="700" y="30" text-anchor="middle" fill="#b25209" font-size="11" font-weight="600">錯誤：走進水裡沒有環</text>
+<defs><clipPath id="wsw2"><rect x="579" y="40" width="242" height="148" /></clipPath></defs>
+<rect x="579" y="40" width="242" height="148" fill="#0e7490" fill-opacity="0.3" stroke="none" />
+<circle cx="769" cy="116" r="5" fill="#0f172a" fill-opacity="0.7" stroke="none" />
+<path d="M 778 116 H 801" fill="none" stroke="#cbd5e1" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+<path d="M 609 116 H 761" fill="none" stroke="#cbd5e1" stroke-width="1.4" stroke-dasharray="4 3" />
+<text x="700" y="206" text-anchor="middle" fill="#5b6578" font-size="11">掛在不會動的</text>
+<text x="700" y="221" text-anchor="middle" fill="#5b6578" font-size="11">子物件上</text>
+</svg>

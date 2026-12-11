@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 248" width="840" height="248" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  cost: amber / amber-soft
+  f4: cyan / cyan-soft</desc>
+  <defs><marker id="ah-line-strong" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#cbd5e1" /></marker></defs>
+  <rect x="1" y="1" width="838" height="246" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+  <text x="106.5" y="30" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="600">預期：落水</text>
+<defs><clipPath id="iro0"><rect x="13" y="42" width="187" height="150" /></clipPath></defs>
+<rect x="13" y="42" width="187" height="150" fill="#0e7490" fill-opacity="0.3" stroke="none" />
+<path d="M 21.1 63.5 h 6 M 134.6 67.1 h 4.6 M 58.2 152.5 h 4.7 M 144.2 139.4 h 4.7 M 109.5 109.8 h 6.1 M 187.4 60.8 h 4.1 M 177.8 103.6 h 5 M 74.8 98.4 h 8.8 M 54.5 77.9 h 6.9 M 111.5 179.6 h 8.2 M 79.1 76.1 h 8.2 M 186.1 52.2 h 7.7 M 165.8 137.9 h 5.1 M 153.6 148.7 h 5 M 127.3 78.2 h 4.2 M 75.8 94.1 h 6 M 128.3 163.4 h 8.8 M 184 185.1 h 7.9 M 70.8 72.3 h 7.1 M 111.2 141.1 h 4.5 M 51.6 175.1 h 7 M 136.5 61.2 h 6 M 172.8 137.6 h 9 M 52.3 110.8 h 8 M 94.2 156.9 h 6.8 M 38.9 61.6 h 8.9 M 39.2 74.8 h 5.7 M 139.6 165.9 h 6.4 M 103.2 156.8 h 5.4 M 81.9 132.6 h 7.2 M 25.4 63.5 h 4.7 M 141.5 143.6 h 8.9 M 148.7 83.2 h 7.8 M 185.5 96.1 h 4.1 M 82.4 87 h 4.9 M 26.6 65.2 h 8.3" stroke="#0f172a" stroke-opacity="0.18" stroke-width="1" fill="none" />
+<defs><clipPath id="iroBL"><rect x="13" y="42" width="93.5" height="150" /></clipPath><clipPath id="iroBR"><rect x="106.5" y="42" width="93.5" height="150" /></clipPath></defs>
+<g clip-path="url(#iroBL)"><circle cx="106.5" cy="118" r="44" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2" /><circle cx="106.5" cy="118" r="32" fill="none" stroke="#0f172a" stroke-opacity="0.28" stroke-width="2" /></g>
+<g clip-path="url(#iroBR)"><circle cx="106.5" cy="118" r="44" fill="none" stroke="#0f172a" stroke-opacity="0.28" stroke-width="2" /><circle cx="106.5" cy="118" r="32" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2" /></g>
+<circle cx="106.5" cy="118" r="38" fill="none" stroke="#ffffff" stroke-width="2" />
+<rect x="98.1" y="109.7" width="4.1" height="4.1" fill="#ffffff" stroke="#5b6578" stroke-width="1" />
+<rect x="112.6" y="112.7" width="4.3" height="4.3" fill="#ffffff" stroke="#5b6578" stroke-width="1" />
+<rect x="109.8" y="116.8" width="4.4" height="4.4" fill="#ffffff" stroke="#5b6578" stroke-width="1" />
+<rect x="98.7" y="107.9" width="2.7" height="2.7" fill="#ffffff" stroke="#5b6578" stroke-width="1" />
+<rect x="101.8" y="116.8" width="3.6" height="3.6" fill="#ffffff" stroke="#5b6578" stroke-width="1" />
+<rect x="104.9" y="116.5" width="2.9" height="2.9" fill="#ffffff" stroke="#5b6578" stroke-width="1" />
+<rect x="102.5" y="126.8" width="4" height="4" fill="#ffffff" stroke="#5b6578" stroke-width="1" />
+<rect x="110.3" y="124.7" width="2.8" height="2.8" fill="#ffffff" stroke="#5b6578" stroke-width="1" />
+<rect x="104.1" y="115.7" width="2.5" height="2.5" fill="#ffffff" stroke="#5b6578" stroke-width="1" />
+<rect x="106.8" y="114.7" width="2.9" height="2.9" fill="#ffffff" stroke="#5b6578" stroke-width="1" />
+<rect x="115.4" y="115.3" width="3.1" height="3.1" fill="#ffffff" stroke="#5b6578" stroke-width="1" />
+<rect x="110.9" y="114.5" width="3.9" height="3.9" fill="#ffffff" stroke="#5b6578" stroke-width="1" />
+<rect x="107.7" y="126.9" width="3.9" height="3.9" fill="#ffffff" stroke="#5b6578" stroke-width="1" />
+<rect x="115.4" y="114.2" width="3.1" height="3.1" fill="#ffffff" stroke="#5b6578" stroke-width="1" />
+<text x="106.5" y="210" text-anchor="middle" fill="#5b6578" font-size="11">水花加上有起伏的環，</text>
+<text x="106.5" y="225" text-anchor="middle" fill="#5b6578" font-size="11">沿著中線是白色環帶</text>
+<text x="315.5" y="30" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="600">預期：涉水</text>
+<defs><clipPath id="iro1"><rect x="222" y="42" width="187" height="150" /></clipPath></defs>
+<rect x="222" y="42" width="187" height="150" fill="#0e7490" fill-opacity="0.3" stroke="none" />
+<path d="M 241.1 77.5 h 5.5 M 380.1 116.5 h 7.6 M 244.9 118.2 h 8.2 M 316.4 178.4 h 8.4 M 290.7 48.1 h 7.8 M 249.4 49.3 h 7.7 M 370.4 163.4 h 8.8 M 262.1 59.2 h 4.6 M 393.2 63.4 h 4.8 M 231.4 54.8 h 4.2 M 287.7 70.5 h 5.5 M 385 71.1 h 8.1 M 352.8 126.5 h 6.9 M 358.2 129 h 5.1 M 283.7 81.7 h 6 M 394.8 106.9 h 4.3 M 308.6 160.2 h 6.2 M 346.7 60.5 h 4.3 M 339.8 54.7 h 5.5 M 293 74.7 h 4.2 M 229.1 179.3 h 7.4 M 388.9 115.9 h 8.8 M 373.8 133.3 h 6.6 M 314 79.1 h 5.9 M 350.2 74.9 h 8.2 M 314.2 131.4 h 8.1 M 337.2 67 h 5.2 M 228.2 51.8 h 8.8 M 328.2 181.7 h 7.9 M 281.4 181.5 h 8.6 M 305.1 59.5 h 5.6 M 256.1 98.5 h 4.4 M 348.5 183.2 h 5.1 M 359.8 128.6 h 6.4 M 381.3 100.1 h 8.1 M 233.9 181.2 h 4.9" stroke="#0f172a" stroke-opacity="0.18" stroke-width="1" fill="none" />
+<defs><clipPath id="iro1L0"><rect x="222" y="42" width="120" height="150" /></clipPath><clipPath id="iro1R0"><rect x="342" y="42" width="67" height="150" /></clipPath></defs>
+<defs><clipPath id="iro1L1"><rect x="222" y="42" width="90" height="150" /></clipPath><clipPath id="iro1R1"><rect x="312" y="42" width="97" height="150" /></clipPath></defs>
+<defs><clipPath id="iro1L2"><rect x="222" y="42" width="60" height="150" /></clipPath><clipPath id="iro1R2"><rect x="282" y="42" width="127" height="150" /></clipPath></defs>
+<defs><clipPath id="iro1L3"><rect x="222" y="42" width="30" height="150" /></clipPath><clipPath id="iro1R3"><rect x="252" y="42" width="157" height="150" /></clipPath></defs>
+<g clip-path="url(#iro1)">
+<g clip-path="url(#iro1L0)"><circle cx="342" cy="118" r="20" fill="none" stroke="#ffffff" stroke-opacity="0.60" stroke-width="2" /><circle cx="342" cy="118" r="12" fill="none" stroke="#0f172a" stroke-opacity="0.40" stroke-width="2" /></g>
+<g clip-path="url(#iro1R0)"><circle cx="342" cy="118" r="20" fill="none" stroke="#0f172a" stroke-opacity="0.40" stroke-width="2" /><circle cx="342" cy="118" r="12" fill="none" stroke="#ffffff" stroke-opacity="0.60" stroke-width="2" /></g>
+<g clip-path="url(#iro1L1)"><circle cx="312" cy="118" r="36" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="2" /><circle cx="312" cy="118" r="28" fill="none" stroke="#0f172a" stroke-opacity="0.30" stroke-width="2" /></g>
+<g clip-path="url(#iro1R1)"><circle cx="312" cy="118" r="36" fill="none" stroke="#0f172a" stroke-opacity="0.30" stroke-width="2" /><circle cx="312" cy="118" r="28" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="2" /></g>
+<g clip-path="url(#iro1L2)"><circle cx="282" cy="118" r="52" fill="none" stroke="#ffffff" stroke-opacity="0.30" stroke-width="2" /><circle cx="282" cy="118" r="44" fill="none" stroke="#0f172a" stroke-opacity="0.20" stroke-width="2" /></g>
+<g clip-path="url(#iro1R2)"><circle cx="282" cy="118" r="52" fill="none" stroke="#0f172a" stroke-opacity="0.20" stroke-width="2" /><circle cx="282" cy="118" r="44" fill="none" stroke="#ffffff" stroke-opacity="0.30" stroke-width="2" /></g>
+<g clip-path="url(#iro1L3)"><circle cx="252" cy="118" r="68" fill="none" stroke="#ffffff" stroke-opacity="0.17" stroke-width="2" /><circle cx="252" cy="118" r="60" fill="none" stroke="#0f172a" stroke-opacity="0.11" stroke-width="2" /></g>
+<g clip-path="url(#iro1R3)"><circle cx="252" cy="118" r="68" fill="none" stroke="#0f172a" stroke-opacity="0.11" stroke-width="2" /><circle cx="252" cy="118" r="60" fill="none" stroke="#ffffff" stroke-opacity="0.17" stroke-width="2" /></g>
+</g>
+<circle cx="372" cy="118" r="5" fill="#0f172a" fill-opacity="0.7" stroke="none" />
+<path d="M 380 118 H 400" fill="none" stroke="#cbd5e1" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+<text x="315.5" y="210" text-anchor="middle" fill="#5b6578" font-size="11">身後一串只有起伏的環，</text>
+<text x="315.5" y="225" text-anchor="middle" fill="#5b6578" font-size="11">站著不動就停</text>
+<text x="524.5" y="30" text-anchor="middle" fill="#b25209" font-size="11" font-weight="600">錯誤：只有白色環帶</text>
+<defs><clipPath id="iro2"><rect x="431" y="42" width="187" height="150" /></clipPath></defs>
+<rect x="431" y="42" width="187" height="150" fill="#0e7490" fill-opacity="0.3" stroke="none" />
+<path d="M 533.4 135.2 h 8.1 M 483.9 138 h 8.5 M 590.6 73.7 h 7.3 M 541.3 117.5 h 8.8 M 526.3 109.4 h 8.7 M 544.4 89.6 h 5.5 M 520.8 55.3 h 7 M 561.4 106.8 h 8.2 M 593.8 124.7 h 7.4 M 456.8 55.7 h 8.9 M 485.1 77.4 h 8.5 M 563.7 65 h 5.6 M 478 85.6 h 4 M 525.7 90 h 6 M 468.3 63.2 h 4.2 M 584.5 151.1 h 6.8 M 457.9 68.6 h 4.6 M 490.5 55.9 h 5.4 M 471.3 74.6 h 7.3 M 514.4 113.3 h 5.8 M 528.1 156.4 h 5.5 M 448.9 114.4 h 5.9 M 568.9 63.3 h 8.4 M 439.5 122.8 h 6.2 M 490.3 170.7 h 7.5 M 464.6 116.3 h 7.1 M 442.7 60.1 h 7 M 560.3 111.9 h 6.1 M 522.7 84 h 8.4 M 599.5 114.5 h 4.1 M 504.1 158.8 h 5.6 M 454.8 73.6 h 7.6 M 542.1 87.5 h 7.1 M 565.6 181.3 h 8.2 M 510.3 159.7 h 8.6 M 583.9 151.6 h 6.9" stroke="#0f172a" stroke-opacity="0.18" stroke-width="1" fill="none" />
+<circle cx="524.5" cy="118" r="38" fill="none" stroke="#ffffff" stroke-width="2" />
+<circle cx="524.5" cy="118" r="4" fill="#0f172a" fill-opacity="0.7" stroke="none" />
+<text x="524.5" y="210" text-anchor="middle" fill="#5b6578" font-size="11">Normal Blend 沒接到</text>
+<text x="524.5" y="225" text-anchor="middle" fill="#5b6578" font-size="11">Normal block (第三步)</text>
+<text x="733.5" y="30" text-anchor="middle" fill="#b25209" font-size="11" font-weight="600">錯誤：落水沒有環</text>
+<defs><clipPath id="iro3"><rect x="640" y="42" width="187" height="150" /></clipPath></defs>
+<rect x="640" y="42" width="187" height="150" fill="#0e7490" fill-opacity="0.3" stroke="none" />
+<path d="M 735.4 128.8 h 8.2 M 797.9 169.7 h 5.8 M 806.4 106.5 h 5.5 M 662 118.6 h 4.8 M 692.3 132.3 h 7.9 M 773.2 59.9 h 4.3 M 689.1 124.2 h 8.2 M 781.3 176.9 h 6.9 M 753.6 88.3 h 5.6 M 680.8 121.9 h 7 M 742.9 102.1 h 6.1 M 688 160.5 h 6.9 M 772.5 160 h 5.4 M 665.8 87 h 8.5 M 779.8 104 h 7.9 M 703.8 167.4 h 4.5 M 771.2 183.3 h 6.1 M 724.1 66.1 h 5.4 M 685.5 88.9 h 4.3 M 696.6 62.4 h 6.6 M 714.7 79.4 h 8.7 M 698.3 121.3 h 8.5 M 774.2 181.3 h 7 M 793.2 57 h 7.7 M 702.8 92.3 h 7.8 M 771.4 95.2 h 5.8 M 693.1 176.9 h 7.1 M 689.9 121.5 h 4.3 M 691.6 117.2 h 8.9 M 791 123.6 h 7.8 M 688.6 143.8 h 9 M 672 176.7 h 8.9 M 708.2 160.3 h 8.9 M 671 112.1 h 7 M 780.2 84.7 h 7.8 M 765 166.4 h 7.7" stroke="#0f172a" stroke-opacity="0.18" stroke-width="1" fill="none" />
+<circle cx="733.5" cy="118" r="4" fill="#0f172a" fill-opacity="0.7" stroke="none" />
+<text x="733.5" y="210" text-anchor="middle" fill="#5b6578" font-size="11">Foam 沒接進泡沫遮罩</text>
+<text x="733.5" y="225" text-anchor="middle" fill="#5b6578" font-size="11">(第二步)</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 676 342" width="676" height="342" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  f2: violet / violet-soft
+  f3: pink / pink-soft
+  f4: cyan / cyan-soft
+  這一步新增: emerald (新增的 node 與 line)</desc>
+  <rect x="1" y="1" width="674" height="340" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+  <path d="M 122 55 C 168.4 55 191.6 139 238 139" fill="none" stroke="#047857" stroke-width="1.4" />
+  <path d="M 122 117 C 168.4 117 191.6 155 238 155" fill="none" stroke="#047857" stroke-width="1.4" />
+  <path d="M 122 179 C 168.4 179 191.6 171 238 171" fill="none" stroke="#047857" stroke-width="1.4" />
+  <path d="M 122 241 C 168.4 241 191.6 187 238 187" fill="none" stroke="#047857" stroke-width="1.4" />
+  <path d="M 122 303 C 168.4 303 191.6 203 238 203" fill="none" stroke="#047857" stroke-width="1.4" />
+  <path d="M 438 139 C 478 139 498 139 538 139" fill="none" stroke="#047857" stroke-width="1.4" />
+  <rect x="26" y="26" width="96" height="42" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+  <rect x="23" y="23" width="102" height="48" rx="8" fill="none" stroke="#047857" stroke-width="1.75" />
+  <text x="33" y="41" fill="#0f172a" font-size="13" font-weight="600">Time</text>
+  <text x="115" y="59" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Time</text>
+  <rect x="26" y="74" width="96" height="56" rx="4" fill="#fdf2f8" stroke="#be185d" stroke-width="1.25" />
+  <text x="33" y="89" fill="#0f172a" font-size="13" font-weight="600">Speed</text>
+  <text x="33" y="104" fill="#334155" font-size="11">Property</text>
+  <text x="115" y="121" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="26" y="136" width="96" height="56" rx="4" fill="#fdf2f8" stroke="#be185d" stroke-width="1.25" />
+  <rect x="23" y="133" width="102" height="62" rx="8" fill="none" stroke="#047857" stroke-width="1.75" />
+  <text x="33" y="151" fill="#0f172a" font-size="13" font-weight="600">Steps</text>
+  <text x="33" y="166" fill="#334155" font-size="11">Property</text>
+  <text x="115" y="183" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="26" y="198" width="96" height="56" rx="4" fill="#fdf2f8" stroke="#be185d" stroke-width="1.25" />
+  <text x="33" y="213" fill="#0f172a" font-size="13" font-weight="600">ColorA</text>
+  <text x="33" y="228" fill="#334155" font-size="11">Property</text>
+  <text x="115" y="245" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="26" y="260" width="96" height="56" rx="4" fill="#fdf2f8" stroke="#be185d" stroke-width="1.25" />
+  <text x="33" y="275" fill="#0f172a" font-size="13" font-weight="600">ColorB</text>
+  <text x="33" y="290" fill="#334155" font-size="11">Property</text>
+  <text x="115" y="307" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="238" y="96" width="200" height="120" rx="4" fill="#ecfeff" stroke="#0e7490" stroke-width="1.25" />
+  <rect x="235" y="93" width="206" height="126" rx="8" fill="none" stroke="#047857" stroke-width="1.75" />
+  <text x="245" y="111" fill="#0f172a" font-size="13" font-weight="600">ColorSteps</text>
+  <text x="245" y="126" fill="#334155" font-size="11">Custom Function</text>
+  <text x="245" y="143" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Seconds</text>
+  <text x="245" y="159" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Speed</text>
+  <text x="245" y="175" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Steps</text>
+  <text x="245" y="191" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">ColorA</text>
+  <text x="245" y="207" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">ColorB</text>
+  <text x="431" y="143" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Color</text>
+  <rect x="538" y="96" width="110" height="56" rx="4" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.25" />
+  <text x="545" y="111" fill="#0f172a" font-size="13" font-weight="600">Fragment</text>
+  <text x="545" y="126" fill="#334155" font-size="11">Master Stack</text>
+  <text x="545" y="143" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Base Color</text>
+</svg>

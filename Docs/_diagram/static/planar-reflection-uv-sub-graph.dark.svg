@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 362" width="840" height="362" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  f1: blue / blue-soft
+  f3: pink / pink-soft
+  這一步新增: emerald (新增的 node 與 line)</desc>
+  <rect x="1" y="1" width="838" height="360" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1" />
+  <g>
+<path d="M 151 73 C 190 73 190 73 230 73" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 151 153 C 190 153 190 89 230 89" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 151 233 C 190 233 190 105 230 105" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 151 313 C 190 313 190 121 230 121" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<path d="M 151 153 C 190 153 190 203 230 203" fill="none" stroke="#334155" stroke-width="1.4" />
+<path d="M 151 153 C 190 153 190 279 230 279" fill="none" stroke="#334155" stroke-width="1.4" />
+<g>
+<path d="M 423 73 C 440 73 440 139 457 139 H 680" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<path d="M 643 73 C 660 73 660 123 680 123" fill="none" stroke="#334155" stroke-width="1.4" />
+<rect x="8" y="26" width="143" height="56" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="15" y="41" fill="#e2e8f0" font-size="13" font-weight="600">Screen Position</text>
+<text x="15" y="56" fill="#94a3b8" font-size="11">Default (已有)</text>
+<text x="144" y="73" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="8" y="106" width="143" height="56" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="15" y="121" fill="#e2e8f0" font-size="13" font-weight="600">Transform</text>
+<text x="15" y="136" fill="#94a3b8" font-size="11">Tangent → World</text>
+<text x="15" y="153" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">In</text>
+<text x="144" y="153" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="8" y="186" width="143" height="56" rx="4" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+<text x="15" y="201" fill="#e2e8f0" font-size="13" font-weight="600">PlanarDistortion</text>
+<text x="15" y="216" fill="#cbd5e1" font-size="11">Property</text>
+<text x="144" y="233" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="8" y="266" width="143" height="56" rx="4" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+<text x="15" y="281" fill="#e2e8f0" font-size="13" font-weight="600">PlanarEdgeFade</text>
+<text x="15" y="296" fill="#cbd5e1" font-size="11">Property</text>
+<text x="144" y="313" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<g>
+<rect x="230" y="26" width="193" height="106" rx="4" fill="#14233c" stroke="#60a5fa" stroke-width="1.25" />
+<rect x="227" y="23" width="199" height="112" rx="8" fill="none" stroke="#34d399" stroke-width="1.75" />
+<text x="237" y="41" fill="#e2e8f0" font-size="13" font-weight="600">SSG_PlanarReflectionUV</text>
+<text x="237" y="56" fill="#cbd5e1" font-size="11">Sub Graph</text>
+<text x="237" y="73" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">ScreenPosition</text>
+<text x="237" y="89" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">NormalWS</text>
+<text x="237" y="105" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Distortion</text>
+<text x="237" y="121" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">EdgeFade</text>
+<text x="416" y="73" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">UV</text>
+</g>
+<rect x="230" y="156" width="193" height="56" rx="4" fill="#14233c" stroke="#60a5fa" stroke-width="1.25" />
+<text x="237" y="171" fill="#e2e8f0" font-size="13" font-weight="600">SSG_RefractionUV</text>
+<text x="237" y="186" fill="#cbd5e1" font-size="11">已有，只畫一個接口</text>
+<text x="237" y="203" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">NormalWS</text>
+<rect x="230" y="232" width="193" height="56" rx="4" fill="#14233c" stroke="#60a5fa" stroke-width="1.25" />
+<text x="237" y="247" fill="#e2e8f0" font-size="13" font-weight="600">SSG_Fresnel</text>
+<text x="237" y="262" fill="#cbd5e1" font-size="11">已有，只畫一個接口</text>
+<text x="237" y="279" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">NormalWS</text>
+<rect x="470" y="26" width="173" height="56" rx="4" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+<text x="477" y="41" fill="#e2e8f0" font-size="13" font-weight="600">PlanarReflectionTexture</text>
+<text x="477" y="56" fill="#cbd5e1" font-size="11">Texture2D Property，Global</text>
+<text x="636" y="73" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="680" y="76" width="150" height="88" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="687" y="91" fill="#e2e8f0" font-size="13" font-weight="600">Sample Texture 2D</text>
+<text x="687" y="106" fill="#94a3b8" font-size="11">C<tspan dy="3" font-size="6.6">planar</tspan></text>
+<text x="687" y="123" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Texture</text>
+<text x="687" y="139" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">UV</text>
+<text x="687" y="155" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Sampler</text>
+<text x="823" y="123" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">RGBA</text>
+<text x="470" y="196" fill="#94a3b8" font-size="11">RGBA 之後的 F<tspan dy="3" font-size="6.6">r</tspan><tspan dy="-3"> × 倒影、Emission + 倒影、</tspan></text>
+<text x="470" y="212" fill="#94a3b8" font-size="11">Keyword 照舊，不畫</text>
+</svg>

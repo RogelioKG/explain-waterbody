@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 756 247" width="756" height="247" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  f1: blue / blue-soft
+  f3: pink / pink-soft</desc>
+  <defs><marker id="ah-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#60a5fa" /></marker><marker id="ah-pink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#f472b6" /></marker></defs>
+  <rect x="1" y="1" width="754" height="245" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1" />
+  <path d="M 48 166 H 348" fill="none" stroke="#334155" stroke-width="2" />
+  <path d="M 58 52 L 73 78" fill="#261d34" stroke="#f472b6" stroke-width="1.75" marker-end="url(#ah-pink)" />
+  <path d="M 74 52 L 89 78" fill="#261d34" stroke="#f472b6" stroke-width="1.75" marker-end="url(#ah-pink)" />
+  <path d="M 90 52 L 105 78" fill="#261d34" stroke="#f472b6" stroke-width="1.75" marker-end="url(#ah-pink)" />
+  <text x="114" y="68" fill="#94a3b8" font-size="11">光</text>
+  <path d="M 66.8 164 L 66.8 132" fill="#14233c" stroke="#60a5fa" stroke-width="1.75" marker-end="url(#ah-blue)" />
+  <rect x="48" y="178" width="37.5" height="18" fill="#d7d7d7" stroke="#334155" />
+  <path d="M 104.2 164 L 104.2 132" fill="#14233c" stroke="#60a5fa" stroke-width="1.75" marker-end="url(#ah-blue)" />
+  <rect x="85.5" y="178" width="37.5" height="18" fill="#d7d7d7" stroke="#334155" />
+  <path d="M 141.8 164 L 141.8 132" fill="#14233c" stroke="#60a5fa" stroke-width="1.75" marker-end="url(#ah-blue)" />
+  <rect x="123" y="178" width="37.5" height="18" fill="#d7d7d7" stroke="#334155" />
+  <path d="M 179.2 164 L 179.2 132" fill="#14233c" stroke="#60a5fa" stroke-width="1.75" marker-end="url(#ah-blue)" />
+  <rect x="160.5" y="178" width="37.5" height="18" fill="#d7d7d7" stroke="#334155" />
+  <path d="M 216.8 164 L 216.8 132" fill="#14233c" stroke="#60a5fa" stroke-width="1.75" marker-end="url(#ah-blue)" />
+  <rect x="198" y="178" width="37.5" height="18" fill="#d7d7d7" stroke="#334155" />
+  <path d="M 254.2 164 L 254.2 132" fill="#14233c" stroke="#60a5fa" stroke-width="1.75" marker-end="url(#ah-blue)" />
+  <rect x="235.5" y="178" width="37.5" height="18" fill="#d7d7d7" stroke="#334155" />
+  <path d="M 291.8 164 L 291.8 132" fill="#14233c" stroke="#60a5fa" stroke-width="1.75" marker-end="url(#ah-blue)" />
+  <rect x="273" y="178" width="37.5" height="18" fill="#d7d7d7" stroke="#334155" />
+  <path d="M 329.2 164 L 329.2 132" fill="#14233c" stroke="#60a5fa" stroke-width="1.75" marker-end="url(#ah-blue)" />
+  <rect x="310.5" y="178" width="37.5" height="18" fill="#d7d7d7" stroke="#334155" />
+  <text x="198" y="36" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">interpolation 後的 normal：都朝上</text>
+  <text x="198" y="214" text-anchor="middle" fill="#94a3b8" font-size="11">整片一樣亮</text>
+  <path d="M 408 166 H 708" fill="none" stroke="#334155" stroke-width="2" />
+  <path d="M 418 52 L 433 78" fill="#261d34" stroke="#f472b6" stroke-width="1.75" marker-end="url(#ah-pink)" />
+  <path d="M 434 52 L 449 78" fill="#261d34" stroke="#f472b6" stroke-width="1.75" marker-end="url(#ah-pink)" />
+  <path d="M 450 52 L 465 78" fill="#261d34" stroke="#f472b6" stroke-width="1.75" marker-end="url(#ah-pink)" />
+  <text x="474" y="68" fill="#94a3b8" font-size="11">光</text>
+  <path d="M 408 124.4 L 414 122 L 420 118.9 L 426 115.3 L 432 111.5 L 438 108 L 444 105.1 L 450 103 L 456 102.1 L 462 102.3 L 468 103.6 L 474 106 L 480 109.1 L 486 112.7 L 492 116.5 L 498 120 L 504 122.9 L 510 125 L 516 125.9 L 522 125.7 L 528 124.4 L 534 122 L 540 118.9 L 546 115.3 L 552 111.5 L 558 108 L 564 105.1 L 570 103 L 576 102.1 L 582 102.3 L 588 103.6 L 594 106 L 600 109.1 L 606 112.7 L 612 116.5 L 618 120 L 624 122.9 L 630 125 L 636 125.9 L 642 125.7 L 648 124.4 L 654 122 L 660 118.9 L 666 115.3 L 672 111.5 L 678 108 L 684 105.1 L 690 103 L 696 102.1 L 702 102.3 L 708 103.6" fill="none" stroke="#94a3b8" stroke-width="1.25" stroke-dasharray="4 3" />
+  <text x="708" y="92" text-anchor="end" fill="#94a3b8" font-size="11">看起來像的起伏</text>
+  <path d="M 426.8 164 L 409.8 136.9" fill="#14233c" stroke="#60a5fa" stroke-width="1.75" marker-end="url(#ah-blue)" />
+  <rect x="408" y="178" width="37.5" height="18" fill="#f0f0f0" stroke="#334155" />
+  <path d="M 464.2 164 L 470.6 132.6" fill="#14233c" stroke="#60a5fa" stroke-width="1.75" marker-end="url(#ah-blue)" />
+  <rect x="445.5" y="178" width="37.5" height="18" fill="#c0c0c0" stroke="#334155" />
+  <path d="M 501.8 164 L 515.4 135.1" fill="#14233c" stroke="#60a5fa" stroke-width="1.75" marker-end="url(#ah-blue)" />
+  <rect x="483" y="178" width="37.5" height="18" fill="#9e9e9e" stroke="#334155" />
+  <path d="M 539.2 164 L 523.5 136.1" fill="#14233c" stroke="#60a5fa" stroke-width="1.75" marker-end="url(#ah-blue)" />
+  <rect x="520.5" y="178" width="37.5" height="18" fill="#f0f0f0" stroke="#334155" />
+  <path d="M 576.8 164 L 575.4 132" fill="#14233c" stroke="#60a5fa" stroke-width="1.75" marker-end="url(#ah-blue)" />
+  <rect x="558" y="178" width="37.5" height="18" fill="#dadada" stroke="#334155" />
+  <path d="M 614.2 164 L 630.6 136.5" fill="#14233c" stroke="#60a5fa" stroke-width="1.75" marker-end="url(#ah-blue)" />
+  <rect x="595.5" y="178" width="37.5" height="18" fill="#8f8f8f" stroke="#334155" />
+  <path d="M 651.8 164 L 639.5 134.4" fill="#14233c" stroke="#60a5fa" stroke-width="1.75" marker-end="url(#ah-blue)" />
+  <rect x="633" y="178" width="37.5" height="18" fill="#eeeeee" stroke="#334155" />
+  <path d="M 689.2 164 L 680.7 133.2" fill="#14233c" stroke="#60a5fa" stroke-width="1.75" marker-end="url(#ah-blue)" />
+  <rect x="670.5" y="178" width="37.5" height="18" fill="#eaeaea" stroke="#334155" />
+  <text x="558" y="36" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">normal map 給的 normal：隨起伏傾斜</text>
+  <text x="558" y="214" text-anchor="middle" fill="#94a3b8" font-size="11">mesh 仍是平的，但光影有起伏</text>
+  <text x="44" y="191" text-anchor="end" fill="#94a3b8" font-size="11">亮度</text>
+</svg>

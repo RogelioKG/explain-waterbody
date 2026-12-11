@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Contributing guide
+    url: https://github.com/RogelioKG/explain-waterbody/blob/main/CONTRIBUTING.md
+    about: How to install the skills and pick up a task.

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 254" width="840" height="254" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  cost: amber / amber-soft</desc>
+  <rect x="1" y="1" width="838" height="252" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1" />
+  <text x="144" y="30" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">預期</text>
+<rect x="19" y="44" width="250" height="164" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="29" y="62" fill="#94a3b8" font-size="11">WaterSettings_Lake (Inspector)</text>
+<text x="33" y="82" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">…</text>
+<text x="255" y="82" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" />
+<text x="33" y="100" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Caustic Strength</text>
+<text x="255" y="100" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">3</text>
+<text x="33" y="118" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Impact Ripple Speed</text>
+<text x="255" y="118" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">0.8</text>
+<text x="33" y="136" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Impact Ripple Lifetime</text>
+<text x="255" y="136" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">2.5</text>
+<text x="33" y="154" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Impact Ripple Width</text>
+<text x="255" y="154" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">0.3</text>
+<text x="33" y="172" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Impact Ripple Slope</text>
+<text x="255" y="172" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">0.4</text>
+<text x="33" y="190" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Impact Foam Width</text>
+<text x="255" y="190" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">0.1</text>
+<text x="144" y="228" text-anchor="middle" fill="#94a3b8" font-size="11">值是 C# 的初始值</text>
+<text x="424" y="30" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">預期：Material 跟著變</text>
+<rect x="299" y="44" width="250" height="146" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="309" y="62" fill="#94a3b8" font-size="11">M_LakeWater (Inspector)</text>
+<text x="313" y="82" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">…</text>
+<text x="535" y="82" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" />
+<text x="313" y="100" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">ImpactRipple X</text>
+<text x="535" y="100" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">0.8</text>
+<text x="313" y="118" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Y</text>
+<text x="535" y="118" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">2.5</text>
+<text x="313" y="136" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Z</text>
+<text x="535" y="136" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">0.3</text>
+<text x="313" y="154" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">W</text>
+<text x="535" y="154" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">0.4</text>
+<text x="313" y="172" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">ImpactFoamWidth</text>
+<text x="535" y="172" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">0.1</text>
+<text x="424" y="228" text-anchor="middle" fill="#94a3b8" font-size="11">和設定資產一致</text>
+<text x="700" y="30" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="600">錯誤：Material 沒跟著變</text>
+<rect x="579" y="44" width="242" height="56" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="589" y="62" fill="#94a3b8" font-size="11">WaterSettings_Lake</text>
+<text x="593" y="82" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Impact Ripple Speed</text>
+<text x="807" y="82" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">2</text>
+<rect x="579" y="112" width="242" height="56" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="589" y="130" fill="#94a3b8" font-size="11">M_LakeWater</text>
+<text x="593" y="150" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">ImpactRipple X</text>
+<text x="807" y="150" text-anchor="end" fill="#fbbf24" font-size="11" font-weight="600">0.8</text>
+<text x="700" y="202" text-anchor="middle" fill="#94a3b8" font-size="11">Reference 和 C# 的</text>
+<text x="700" y="217" text-anchor="middle" fill="#94a3b8" font-size="11">名字不同</text>
+</svg>

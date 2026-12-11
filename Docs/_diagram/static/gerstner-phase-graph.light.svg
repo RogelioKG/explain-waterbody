@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 836 282" width="836" height="282" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  f3: pink / pink-soft</desc>
+  <rect x="1" y="1" width="834" height="280" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+  <path d="M 130 131 C 154 131 126 89 150 89" fill="none" stroke="#cbd5e1" stroke-width="1.4" />
+  <path d="M 130 69 C 154 69 126 105 150 105" fill="none" stroke="#cbd5e1" stroke-width="1.4" />
+  <path d="M 254 89 C 278 89 250 69 274 69" fill="none" stroke="#cbd5e1" stroke-width="1.4" />
+  <path d="M 378 69 C 402 69 374 77 398 77" fill="none" stroke="#cbd5e1" stroke-width="1.4" />
+  <path d="M 130 241 C 154 241 126 213 150 213" fill="none" stroke="#cbd5e1" stroke-width="1.4" />
+  <path d="M 254 213 C 278 213 250 191 274 191" fill="none" stroke="#cbd5e1" stroke-width="1.4" />
+  <path d="M 254 89 C 278 89 250 207 274 207" fill="none" stroke="#cbd5e1" stroke-width="1.4" />
+  <path d="M 130 179 C 306.4 179 345.6 129 522 129" fill="none" stroke="#cbd5e1" stroke-width="1.4" />
+  <path d="M 506 77 C 530 77 498 145 522 145" fill="none" stroke="#cbd5e1" stroke-width="1.4" />
+  <path d="M 378 191 C 498.6 191 525.4 179 646 179" fill="none" stroke="#cbd5e1" stroke-width="1.4" />
+  <path d="M 626 129 C 650 129 622 195 646 195" fill="none" stroke="#cbd5e1" stroke-width="1.4" />
+  <rect x="26" y="26" width="104" height="56" rx="4" fill="#fdf2f8" stroke="#be185d" stroke-width="1.25" />
+  <text x="33" y="41" fill="#0f172a" font-size="13" font-weight="600">Wavelength</text>
+  <text x="33" y="56" fill="#334155" font-size="11">Property</text>
+  <text x="123" y="73" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="26" y="88" width="104" height="56" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+  <text x="33" y="103" fill="#0f172a" font-size="13" font-weight="600">Constant</text>
+  <text x="33" y="118" fill="#5b6578" font-size="11">Mode: TAU</text>
+  <text x="123" y="135" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="26" y="150" width="104" height="42" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+  <text x="33" y="165" fill="#0f172a" font-size="13" font-weight="600">Time</text>
+  <text x="123" y="183" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Time</text>
+  <rect x="26" y="198" width="104" height="56" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+  <text x="33" y="213" fill="#0f172a" font-size="13" font-weight="600">Position</text>
+  <text x="33" y="228" fill="#5b6578" font-size="11">Space: World</text>
+  <text x="123" y="245" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="150" y="46" width="104" height="72" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+  <text x="157" y="61" fill="#0f172a" font-size="13" font-weight="600">Divide</text>
+  <text x="157" y="76" fill="#5b6578" font-size="11">k</text>
+  <text x="157" y="93" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">A</text>
+  <text x="157" y="109" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B</text>
+  <text x="247" y="93" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="150" y="184" width="104" height="74" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+  <text x="157" y="199" fill="#0f172a" font-size="13" font-weight="600">Split</text>
+  <text x="157" y="217" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">In</text>
+  <text x="247" y="217" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">R</text>
+  <text x="247" y="233" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">G</text>
+  <text x="247" y="249" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B</text>
+  <rect x="274" y="26" width="104" height="72" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+  <text x="281" y="41" fill="#0f172a" font-size="13" font-weight="600">Multiply</text>
+  <text x="281" y="56" fill="#5b6578" font-size="11">k × g</text>
+  <text x="281" y="73" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">A</text>
+  <text x="281" y="89" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B = 9.81</text>
+  <text x="371" y="73" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="274" y="148" width="104" height="72" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+  <text x="281" y="163" fill="#0f172a" font-size="13" font-weight="600">Multiply</text>
+  <text x="281" y="178" fill="#5b6578" font-size="11">kx₀</text>
+  <text x="281" y="195" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">A</text>
+  <text x="281" y="211" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B</text>
+  <text x="371" y="195" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="398" y="34" width="108" height="56" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+  <text x="405" y="49" fill="#0f172a" font-size="13" font-weight="600">Square Root</text>
+  <text x="405" y="64" fill="#5b6578" font-size="11">ω</text>
+  <text x="405" y="81" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">In</text>
+  <text x="499" y="81" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="522" y="86" width="104" height="72" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+  <text x="529" y="101" fill="#0f172a" font-size="13" font-weight="600">Multiply</text>
+  <text x="529" y="116" fill="#5b6578" font-size="11">ωt</text>
+  <text x="529" y="133" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">A</text>
+  <text x="529" y="149" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B</text>
+  <text x="619" y="133" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="646" y="136" width="112" height="72" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+  <text x="653" y="151" fill="#0f172a" font-size="13" font-weight="600">Subtract</text>
+  <text x="653" y="166" fill="#5b6578" font-size="11">φ = kx₀ − ωt</text>
+  <text x="653" y="183" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">A</text>
+  <text x="653" y="199" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B</text>
+  <text x="751" y="183" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <text x="808" y="162" text-anchor="end" fill="#5b6578" font-size="11">接到後半</text>
+</svg>

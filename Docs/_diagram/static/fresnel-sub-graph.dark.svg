@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1068 282" width="1068" height="282" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  f1: blue / blue-soft
+  f2: violet / violet-soft
+  f3: pink / pink-soft
+  這一步新增: emerald (新增的 node 與 line)</desc>
+  <rect x="1" y="1" width="1066" height="280" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1" />
+  <g>
+<path d="M 320 69 C 335 69 335 79 350 79" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 148 79 C 164 79 164 95 180 95 H 350" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<path d="M 148 179 C 164 179 164 149 180 149" fill="none" stroke="#334155" stroke-width="1.4" />
+<g>
+<path d="M 320 149 C 335 149 335 111 350 111" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<path d="M 320 149 C 335 149 335 189 350 189" fill="none" stroke="#334155" stroke-width="1.4" />
+<path d="M 148 179 C 164 179 160 246 180 246 H 920 C 935 246 935 137 950 137" fill="none" stroke="#334155" stroke-width="1.4" />
+<g>
+<path d="M 520 79 H 545" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<path d="M 635 79 C 647 79 647 85 660 85" fill="none" stroke="#334155" stroke-width="1.4" />
+<path d="M 635 79 C 647 79 647 175 660 175" fill="none" stroke="#334155" stroke-width="1.4" />
+<path d="M 790 69 H 810" fill="none" stroke="#334155" stroke-width="1.4" />
+<path d="M 920 69 C 935 69 935 105 950 105" fill="none" stroke="#334155" stroke-width="1.4" />
+<path d="M 790 159 C 870 159 870 121 950 121" fill="none" stroke="#334155" stroke-width="1.4" />
+<rect x="8" y="36" width="140" height="56" rx="4" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+<text x="15" y="51" fill="#e2e8f0" font-size="13" font-weight="600">FresnelPower</text>
+<text x="15" y="66" fill="#cbd5e1" font-size="11">Property</text>
+<text x="141" y="83" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="8" y="136" width="140" height="56" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="15" y="151" fill="#e2e8f0" font-size="13" font-weight="600">Normal Strength</text>
+<text x="15" y="166" fill="#94a3b8" font-size="11">細波紋 (已有)</text>
+<text x="141" y="183" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<g>
+<rect x="180" y="26" width="140" height="56" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<rect x="177" y="23" width="146" height="62" rx="8" fill="none" stroke="#34d399" stroke-width="1.75" />
+<text x="187" y="41" fill="#e2e8f0" font-size="13" font-weight="600">View Direction</text>
+<text x="187" y="56" fill="#94a3b8" font-size="11">Space: World</text>
+<text x="313" y="73" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+</g>
+<rect x="180" y="106" width="140" height="56" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="187" y="121" fill="#e2e8f0" font-size="13" font-weight="600">Transform</text>
+<text x="187" y="136" fill="#94a3b8" font-size="11">Tangent → World</text>
+<text x="187" y="153" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">In</text>
+<text x="313" y="153" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<g>
+<rect x="350" y="36" width="170" height="90" rx="4" fill="#14233c" stroke="#60a5fa" stroke-width="1.25" />
+<rect x="347" y="33" width="176" height="96" rx="8" fill="none" stroke="#34d399" stroke-width="1.75" />
+<text x="357" y="51" fill="#e2e8f0" font-size="13" font-weight="600">SSG_Fresnel</text>
+<text x="357" y="66" fill="#cbd5e1" font-size="11">Sub Graph</text>
+<text x="357" y="83" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">ViewDirWS</text>
+<text x="357" y="99" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Power</text>
+<text x="357" y="115" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">NormalWS</text>
+<text x="513" y="83" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Fresnel</text>
+</g>
+<rect x="350" y="146" width="170" height="56" rx="4" fill="#14233c" stroke="#60a5fa" stroke-width="1.25" />
+<text x="357" y="161" fill="#e2e8f0" font-size="13" font-weight="600">SSG_RefractionUV</text>
+<text x="357" y="176" fill="#cbd5e1" font-size="11">已有，只畫一個接口</text>
+<text x="357" y="193" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">NormalWS</text>
+<rect x="545" y="36" width="90" height="56" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="552" y="51" fill="#e2e8f0" font-size="13" font-weight="600">One Minus</text>
+<text x="552" y="66" fill="#94a3b8" font-size="11">1 − F<tspan dy="3" font-size="6.6">r</tspan><tspan dy="-3"> (已有)</tspan></text>
+<text x="552" y="83" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">In</text>
+<text x="628" y="83" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="660" y="26" width="130" height="74" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="667" y="41" fill="#e2e8f0" font-size="13" font-weight="600">Multiply</text>
+<text x="667" y="56" fill="#94a3b8" font-size="11">水自身 × (1 − F<tspan dy="3" font-size="6.6">r</tspan><tspan dy="-3">)</tspan></text>
+<text x="667" y="73" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">A ← 已有</text>
+<text x="667" y="89" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B</text>
+<text x="783" y="73" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="660" y="116" width="130" height="74" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="667" y="131" fill="#e2e8f0" font-size="13" font-weight="600">Multiply</text>
+<text x="667" y="146" fill="#94a3b8" font-size="11">Emission × (1 − F<tspan dy="3" font-size="6.6">r</tspan><tspan dy="-3">)</tspan></text>
+<text x="667" y="163" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">A ← 已有</text>
+<text x="667" y="179" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B</text>
+<text x="783" y="163" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="810" y="26" width="110" height="88" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="817" y="41" fill="#e2e8f0" font-size="13" font-weight="600">Lerp「泡沫色」</text>
+<text x="817" y="56" fill="#94a3b8" font-size="11">B、T 不變</text>
+<text x="817" y="73" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">A</text>
+<text x="817" y="89" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B</text>
+<text x="817" y="105" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">T</text>
+<text x="913" y="73" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="950" y="76" width="110" height="74" rx="4" fill="#1d203c" stroke="#a78bfa" stroke-width="1.25" />
+<text x="957" y="91" fill="#e2e8f0" font-size="13" font-weight="600">Fragment</text>
+<text x="957" y="109" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Base Color</text>
+<text x="957" y="125" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Emission</text>
+<text x="957" y="141" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Normal</text>
+</svg>

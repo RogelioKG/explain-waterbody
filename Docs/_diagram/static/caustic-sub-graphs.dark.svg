@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 606" width="840" height="606" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  f1: blue / blue-soft
+  f3: pink / pink-soft
+  這一步新增: emerald (新增的 node 與 line)</desc>
+  <rect x="1" y="1" width="838" height="604" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1" />
+  <g>
+<path d="M 164 69 H 167 Q 171 69 171 73 L 171 221 Q 171 225 175 225 L 196 225" fill="none" stroke="#334155" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 164 69 C 186 69 174 79 196 79" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 164 139 C 186 139 174 95 196 95" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 164 209 C 186 209 174 111 196 111" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 164 279 C 186 279 174 127 196 127" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 392 79 C 414 79 388 79 410 79" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 392 177 C 414 177 388 95 410 95" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 392 225 C 414 225 388 111 410 111" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 610 95 C 632 95 602 69 624 69" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 610 111 C 632 111 602 151 624 151" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 610 79 C 632 79 602 243 624 243" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 610 79 C 632 79 602 343 624 343" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 316 289 C 439.2 289 500.8 227 624 227" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 316 359 C 439.2 359 500.8 327 624 327" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 316 429 C 439.2 429 500.8 259 624 259" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 316 429 C 439.2 429 500.8 359 624 359" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 346 499 H 398 V 127 H 410" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 346 569 H 404 V 143 H 410" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 760 227 C 780 227 746 281 766 281" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 760 327 C 780 327 746 297 766 297" fill="none" stroke="#34d399" stroke-width="1.4" />
+</g>
+<rect x="8" y="26" width="156" height="56" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="15" y="41" fill="#e2e8f0" font-size="13" font-weight="600">Position</text>
+<text x="15" y="56" fill="#94a3b8" font-size="11">Space: World</text>
+<text x="157" y="73" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="8" y="96" width="156" height="56" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="15" y="111" fill="#e2e8f0" font-size="13" font-weight="600">Camera</text>
+<text x="15" y="126" fill="#94a3b8" font-size="11">遠處淡出用的</text>
+<text x="157" y="143" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Position</text>
+<rect x="8" y="166" width="156" height="56" rx="4" fill="#14233c" stroke="#60a5fa" stroke-width="1.25" />
+<text x="15" y="181" fill="#e2e8f0" font-size="13" font-weight="600">SSG_RefractionSelect</text>
+<text x="15" y="196" fill="#cbd5e1" font-size="11">Sub Graph (已有)</text>
+<text x="157" y="213" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">FinalDepth</text>
+<rect x="8" y="236" width="156" height="56" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="15" y="251" fill="#e2e8f0" font-size="13" font-weight="600">Split</text>
+<text x="15" y="266" fill="#94a3b8" font-size="11">A = dw</text>
+<text x="157" y="283" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<g>
+<rect x="196" y="36" width="196" height="104" rx="4" fill="#14233c" stroke="#60a5fa" stroke-width="1.25" />
+<rect x="193" y="33" width="202" height="110" rx="8" fill="none" stroke="#34d399" stroke-width="1.75" />
+<text x="203" y="51" fill="#e2e8f0" font-size="13" font-weight="600">SSG_BedPosition</text>
+<text x="203" y="66" fill="#cbd5e1" font-size="11">Sub Graph</text>
+<text x="203" y="83" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">PositionWS</text>
+<text x="203" y="99" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">CameraPositionWS</text>
+<text x="203" y="115" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">SceneDepth</text>
+<text x="203" y="131" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">SurfaceDepth</text>
+<text x="385" y="83" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">BedPositionWS</text>
+</g>
+<rect x="196" y="150" width="196" height="40" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="203" y="165" fill="#e2e8f0" font-size="13" font-weight="600">Main Light Direction</text>
+<text x="385" y="181" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Direction</text>
+<rect x="196" y="198" width="196" height="40" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="203" y="213" fill="#e2e8f0" font-size="13" font-weight="600">Split</text>
+<text x="203" y="229" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">In</text>
+<text x="385" y="229" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">G = yw</text>
+<rect x="196" y="246" width="120" height="56" rx="4" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+<text x="203" y="261" fill="#e2e8f0" font-size="13" font-weight="600">Caustic0</text>
+<text x="203" y="276" fill="#cbd5e1" font-size="11">Property</text>
+<text x="309" y="293" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="196" y="316" width="120" height="56" rx="4" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+<text x="203" y="331" fill="#e2e8f0" font-size="13" font-weight="600">Caustic1</text>
+<text x="203" y="346" fill="#cbd5e1" font-size="11">Property</text>
+<text x="309" y="363" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="196" y="386" width="120" height="56" rx="4" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+<text x="203" y="401" fill="#e2e8f0" font-size="13" font-weight="600">WaterTime</text>
+<text x="203" y="416" fill="#cbd5e1" font-size="11">Property</text>
+<text x="309" y="433" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="196" y="456" width="150" height="56" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="203" y="471" fill="#e2e8f0" font-size="13" font-weight="600">Transform</text>
+<text x="203" y="486" fill="#94a3b8" font-size="11">Refraction 的 (已有)</text>
+<text x="339" y="503" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="196" y="526" width="150" height="56" rx="4" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+<text x="203" y="541" fill="#e2e8f0" font-size="13" font-weight="600">CausticDistortion</text>
+<text x="203" y="556" fill="#cbd5e1" font-size="11">Property</text>
+<text x="339" y="573" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<g>
+<rect x="410" y="36" width="200" height="120" rx="4" fill="#14233c" stroke="#60a5fa" stroke-width="1.25" />
+<rect x="407" y="33" width="206" height="126" rx="8" fill="none" stroke="#34d399" stroke-width="1.75" />
+<text x="417" y="51" fill="#e2e8f0" font-size="13" font-weight="600">SSG_SunPath</text>
+<text x="417" y="66" fill="#cbd5e1" font-size="11">Sub Graph</text>
+<text x="417" y="83" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">BedPositionWS</text>
+<text x="417" y="99" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">LightDirectionWS</text>
+<text x="417" y="115" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">SurfaceHeight</text>
+<text x="417" y="131" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">NormalWS</text>
+<text x="417" y="147" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Distortion</text>
+<text x="603" y="83" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">ProjectedXZ</text>
+<text x="603" y="99" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Depth</text>
+<text x="603" y="115" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">SunPathLength</text>
+</g>
+<rect x="624" y="26" width="122" height="72" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="631" y="41" fill="#e2e8f0" font-size="13" font-weight="600">Step</text>
+<text x="631" y="56" fill="#94a3b8" font-size="11">已有</text>
+<text x="631" y="73" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">In</text>
+<text x="631" y="89" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Edge = 0</text>
+<rect x="624" y="108" width="122" height="56" rx="4" fill="#14233c" stroke="#60a5fa" stroke-width="1.25" />
+<text x="631" y="123" fill="#e2e8f0" font-size="13" font-weight="600">SSG_Absorption</text>
+<text x="631" y="138" fill="#cbd5e1" font-size="11">第五步的 (已有)</text>
+<text x="631" y="155" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Thickness</text>
+<g>
+<rect x="624" y="184" width="136" height="88" rx="4" fill="#14233c" stroke="#60a5fa" stroke-width="1.25" />
+<rect x="621" y="181" width="142" height="94" rx="8" fill="none" stroke="#34d399" stroke-width="1.75" />
+<text x="631" y="199" fill="#e2e8f0" font-size="13" font-weight="600">SSG_CausticLayer</text>
+<text x="631" y="214" fill="#cbd5e1" font-size="11">Sub Graph</text>
+<text x="631" y="231" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Layer</text>
+<text x="631" y="247" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">PositionXZ</text>
+<text x="631" y="263" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">ElapsedTime</text>
+<text x="753" y="231" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Pattern</text>
+</g>
+<g>
+<rect x="624" y="284" width="136" height="88" rx="4" fill="#14233c" stroke="#60a5fa" stroke-width="1.25" />
+<rect x="621" y="281" width="142" height="94" rx="8" fill="none" stroke="#34d399" stroke-width="1.75" />
+<text x="631" y="299" fill="#e2e8f0" font-size="13" font-weight="600">SSG_CausticLayer</text>
+<text x="631" y="314" fill="#cbd5e1" font-size="11">Sub Graph</text>
+<text x="631" y="331" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Layer</text>
+<text x="631" y="347" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">PositionXZ</text>
+<text x="631" y="363" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">ElapsedTime</text>
+<text x="753" y="331" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Pattern</text>
+</g>
+<rect x="766" y="252" width="68" height="58" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="771" y="267" fill="#e2e8f0" font-size="13" font-weight="600">Minimum</text>
+<text x="771" y="285" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">A</text>
+<text x="771" y="301" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B</text>
+</svg>

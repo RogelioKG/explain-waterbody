@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 246" width="840" height="246" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  這一步新增: emerald (新增的 node 與 line)</desc>
+  <defs><marker id="ah-line-strong" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#334155" /></marker></defs>
+  <rect x="1" y="1" width="838" height="244" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1" />
+  <path d="M 16 146 V 152 H 234 V 146" fill="none" stroke="#334155" stroke-width="1.4" />
+<text x="125" y="168" text-anchor="middle" fill="#94a3b8" font-size="11">霧要處理的：已在畫面上</text>
+<path d="M 606 146 V 152 H 824 V 146" fill="none" stroke="#334155" stroke-width="1.4" />
+<text x="715" y="168" text-anchor="middle" fill="#94a3b8" font-size="11">畫在霧的上面</text>
+<path d="M 302 74 C 302 38 538 38 538 71" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+<text x="420" y="40" text-anchor="middle" fill="#94a3b8" font-size="11">霧從這裡讀距離</text>
+<path d="M 118 106 H 131" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+<path d="M 236 106 H 249" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+<path d="M 354 106 H 367" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+<path d="M 472 106 H 482" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+<path d="M 593 106 H 603" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+<path d="M 708 106 H 721" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+<rect x="16" y="78" width="100" height="56" rx="6" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="66" y="102" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">不透明物體</text>
+<text x="66" y="120" text-anchor="middle" fill="#94a3b8" font-size="11">湖底、石頭、魚</text>
+<rect x="134" y="78" width="100" height="56" rx="6" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="184" y="111" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">天空</text>
+<rect x="252" y="78" width="100" height="56" rx="6" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="302" y="102" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">複製深度</text>
+<text x="302" y="120" text-anchor="middle" fill="#94a3b8" font-size="11">depth texture</text>
+<rect x="370" y="78" width="100" height="56" rx="6" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="420" y="102" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">複製畫面</text>
+<text x="420" y="120" text-anchor="middle" fill="#94a3b8" font-size="11">opaque texture</text>
+<rect x="488" y="78" width="100" height="56" rx="6" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<rect x="485" y="75" width="106" height="62" rx="8" fill="none" stroke="#34d399" stroke-width="1.75" />
+<text x="538" y="102" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">水下霧</text>
+<text x="538" y="120" text-anchor="middle" fill="#94a3b8" font-size="11">這一章加的</text>
+<rect x="606" y="78" width="100" height="56" rx="6" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="656" y="102" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">透明物件</text>
+<text x="656" y="120" text-anchor="middle" fill="#94a3b8" font-size="11">水面</text>
+<rect x="724" y="78" width="100" height="56" rx="6" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="774" y="102" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">後處理</text>
+<text x="774" y="120" text-anchor="middle" fill="#94a3b8" font-size="11">到螢幕</text>
+<text x="656" y="194" text-anchor="middle" fill="#94a3b8" font-size="11">不寫深度：</text>
+<text x="656" y="209" text-anchor="middle" fill="#94a3b8" font-size="11">depth texture 沒有它</text>
+</svg>

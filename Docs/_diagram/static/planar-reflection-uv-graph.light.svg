@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 282" width="840" height="282" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  f3: pink / pink-soft
+  這一步新增: emerald (新增的 node 與 line)</desc>
+  <rect x="1" y="1" width="838" height="280" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+  <g>
+<path d="M 178 69 C 194 69 194 69 210 69" fill="none" stroke="#047857" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 310 69 C 326 69 326 109 342 109" fill="none" stroke="#047857" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 178 145 C 252 145 268 125 342 125" fill="none" stroke="#047857" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 178 221 C 323 221 355 179 500 179" fill="none" stroke="#047857" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 462 109 C 479 109 483 195 500 195" fill="none" stroke="#047857" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 620 179 C 639 179 643 185 662 185" fill="none" stroke="#047857" stroke-width="1.4" />
+</g>
+<rect x="8" y="26" width="170" height="56" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+<text x="15" y="41" fill="#0f172a" font-size="13" font-weight="600">Transform</text>
+<text x="15" y="56" fill="#5b6578" font-size="11">Refraction 的 (已有)</text>
+<text x="171" y="73" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<g>
+<rect x="8" y="102" width="170" height="56" rx="4" fill="#fdf2f8" stroke="#be185d" stroke-width="1.25" />
+<rect x="5" y="99" width="176" height="62" rx="8" fill="none" stroke="#047857" stroke-width="1.75" />
+<text x="15" y="117" fill="#0f172a" font-size="13" font-weight="600">PlanarDistortion</text>
+<text x="15" y="132" fill="#334155" font-size="11">Property</text>
+<text x="171" y="149" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+</g>
+<rect x="8" y="178" width="170" height="56" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+<text x="15" y="193" fill="#0f172a" font-size="13" font-weight="600">Screen Position</text>
+<text x="15" y="208" fill="#5b6578" font-size="11">Default (已有)</text>
+<text x="171" y="225" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<g>
+<rect x="210" y="26" width="100" height="56" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+<rect x="207" y="23" width="106" height="62" rx="8" fill="none" stroke="#047857" stroke-width="1.75" />
+<text x="217" y="41" fill="#0f172a" font-size="13" font-weight="600">Swizzle</text>
+<text x="217" y="56" fill="#5b6578" font-size="11">Mask：xz</text>
+<text x="217" y="73" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">In</text>
+<text x="303" y="73" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+</g>
+<g>
+<rect x="342" y="66" width="120" height="72" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+<rect x="339" y="63" width="126" height="78" rx="8" fill="none" stroke="#047857" stroke-width="1.75" />
+<text x="349" y="81" fill="#0f172a" font-size="13" font-weight="600">Multiply</text>
+<text x="349" y="96" fill="#5b6578" font-size="11">偏移</text>
+<text x="349" y="113" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">A</text>
+<text x="349" y="129" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B</text>
+<text x="455" y="113" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+</g>
+<g>
+<rect x="500" y="136" width="120" height="72" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+<rect x="497" y="133" width="126" height="78" rx="8" fill="none" stroke="#047857" stroke-width="1.75" />
+<text x="507" y="151" fill="#0f172a" font-size="13" font-weight="600">Add</text>
+<text x="507" y="166" fill="#5b6578" font-size="11">倒影的 UV</text>
+<text x="507" y="183" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">A</text>
+<text x="507" y="199" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B</text>
+<text x="613" y="183" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+</g>
+<rect x="662" y="126" width="160" height="72" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+<text x="669" y="141" fill="#0f172a" font-size="13" font-weight="600">Sample Texture 2D</text>
+<text x="669" y="156" fill="#5b6578" font-size="11">第四步的 (已有)</text>
+<text x="669" y="173" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Texture</text>
+<text x="669" y="189" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">UV</text>
+<text x="815" y="173" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">RGBA</text>
+<text x="662" y="218" fill="#5b6578" font-size="11">UV 原本接 Screen Position，</text>
+<text x="662" y="232" fill="#5b6578" font-size="11">改接 Add</text>
+</svg>

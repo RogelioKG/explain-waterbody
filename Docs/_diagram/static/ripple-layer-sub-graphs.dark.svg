@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 388" width="840" height="388" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  f1: blue / blue-soft
+  f2: violet / violet-soft
+  f3: pink / pink-soft
+  這一步新增: emerald (新增的 node 與 line)</desc>
+  <rect x="1" y="1" width="838" height="386" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1" />
+  <path d="M 148 69 C 190 69 198 79 240 79" fill="none" stroke="#34d399" stroke-width="1.4" />
+<path d="M 148 139 C 190 139 198 95 240 95" fill="none" stroke="#34d399" stroke-width="1.4" />
+<path d="M 148 209 C 190 209 198 111 240 111" fill="none" stroke="#34d399" stroke-width="1.4" />
+<path d="M 148 279 C 190 279 198 127 240 127" fill="none" stroke="#34d399" stroke-width="1.4" />
+<path d="M 148 139 C 190 139 198 295 240 295" fill="none" stroke="#34d399" stroke-width="1.4" />
+<path d="M 148 209 C 190 209 198 311 240 311" fill="none" stroke="#34d399" stroke-width="1.4" />
+<path d="M 148 279 C 190 279 198 327 240 327" fill="none" stroke="#34d399" stroke-width="1.4" />
+<path d="M 148 349 C 190 349 198 279 240 279" fill="none" stroke="#34d399" stroke-width="1.4" />
+<path d="M 390 79 C 432 79 398 169 440 169" fill="none" stroke="#34d399" stroke-width="1.4" />
+<path d="M 390 279 C 432 279 398 185 440 185" fill="none" stroke="#34d399" stroke-width="1.4" />
+<path d="M 558 169 C 600 169 548 169 590 169" fill="none" stroke="#334155" stroke-width="1.4" />
+<path d="M 730 169 C 772 169 712 169 754 169" fill="none" stroke="#334155" stroke-width="1.4" />
+<rect x="8" y="26" width="140" height="56" rx="4" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+<text x="15" y="41" fill="#e2e8f0" font-size="13" font-weight="600">Ripple0</text>
+<text x="15" y="56" fill="#cbd5e1" font-size="11">Property</text>
+<text x="141" y="73" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="8" y="96" width="140" height="56" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="15" y="111" fill="#e2e8f0" font-size="13" font-weight="600">Position → Swizzle</text>
+<text x="15" y="126" fill="#94a3b8" font-size="11">xz (第二步的)</text>
+<text x="141" y="143" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="8" y="166" width="140" height="56" rx="4" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+<text x="15" y="181" fill="#e2e8f0" font-size="13" font-weight="600">WaterTime</text>
+<text x="15" y="196" fill="#cbd5e1" font-size="11">Property</text>
+<text x="141" y="213" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="8" y="236" width="140" height="56" rx="4" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+<text x="15" y="251" fill="#e2e8f0" font-size="13" font-weight="600">RippleNormalTex</text>
+<text x="15" y="266" fill="#cbd5e1" font-size="11">Property</text>
+<text x="141" y="283" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="8" y="306" width="140" height="56" rx="4" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+<text x="15" y="321" fill="#e2e8f0" font-size="13" font-weight="600">Ripple1</text>
+<text x="15" y="336" fill="#cbd5e1" font-size="11">Property</text>
+<text x="141" y="353" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="240" y="36" width="150" height="104" rx="4" fill="#14233c" stroke="#60a5fa" stroke-width="1.25" />
+<rect x="237" y="33" width="156" height="110" rx="8" fill="none" stroke="#34d399" stroke-width="1.75" />
+<text x="247" y="51" fill="#e2e8f0" font-size="13" font-weight="600">SSG_RippleLayer</text>
+<text x="247" y="66" fill="#cbd5e1" font-size="11">Sub Graph</text>
+<text x="247" y="83" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Ripple</text>
+<text x="247" y="99" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">PositionXZ</text>
+<text x="247" y="115" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">ElapsedTime</text>
+<text x="247" y="131" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">NormalTex</text>
+<text x="383" y="83" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">NormalTS</text>
+<rect x="240" y="236" width="150" height="104" rx="4" fill="#14233c" stroke="#60a5fa" stroke-width="1.25" />
+<rect x="237" y="233" width="156" height="110" rx="8" fill="none" stroke="#34d399" stroke-width="1.75" />
+<text x="247" y="251" fill="#e2e8f0" font-size="13" font-weight="600">SSG_RippleLayer</text>
+<text x="247" y="266" fill="#cbd5e1" font-size="11">Sub Graph</text>
+<text x="247" y="283" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Ripple</text>
+<text x="247" y="299" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">PositionXZ</text>
+<text x="247" y="315" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">ElapsedTime</text>
+<text x="247" y="331" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">NormalTex</text>
+<text x="383" y="283" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">NormalTS</text>
+<rect x="440" y="126" width="118" height="72" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="447" y="141" fill="#e2e8f0" font-size="13" font-weight="600">Normal Blend</text>
+<text x="447" y="156" fill="#94a3b8" font-size="11">Mode: Default</text>
+<text x="447" y="173" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">A</text>
+<text x="447" y="189" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B</text>
+<text x="551" y="173" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="590" y="126" width="140" height="72" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="597" y="141" fill="#e2e8f0" font-size="13" font-weight="600">Normal Strength</text>
+<text x="597" y="156" fill="#94a3b8" font-size="11">整體</text>
+<text x="597" y="173" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">In</text>
+<text x="597" y="189" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Strength ← 淡出</text>
+<text x="723" y="173" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="754" y="140" width="80" height="42" rx="4" fill="#1d203c" stroke="#a78bfa" stroke-width="1.25" />
+<text x="761" y="155" fill="#e2e8f0" font-size="13" font-weight="600">Fragment</text>
+<text x="761" y="173" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Normal</text>
+</svg>

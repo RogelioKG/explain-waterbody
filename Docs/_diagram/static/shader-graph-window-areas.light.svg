@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 796 392" width="796" height="392" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  f2: violet / violet-soft
+  f3: pink / pink-soft</desc>
+  <defs><marker id="ah-line-strong" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#cbd5e1" /></marker></defs>
+  <rect x="1" y="1" width="794" height="390" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+  <rect x="28" y="26" width="740" height="340" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+  <rect x="28" y="26" width="740" height="32" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="none" />
+  <text x="40" y="47" fill="#0f172a" font-size="13" font-weight="600">Toolbar</text>
+  <text x="114" y="47" fill="#5b6578" font-size="11">最左邊 Save Asset；右邊有 Blackboard、Graph Inspector、Main Preview 三個開關</text>
+  <text x="218" y="352" fill="#5b6578" font-size="11">Workspace：中間的格子區，放 node、拉線</text>
+  <rect x="42" y="72" width="150" height="120" rx="4" fill="#fdf2f8" stroke="#be185d" stroke-width="1.25" />
+  <text x="52" y="92" fill="#0f172a" font-size="13" font-weight="600">Blackboard</text>
+  <text x="52" y="112" fill="#334155" font-size="11">這個 graph 的 Property</text>
+  <text x="52" y="130" fill="#334155" font-size="11">標題列的 + 新增</text>
+  <rect x="218" y="216" width="96" height="44" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+  <text x="228" y="236" fill="#0f172a" font-size="13" font-weight="600">node</text>
+  <text x="228" y="252" fill="#5b6578" font-size="11">空白鍵新增</text>
+  <path d="M 314 238 C 338 238 334 238 358 238" fill="none" stroke="#cbd5e1" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+  <rect x="358" y="76" width="200" height="250" rx="4" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.25" />
+  <text x="368" y="96" fill="#0f172a" font-size="13" font-weight="600">Master Stack</text>
+  <rect x="370" y="108" width="176" height="78" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+  <text x="378" y="126" fill="#0f172a" font-size="13" font-weight="600">Vertex</text>
+  <text x="378" y="144" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Position</text>
+  <text x="378" y="160" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Normal</text>
+  <text x="378" y="176" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Tangent</text>
+  <rect x="370" y="196" width="176" height="120" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+  <text x="378" y="214" fill="#0f172a" font-size="13" font-weight="600">Fragment</text>
+  <text x="378" y="232" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Base Color</text>
+  <text x="378" y="248" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Normal (Tangent Space)</text>
+  <text x="378" y="264" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Metallic</text>
+  <text x="378" y="280" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Smoothness</text>
+  <text x="378" y="296" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Emission</text>
+  <text x="378" y="312" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Ambient Occlusion</text>
+  <rect x="578" y="72" width="176" height="140" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+  <text x="588" y="92" fill="#0f172a" font-size="13" font-weight="600">Graph Inspector</text>
+  <text x="588" y="112" fill="#5b6578" font-size="11">分頁：Graph Settings</text>
+  <text x="588" y="130" fill="#5b6578" font-size="11">　　　Node Settings</text>
+  <text x="588" y="152" fill="#5b6578" font-size="11">選取的東西的設定</text>
+  <rect x="578" y="226" width="176" height="110" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+  <text x="588" y="246" fill="#0f172a" font-size="13" font-weight="600">Main Preview</text>
+  <text x="588" y="266" fill="#5b6578" font-size="11">目前結果的預覽</text>
+  <text x="588" y="284" fill="#5b6578" font-size="11">左鍵拖曳旋轉</text>
+</svg>

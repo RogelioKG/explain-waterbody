@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 422" width="840" height="422" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  f1: blue / blue-soft
+  f2: violet / violet-soft
+  f3: pink / pink-soft
+  這一步新增: emerald 外圈 (外加在原本的框外)</desc>
+  <defs><marker id="ah-line-strong" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#334155" /></marker></defs>
+  <rect x="1" y="1" width="838" height="420" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1" />
+  <rect x="20" y="46" width="420" height="350" rx="8" fill="#14233c" stroke="#60a5fa" />
+<circle cx="200" cy="221" r="144.0" fill="none" stroke="#f472b6" stroke-width="2" />
+<circle cx="200" cy="221" r="144.0" fill="none" stroke="#e2e8f0" stroke-width="1.25" stroke-dasharray="4 3" />
+<rect x="311.6" y="207.4" width="79.2" height="27.2" fill="none" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4 3" />
+<path d="M 390.8 207.4 L 500 156 M 390.8 234.6 L 500 266" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 3" />
+<path d="M 200 221 L 98.2 119.2" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+<path d="M 275 92.3 L 296 66.3" fill="none" stroke="#334155" stroke-width="1" />
+<circle cx="200" cy="221" r="4" fill="#1d203c" stroke="#a78bfa" />
+<text x="299" y="66.3" fill="#cbd5e1" font-size="11">中線</text>
+<text x="200" y="243" text-anchor="middle" fill="#cbd5e1" font-size="11">入水處</text>
+<text x="162" y="154" fill="#cbd5e1" font-size="11">中線的半徑</text>
+<rect x="500" y="156" width="320" height="110" fill="#14233c" stroke="#60a5fa" />
+<path d="M 671.1 156 L 671.6 160.6 L 672 165.2 L 672.4 169.8 L 672.7 174.3 L 673.1 178.9 L 673.4 183.5 L 673.6 188.1 L 673.8 192.7 L 674 197.2 L 674.2 201.8 L 674.3 206.4 L 674.4 211 L 674.5 215.6 L 674.5 220.2 L 674.5 224.8 L 674.4 229.3 L 674.3 233.9 L 674.2 238.5 L 674.1 243.1 L 673.9 247.7 L 673.7 252.2 L 673.5 256.8 L 673.2 261.4 L 672.9 266 L 585.4 266 L 585.7 261.4 L 586 256.8 L 586.3 252.2 L 586.6 247.7 L 586.8 243.1 L 587 238.5 L 587.1 233.9 L 587.2 229.3 L 587.2 224.8 L 587.2 220.2 L 587.2 215.6 L 587.1 211 L 587 206.4 L 586.9 201.8 L 586.7 197.2 L 586.5 192.7 L 586.2 188.1 L 585.9 183.5 L 585.6 178.9 L 585.2 174.3 L 584.8 169.8 L 584.3 165.2 L 583.8 160.6 L 583.3 156 Z" fill="#f472b6" stroke="none" />
+<path d="M 626.9 153 L 627.4 157.8 L 627.9 162.7 L 628.4 167.5 L 628.8 172.3 L 629.2 177.2 L 629.6 182 L 629.9 186.8 L 630.1 191.7 L 630.3 196.5 L 630.5 201.3 L 630.7 206.2 L 630.8 211 L 630.8 215.8 L 630.9 220.7 L 630.8 225.5 L 630.8 230.3 L 630.7 235.2 L 630.5 240 L 630.4 244.8 L 630.2 249.7 L 629.9 254.5 L 629.6 259.3 L 629.3 264.2 L 628.9 269" fill="none" stroke="#e2e8f0" stroke-width="1.25" stroke-dasharray="4 3" />
+<text x="630.9" y="149" text-anchor="middle" fill="#94a3b8" font-size="11">中線</text>
+<text x="506" y="176" fill="#cbd5e1" font-size="11">← 內側</text>
+<text x="814" y="176" text-anchor="end" fill="#cbd5e1" font-size="11">外側 →</text>
+<path d="M 587.2 282 H 674.5 M 587.2 276 V 288 M 630.9 276 V 288 M 674.5 276 V 288" fill="none" stroke="#334155" stroke-width="1" />
+<text x="609" y="302" text-anchor="middle" fill="#94a3b8" font-size="11">半寬</text>
+<text x="652.7" y="302" text-anchor="middle" fill="#94a3b8" font-size="11">半寬</text>
+<text x="630.9" y="320" text-anchor="middle" fill="#94a3b8" font-size="11">白色環帶</text>
+<text x="470" y="224" text-anchor="middle" fill="#94a3b8" font-size="11">放大</text>
+<g>
+<path d="M 200 221 L 375 221" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+<rect x="377" y="218" width="6" height="6" fill="#e2e8f0" stroke="none" />
+<rect x="374" y="215" width="12" height="12" rx="3" fill="none" stroke="#34d399" stroke-width="1.75" />
+<text x="200" y="259" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">c<tspan dy="3" font-size="6.6">imp</tspan><tspan dy="-3" /></text>
+<text x="162" y="170" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">R<tspan dy="3" font-size="6.6">ring</tspan><tspan dy="-3"> = 0.8 m</tspan></text>
+<text x="232" y="213" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">r<tspan dy="3" font-size="6.6">imp</tspan><tspan dy="-3"> = 1.0 m</tspan></text>
+<rect x="772.3" y="217" width="8" height="8" fill="#e2e8f0" stroke="none" />
+<rect x="769.3" y="214" width="14" height="14" rx="3" fill="none" stroke="#34d399" stroke-width="1.75" />
+<text x="776.3" y="242" text-anchor="middle" fill="#cbd5e1" font-size="11">像素</text>
+<path d="M 776.3 156 V 122" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="1 4" stroke-linecap="round" />
+<path d="M 630.9 128 H 776.3 M 630.9 122 V 134 M 776.3 122 V 134" fill="none" stroke="#334155" stroke-width="1" />
+<text x="703.6" y="118" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">δ<tspan dy="3" font-size="6.6">ring</tspan><tspan dy="-3"> = +0.2 m</tspan></text>
+<text x="506" y="192" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">δ<tspan dy="3" font-size="6.6">ring</tspan><tspan dy="-3"> &lt; 0</tspan></text>
+<text x="814" y="192" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">δ<tspan dy="3" font-size="6.6">ring</tspan><tspan dy="-3"> &gt; 0</tspan></text>
+<text x="630.9" y="338" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">半寬 = b<tspan dy="3" font-size="6.6">foam</tspan><tspan dy="-3"> </tspan>q<tspan dy="3" font-size="6.6">ring</tspan><tspan dy="-3"> = 0.06 m</tspan></text>
+</g>
+</svg>

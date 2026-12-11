@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 256" width="840" height="256" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  f2: violet / violet-soft</desc>
+  <rect x="1" y="1" width="838" height="254" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1" />
+  <path d="M 158 69 C 206 69 232 89 280 89" fill="none" stroke="#334155" stroke-width="1.4" />
+<path d="M 158 149 C 170 149 164 129 176 129" fill="none" stroke="#334155" stroke-width="1.4" />
+<path d="M 256 177 C 270 177 266 105 280 105" fill="none" stroke="#334155" stroke-width="1.4" />
+<path d="M 384 89 C 394 89 394 89 404 89" fill="none" stroke="#334155" stroke-width="1.4" />
+<path d="M 500 89 C 510 89 510 89 520 89" fill="none" stroke="#334155" stroke-width="1.4" />
+<path d="M 616 89 C 626 89 626 97 636 97" fill="none" stroke="#334155" stroke-width="1.4" />
+<path d="M 724 97 C 731 97 731 69 738 69" fill="none" stroke="#334155" stroke-width="1.4" />
+<rect x="8" y="26" width="150" height="56" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="15" y="41" fill="#e2e8f0" font-size="13" font-weight="600">Scene Depth</text>
+<text x="15" y="56" fill="#94a3b8" font-size="11">Sampling Mode: Eye</text>
+<text x="15" y="73" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">UV (不接)</text>
+<text x="151" y="73" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="8" y="106" width="150" height="56" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="15" y="121" fill="#e2e8f0" font-size="13" font-weight="600">Screen Position</text>
+<text x="15" y="136" fill="#94a3b8" font-size="11">Mode: Raw</text>
+<text x="151" y="153" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="176" y="100" width="80" height="90" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="183" y="115" fill="#e2e8f0" font-size="13" font-weight="600">Split</text>
+<text x="183" y="133" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">In</text>
+<text x="249" y="133" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">R</text>
+<text x="249" y="149" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">G</text>
+<text x="249" y="165" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B</text>
+<text x="249" y="181" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">A</text>
+<rect x="280" y="46" width="104" height="72" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="287" y="61" fill="#e2e8f0" font-size="13" font-weight="600">Subtract</text>
+<text x="287" y="76" fill="#94a3b8" font-size="11">ds − dw</text>
+<text x="287" y="93" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">A</text>
+<text x="287" y="109" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B</text>
+<text x="377" y="93" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="404" y="46" width="96" height="72" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="411" y="61" fill="#e2e8f0" font-size="13" font-weight="600">Maximum</text>
+<text x="411" y="76" fill="#94a3b8" font-size="11">h：夾在 0 以上</text>
+<text x="411" y="93" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">A</text>
+<text x="411" y="109" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B = 0</text>
+<text x="493" y="93" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="520" y="46" width="96" height="72" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="527" y="61" fill="#e2e8f0" font-size="13" font-weight="600">Divide</text>
+<text x="527" y="76" fill="#94a3b8" font-size="11">暫時：h ÷ 5</text>
+<text x="527" y="93" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">A</text>
+<text x="527" y="109" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B = 5</text>
+<text x="609" y="93" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="636" y="54" width="88" height="56" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="643" y="69" fill="#e2e8f0" font-size="13" font-weight="600">Saturate</text>
+<text x="643" y="84" fill="#94a3b8" font-size="11">暫時</text>
+<text x="643" y="101" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">In</text>
+<text x="717" y="101" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="738" y="26" width="94" height="88" rx="4" fill="#1d203c" stroke="#a78bfa" stroke-width="1.25" />
+<text x="745" y="41" fill="#e2e8f0" font-size="13" font-weight="600">Fragment</text>
+<text x="745" y="56" fill="#cbd5e1" font-size="11">Master Stack</text>
+<text x="745" y="73" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Base Color</text>
+<text x="745" y="89" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">…</text>
+<text x="745" y="105" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Alpha = 1</text>
+<text x="12" y="214" fill="#94a3b8" font-size="11">ds：水面後面那個東西的 eye depth</text>
+<text x="12" y="230" fill="#94a3b8" font-size="11">dw：水面自己的 eye depth (Raw 的第四個分量 A 就是 w)</text>
+</svg>

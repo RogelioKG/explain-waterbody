@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 332" width="840" height="332" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  f1: blue / blue-soft
+  f3: pink / pink-soft
+  這一步新增: emerald (新增的 node 與 line)</desc>
+  <rect x="1" y="1" width="838" height="330" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+  <g>
+<path d="M 178 69 C 298 69 298 69 418 69" fill="none" stroke="#047857" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 178 139 C 200 139 178 139 200 139" fill="none" stroke="#047857" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 178 209 C 200 209 178 155 200 155" fill="none" stroke="#047857" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 178 279 C 200 279 178 295 200 295" fill="none" stroke="#047857" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 396 155 C 418 155 396 85 418 85" fill="none" stroke="#047857" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 502 69 C 524 69 502 209 524 209" fill="none" stroke="#047857" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 310 279 C 395.6 279 438.4 225 524 225" fill="none" stroke="#047857" stroke-width="1.4" />
+</g>
+<g>
+<path d="M 608 209 C 630 209 608 209 630 209" fill="none" stroke="#047857" stroke-width="1.4" />
+</g>
+<rect x="8" y="26" width="170" height="56" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+<text x="15" y="41" fill="#0f172a" font-size="13" font-weight="600">Multiply</text>
+<text x="15" y="56" fill="#5b6578" font-size="11">I c (第二步的)</text>
+<text x="171" y="73" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="8" y="96" width="170" height="56" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+<text x="15" y="111" fill="#0f172a" font-size="13" font-weight="600">Divide</text>
+<text x="15" y="126" fill="#5b6578" font-size="11">陽光的路 hsun (第四步的)</text>
+<text x="171" y="143" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="8" y="166" width="170" height="56" rx="4" fill="#fdf2f8" stroke="#be185d" stroke-width="1.25" />
+<text x="15" y="181" fill="#0f172a" font-size="13" font-weight="600">Clarity</text>
+<text x="15" y="196" fill="#334155" font-size="11">Property (已有)</text>
+<text x="171" y="213" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="8" y="236" width="170" height="56" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+<text x="15" y="251" fill="#0f172a" font-size="13" font-weight="600">Subtract</text>
+<text x="15" y="266" fill="#5b6578" font-size="11">水深 H (第四步的)</text>
+<text x="171" y="283" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<g>
+<rect x="200" y="96" width="196" height="72" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.25" />
+<rect x="197" y="93" width="202" height="78" rx="8" fill="none" stroke="#047857" stroke-width="1.75" />
+<text x="207" y="111" fill="#0f172a" font-size="13" font-weight="600">SSG_Absorption</text>
+<text x="207" y="126" fill="#334155" font-size="11">再放一個</text>
+<text x="207" y="143" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Thickness</text>
+<text x="207" y="159" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Clarity</text>
+<text x="389" y="143" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Opacity</text>
+<text x="389" y="159" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Transmittance</text>
+</g>
+<g>
+<rect x="200" y="236" width="110" height="72" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+<rect x="197" y="233" width="116" height="78" rx="8" fill="none" stroke="#047857" stroke-width="1.75" />
+<text x="207" y="251" fill="#0f172a" font-size="13" font-weight="600">Step</text>
+<text x="207" y="266" fill="#5b6578" font-size="11">χ</text>
+<text x="207" y="283" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Edge = 0</text>
+<text x="207" y="299" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">In</text>
+<text x="303" y="283" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+</g>
+<g>
+<rect x="418" y="26" width="84" height="72" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+<rect x="415" y="23" width="90" height="78" rx="8" fill="none" stroke="#047857" stroke-width="1.75" />
+<text x="425" y="41" fill="#0f172a" font-size="13" font-weight="600">Multiply</text>
+<text x="425" y="56" fill="#5b6578" font-size="11">I c τsun</text>
+<text x="425" y="73" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">A</text>
+<text x="425" y="89" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B</text>
+<text x="495" y="73" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+</g>
+<g>
+<rect x="524" y="166" width="84" height="72" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+<rect x="521" y="163" width="90" height="78" rx="8" fill="none" stroke="#047857" stroke-width="1.75" />
+<text x="531" y="181" fill="#0f172a" font-size="13" font-weight="600">Multiply</text>
+<text x="531" y="196" fill="#5b6578" font-size="11">η</text>
+<text x="531" y="213" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">A</text>
+<text x="531" y="229" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B</text>
+<text x="601" y="213" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+</g>
+<rect x="630" y="166" width="120" height="72" rx="4" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+<text x="637" y="181" fill="#0f172a" font-size="13" font-weight="600">Add</text>
+<text x="637" y="196" fill="#5b6578" font-size="11">1 + η (第二步的)</text>
+<text x="637" y="213" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">A</text>
+<text x="637" y="229" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B = 1</text>
+<text x="743" y="213" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<text x="630" y="248" fill="#5b6578" font-size="11">A 取代原本 I c 的線</text>
+</svg>

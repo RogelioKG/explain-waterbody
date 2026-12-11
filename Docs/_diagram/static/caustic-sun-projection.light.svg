@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 796 412" width="796" height="412" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  f1: blue / blue-soft
+  f2: violet / violet-soft
+  f3: pink / pink-soft
+  f4: cyan / cyan-soft</desc>
+  <rect x="1" y="1" width="794" height="410" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+  <path d="M 48 124 L 218 136 C 348 144 476 215.4 538 296 L 614.9 396 L 48 396 Z" fill="#f1f5f9" stroke="none" />
+<path d="M 218 136 C 348 144 476 215.4 538 296 L 614.9 396 H 768 V 136 Z" fill="#0e7490" fill-opacity="0.12" stroke="none" />
+<path d="M 218 136 H 768" fill="none" stroke="#0e7490" stroke-width="1.4" />
+<path d="M 48 124 L 218 136 C 348 144 476 215.4 538 296 L 614.9 396" fill="none" stroke="#5b6578" stroke-width="2" />
+<text x="128" y="150" text-anchor="middle" fill="#5b6578" font-size="11">岸</text>
+<text x="726.5" y="156" fill="#5b6578" font-size="11">水面 y<tspan dy="3" font-size="6.6">w</tspan><tspan dy="-3" /></text>
+<text x="348" y="316" text-anchor="middle" fill="#5b6578" font-size="11">湖底</text>
+<path d="M 538 136 L 538 296" fill="none" stroke="#5b6578" stroke-width="1" stroke-dasharray="4 3" />
+<path d="M 547 136 V 145 H 538" fill="none" stroke="#5b6578" stroke-width="1" />
+<path d="M 736.5 59.4 L 672.3 136" fill="none" stroke="#be185d" stroke-width="1.4" />
+<path d="M 703.1 99.2 L 705.5 92.1 L 709.8 95.7 Z" fill="#be185d" stroke="none" />
+<text x="742.5" y="57.4" fill="#be185d" font-size="11">陽光</text>
+<path d="M 672.3 136 L 538.6 295.2" fill="none" stroke="#be185d" stroke-width="2" />
+<path d="M 623.9 193.6 L 627 184.4 L 632.5 189 Z" fill="#be185d" stroke="none" />
+<path d="M 675.3 138.6 L 686.8 148.2" fill="none" stroke="#334155" stroke-width="1" />
+<path d="M 541.1 298.6 L 552.6 308.2" fill="none" stroke="#334155" stroke-width="1" />
+<path d="M 683 145 L 548.7 305" fill="none" stroke="#334155" stroke-width="1" />
+<path d="M 683 145 L 680.9 151.1 L 677.4 148.1 Z" fill="#334155" stroke="none" />
+<path d="M 548.7 305 L 550.8 298.9 L 554.3 301.9 Z" fill="#334155" stroke="none" />
+<text x="629.9" y="229" fill="#be185d" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">h<tspan dy="3" font-size="6.6">sun</tspan><tspan dy="-3"> = 1.31</tspan></text>
+<path d="M 538 137 L 540.3 143 L 535.7 143 Z" fill="#334155" stroke="none" />
+<path d="M 538 291 L 535.7 285 L 540.3 285 Z" fill="#334155" stroke="none" />
+<text x="530" y="220" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">H = 1</text>
+<path d="M 538 132 L 538 111" fill="none" stroke="#334155" stroke-width="1" />
+<path d="M 672.3 132 L 672.3 111" fill="none" stroke="#334155" stroke-width="1" />
+<path d="M 538 116 L 672.3 116" fill="none" stroke="#334155" stroke-width="1" />
+<path d="M 538 116 L 544 113.7 L 544 118.3 Z" fill="#334155" stroke="none" />
+<path d="M 672.3 116 L 666.3 118.3 L 666.3 113.7 Z" fill="#334155" stroke="none" />
+<text x="605.1" y="110" text-anchor="middle" fill="#2563eb" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">0.84</text>
+<path d="M 538 226 A 70 70 0 0 1 583 242.4" fill="none" stroke="#334155" stroke-width="1" />
+<text x="570.8" y="209.8" text-anchor="middle" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">ψ = 40°</text>
+<circle cx="672.3" cy="136" r="4" fill="#2563eb" stroke="none" />
+<circle cx="538" cy="296" r="4" fill="#7e22ce" stroke="none" />
+<text x="692.3" y="176" fill="#0f172a" font-size="13" font-weight="600">p<tspan dy="3" font-size="7.8">s</tspan><tspan dy="-3" /></text>
+<text x="526" y="324" text-anchor="end" fill="#0f172a" font-size="13" font-weight="600">p<tspan dy="3" font-size="7.8">bed</tspan><tspan dy="-3" /></text>
+<rect x="36" y="22" width="200.0" height="94.0" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.25" />
+<path d="M 175 48 L 130 48" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 3" />
+<path d="M 130 48 L 130 101.6" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 3" />
+<path d="M 137 48 V 55 H 130" fill="none" stroke="#334155" stroke-width="1" />
+<path d="M 175 48 L 133.9 97" fill="none" stroke="#be185d" stroke-width="2" />
+<path d="M 130 101.6 L 132.7 93.4 L 137.6 97.6 Z" fill="#be185d" stroke="none" />
+<circle cx="175" cy="48" r="2.2" fill="#be185d" stroke="none" />
+<path d="M 130 83.6 A 18 18 0 0 1 141.6 87.8" fill="none" stroke="#334155" stroke-width="1" />
+<text x="139.9" y="78.4" text-anchor="middle" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">ψ</text>
+<text x="152.5" y="41" text-anchor="middle" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">0.643</text>
+<text x="123" y="78.8" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">−ℓ<tspan dy="3" font-size="6.6">y</tspan><tspan dy="-3"> = 0.766</tspan></text>
+<text x="157.9" y="87.9" fill="#be185d" font-size="11">ℓ，長度 1</text>
+<text x="48" y="386" fill="#5b6578" font-size="11">虛線：正上方　數字單位：公尺</text>
+</svg>

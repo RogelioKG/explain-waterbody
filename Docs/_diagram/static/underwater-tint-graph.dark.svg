@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 616 128" width="616" height="128" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  f2: violet / violet-soft</desc>
+  <rect x="1" y="1" width="614" height="126" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1" />
+  <path d="M 176 83 C 200.8 83 213.2 75 238 75" fill="none" stroke="#334155" stroke-width="1.4" />
+<path d="M 408 75 C 432 75 444 75 468 75" fill="none" stroke="#334155" stroke-width="1.4" />
+<rect x="26" y="36" width="150" height="56" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="33" y="51" fill="#e2e8f0" font-size="13" font-weight="600">URP Sample Buffer</text>
+<text x="33" y="66" fill="#94a3b8" font-size="11">BlitSource</text>
+<text x="169" y="87" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Output</text>
+<rect x="238" y="28" width="170" height="72" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="245" y="43" fill="#e2e8f0" font-size="13" font-weight="600">Multiply</text>
+<text x="245" y="58" fill="#94a3b8" font-size="11">暫時</text>
+<text x="245" y="79" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">A</text>
+<text x="245" y="95" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B = (0.5, 0.8, 0.8, 1)</text>
+<text x="401" y="79" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="468" y="28" width="120" height="56" rx="4" fill="#1d203c" stroke="#a78bfa" stroke-width="1.25" />
+<text x="475" y="43" fill="#e2e8f0" font-size="13" font-weight="600">Fragment</text>
+<text x="475" y="58" fill="#cbd5e1" font-size="11">Master Stack</text>
+<text x="475" y="79" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Base Color</text>
+</svg>

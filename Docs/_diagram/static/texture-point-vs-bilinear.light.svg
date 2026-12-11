@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 816 362" width="816" height="362" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  f1: blue / blue-soft
+  f3: pink / pink-soft</desc>
+  <rect x="1" y="1" width="814" height="360" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+  <defs>
+    <linearGradient id="filter-grad" gradientUnits="userSpaceOnUse" x1="178" y1="16" x2="378" y2="16">
+      <stop offset="0" stop-color="#111" />
+      <stop offset="1" stop-color="#f5f5f5" />
+    </linearGradient>
+  </defs>
+  <text x="78" y="28" fill="#0f172a" font-size="13" font-weight="600">texture 的兩個 texel (放大)</text>
+  <rect x="78" y="56" width="200" height="50" fill="#111" stroke="#cbd5e1" />
+  <rect x="278" y="56" width="200" height="50" fill="#f5f5f5" stroke="#cbd5e1" />
+  <text x="88" y="96" fill="#f5f5f5" font-size="11">黑</text>
+  <text x="468" y="96" text-anchor="end" fill="#111" font-size="11">白</text>
+  <circle cx="178" cy="81" r="4.5" fill="#fdf2f8" stroke="#be185d" stroke-width="1.25" />
+  <circle cx="378" cy="81" r="4.5" fill="#fdf2f8" stroke="#be185d" stroke-width="1.25" />
+  <text x="178" y="52" text-anchor="middle" fill="#5b6578" font-size="11">中心 u = 0.125</text>
+  <text x="378" y="52" text-anchor="middle" fill="#5b6578" font-size="11">中心 u = 0.375</text>
+  <path d="M 278 56 V 106" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="4 3" />
+  <path d="M 98 114 V 124" fill="none" stroke="#cbd5e1" stroke-width="1.4" /><path d="M 118 114 V 124" fill="none" stroke="#cbd5e1" stroke-width="1.4" /><path d="M 138 114 V 124" fill="none" stroke="#cbd5e1" stroke-width="1.4" /><path d="M 158 114 V 124" fill="none" stroke="#cbd5e1" stroke-width="1.4" /><path d="M 178 114 V 124" fill="none" stroke="#cbd5e1" stroke-width="1.4" /><path d="M 198 114 V 124" fill="none" stroke="#cbd5e1" stroke-width="1.4" /><path d="M 218 114 V 124" fill="none" stroke="#cbd5e1" stroke-width="1.4" /><path d="M 258 114 V 124" fill="none" stroke="#cbd5e1" stroke-width="1.4" /><path d="M 278 114 V 124" fill="none" stroke="#cbd5e1" stroke-width="1.4" /><path d="M 298 114 V 124" fill="none" stroke="#cbd5e1" stroke-width="1.4" /><path d="M 338 114 V 124" fill="none" stroke="#cbd5e1" stroke-width="1.4" /><path d="M 358 114 V 124" fill="none" stroke="#cbd5e1" stroke-width="1.4" /><path d="M 378 114 V 124" fill="none" stroke="#cbd5e1" stroke-width="1.4" /><path d="M 398 114 V 124" fill="none" stroke="#cbd5e1" stroke-width="1.4" /><path d="M 418 114 V 124" fill="none" stroke="#cbd5e1" stroke-width="1.4" /><path d="M 438 114 V 124" fill="none" stroke="#cbd5e1" stroke-width="1.4" /><path d="M 458 114 V 124" fill="none" stroke="#cbd5e1" stroke-width="1.4" />
+  <path d="M 238 112 V 126 M 318 112 V 126" fill="none" stroke="#2563eb" stroke-width="2" />
+  <text x="498" y="124" fill="#5b6578" font-size="11">每一小格是一個 fragment</text>
+  <text x="238" y="142" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="600">A：u = 0.2</text>
+  <text x="318" y="142" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="600">B：u = 0.3</text>
+  <path d="M 238 146 V 216 M 318 146 V 216 M 238 240 V 308 M 318 240 V 308" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="4 3" />
+  <text x="78" y="166" fill="#0f172a" font-size="13" font-weight="600">Point：取最近的一個</text>
+  <rect x="78" y="174" width="200" height="40" fill="#111" stroke="#cbd5e1" />
+  <rect x="278" y="174" width="200" height="40" fill="#f5f5f5" stroke="#cbd5e1" />
+  <text x="238" y="232" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="600">A：黑</text>
+  <text x="318" y="232" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="600">B：白</text>
+  <text x="498" y="199" fill="#0f172a" font-size="13" font-weight="500">放大後：一格一格的方塊</text>
+  <text x="78" y="260" fill="#0f172a" font-size="13" font-weight="600">Bilinear：依距離混合</text>
+  <rect x="78" y="268" width="400" height="40" fill="url(#filter-grad)" stroke="#cbd5e1" />
+  <text x="238" y="326" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="600">A：30% 白</text>
+  <text x="318" y="326" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="600">B：70% 白</text>
+  <text x="498" y="293" fill="#0f172a" font-size="13" font-weight="500">放大後：平滑的漸層</text>
+</svg>

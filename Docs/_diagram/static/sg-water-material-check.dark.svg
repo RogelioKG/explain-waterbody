@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 816 237" width="816" height="237" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  cost: amber / amber-soft
+  f1: blue / blue-soft
+  f3: pink / pink-soft</desc>
+  <rect x="1" y="1" width="814" height="235" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1" />
+  <path d="M 38 84 L 53.7 84 L 61.6 96 L 93 114 L 124.4 156 L 171.6 156 L 203 114 L 234.4 96 L 242.3 84 L 258 84 L 258 174 L 38 174 Z" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <ellipse cx="155.9" cy="120" rx="6" ry="4" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+  <rect x="61.6" y="92" width="172.8" height="8" fill="#14233c" stroke="#60a5fa" stroke-width="1.25" />
+  <text x="148" y="44" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">預期</text>
+  <text x="148" y="192" text-anchor="middle" fill="#94a3b8" font-size="11">opaque 的藍色水面</text>
+  <text x="148" y="208" text-anchor="middle" fill="#94a3b8" font-size="11">看不到水下的魚和沉底的石頭</text>
+  <path d="M 298 84 L 313.7 84 L 321.6 96 L 353 114 L 384.4 156 L 431.6 156 L 463 114 L 494.4 96 L 502.3 84 L 518 84 L 518 174 L 298 174 Z" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <ellipse cx="415.9" cy="120" rx="6" ry="4" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+  <rect x="321.6" y="92" width="172.8" height="8" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <text x="408" y="44" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="600">錯誤：還是灰色</text>
+  <text x="408" y="192" text-anchor="middle" fill="#94a3b8" font-size="11">Base Color 沒接到 Property</text>
+  <text x="408" y="208" text-anchor="middle" fill="#94a3b8" font-size="11">或改完 graph 沒按 Save Asset</text>
+  <path d="M 558 84 L 573.7 84 L 581.6 96 L 613 114 L 644.4 156 L 691.6 156 L 723 114 L 754.4 96 L 762.3 84 L 778 84 L 778 174 L 558 174 Z" fill="#111a2e" stroke="#334155" stroke-width="1" stroke-dasharray="none" />
+  <ellipse cx="675.9" cy="120" rx="6" ry="4" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+  <rect x="581.6" y="92" width="172.8" height="8" fill="#272622" stroke="#fbbf24" stroke-width="1.25" />
+  <text x="668" y="44" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="600">錯誤：洋紅色</text>
+  <text x="668" y="192" text-anchor="middle" fill="#94a3b8" font-size="11">graph 沒有編譯成功</text>
+  <text x="668" y="208" text-anchor="middle" fill="#94a3b8" font-size="11">看 Console 的第一行紅字</text>
+</svg>

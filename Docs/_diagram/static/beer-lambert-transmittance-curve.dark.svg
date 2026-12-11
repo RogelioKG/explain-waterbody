@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 676 302" width="676" height="302" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  f4: cyan / cyan-soft</desc>
+  <rect x="1" y="1" width="674" height="300" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1" />
+  <path d="M 78 36 V 236 H 618" fill="none" stroke="#334155" stroke-width="1.4" />
+<text x="72" y="40" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">1</text>
+<text x="72" y="240" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">0</text>
+<path d="M 78 236 v 4" fill="none" stroke="#334155" stroke-width="1.4" />
+<text x="78" y="253" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">0</text>
+<path d="M 168 236 v 4" fill="none" stroke="#334155" stroke-width="1.4" />
+<text x="168" y="253" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">1</text>
+<path d="M 258 236 v 4" fill="none" stroke="#334155" stroke-width="1.4" />
+<text x="258" y="253" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">2</text>
+<path d="M 348 236 v 4" fill="none" stroke="#334155" stroke-width="1.4" />
+<text x="348" y="253" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">3</text>
+<path d="M 438 236 v 4" fill="none" stroke="#334155" stroke-width="1.4" />
+<text x="438" y="253" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">4</text>
+<path d="M 528 236 v 4" fill="none" stroke="#334155" stroke-width="1.4" />
+<text x="528" y="253" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">5</text>
+<path d="M 618 236 v 4" fill="none" stroke="#334155" stroke-width="1.4" />
+<text x="618" y="253" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">6</text>
+<text x="618" y="268" text-anchor="end" fill="#94a3b8" font-size="11">h (m)</text>
+<text x="56" y="40" text-anchor="end" fill="#94a3b8" font-size="11">τ</text>
+<path d="M 78 36 L 528 236" fill="none" stroke="#334155" stroke-width="1.4" stroke-dasharray="4 3" />
+<text x="213" y="76" fill="#94a3b8" font-size="11">線性 1 − h/5 (對照)</text>
+<path d="M 78 36 L 82.5 45 L 87 53.6 L 91.5 61.8 L 96 69.6 L 100.5 77.1 L 105 84.3 L 109.5 91.1 L 114 97.6 L 118.5 103.9 L 123 109.8 L 127.5 115.5 L 132 120.9 L 136.5 126.1 L 141 131 L 145.5 135.8 L 150 140.3 L 154.5 144.6 L 159 148.7 L 163.5 152.6 L 168 156.4 L 172.5 160 L 177 163.4 L 181.5 166.7 L 186 169.8 L 190.5 172.8 L 195 175.6 L 199.5 178.3 L 204 180.9 L 208.5 183.4 L 213 185.8 L 217.5 188 L 222 190.2 L 226.5 192.2 L 231 194.2 L 235.5 196.1 L 240 197.9 L 244.5 199.6 L 249 201.2 L 253.5 202.8 L 258 204.3 L 262.5 205.7 L 267 207.1 L 271.5 208.4 L 276 209.6 L 280.5 210.8 L 285 212 L 289.5 213 L 294 214.1 L 298.5 215.1 L 303 216 L 307.5 216.9 L 312 217.8 L 316.5 218.6 L 321 219.4 L 325.5 220.1 L 330 220.8 L 334.5 221.5 L 339 222.2 L 343.5 222.8 L 348 223.4 L 352.5 223.9 L 357 224.5 L 361.5 225 L 366 225.5 L 370.5 226 L 375 226.4 L 379.5 226.9 L 384 227.3 L 388.5 227.7 L 393 228 L 397.5 228.4 L 402 228.7 L 406.5 229.1 L 411 229.4 L 415.5 229.7 L 420 230 L 424.5 230.2 L 429 230.5 L 433.5 230.7 L 438 231 L 442.5 231.2 L 447 231.4 L 451.5 231.6 L 456 231.8 L 460.5 232 L 465 232.2 L 469.5 232.4 L 474 232.5 L 478.5 232.7 L 483 232.8 L 487.5 233 L 492 233.1 L 496.5 233.2 L 501 233.4 L 505.5 233.5 L 510 233.6 L 514.5 233.7 L 519 233.8 L 523.5 233.9 L 528 234 L 532.5 234.1 L 537 234.2 L 541.5 234.3 L 546 234.3 L 550.5 234.4 L 555 234.5 L 559.5 234.6 L 564 234.6 L 568.5 234.7 L 573 234.7 L 577.5 234.8 L 582 234.8 L 586.5 234.9 L 591 235 L 595.5 235 L 600 235 L 604.5 235.1 L 609 235.1 L 613.5 235.2 L 618 235.2" fill="none" stroke="#22d3ee" stroke-width="2" />
+<text x="181.5" y="152" fill="#e2e8f0" font-size="13" font-weight="600">τ = e^(−0.921h)</text>
+<circle cx="123" cy="109.8" r="3.5" fill="#0d283a" stroke="#22d3ee" />
+<text x="129" y="99.8" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">0.5 m：63%</text>
+<circle cx="213" cy="185.8" r="3.5" fill="#0d283a" stroke="#22d3ee" />
+<text x="219" y="175.8" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">1.5 m：25%</text>
+<path d="M 393 157 V 223" fill="none" stroke="#334155" stroke-width="1.4" />
+<circle cx="393" cy="228" r="3.5" fill="#0d283a" stroke="#22d3ee" />
+<text x="393" y="152" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">3.5 m：4%</text>
+<path d="M 528 197 V 229" fill="none" stroke="#334155" stroke-width="1.4" />
+<circle cx="528" cy="234" r="3.5" fill="#0d283a" stroke="#22d3ee" />
+<text x="528" y="192" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">5 m：1%</text>
+</svg>

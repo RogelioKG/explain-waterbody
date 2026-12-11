@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 292" width="840" height="292" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  f1: blue / blue-soft
+  f2: violet / violet-soft
+  f3: pink / pink-soft</desc>
+  <defs><marker id="ah-pink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#f472b6" /></marker><marker id="ah-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#a78bfa" /></marker></defs>
+  <rect x="1" y="1" width="838" height="290" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1" />
+  <rect x="20" y="76" width="800" height="200" fill="#14233c" stroke="none" fill-opacity="0.5" />
+  <path d="M 20 76 L 820 76" fill="#14233c" stroke="#60a5fa" stroke-width="2" />
+  <path d="M 420 246 L 226.2 76" stroke-dasharray="4 3" fill="none" stroke="#334155" stroke-width="1.4" />
+  <path d="M 420 246 L 613.8 76" stroke-dasharray="4 3" fill="none" stroke="#334155" stroke-width="1.4" />
+  <path d="M 420 246 L 420 76" stroke-dasharray="1 4" fill="none" stroke="#334155" stroke-width="1.4" stroke-linecap="round" />
+  <path d="M 420 246 L 321.9 76" fill="#1d203c" stroke="#a78bfa" stroke-width="2" />
+  <path d="M 321.9 76 L 277.3 26" fill="#1d203c" stroke="#a78bfa" stroke-width="2" marker-end="url(#ah-violet)" />
+  <path d="M 420 246 L 125.6 76" fill="#261d34" stroke="#f472b6" stroke-width="2" />
+  <path d="M 125.6 76 L 30 131.2" fill="#261d34" stroke="#f472b6" stroke-width="2" marker-end="url(#ah-pink)" />
+  <circle cx="420" cy="246" r="5" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <text x="432" y="250" fill="#94a3b8" font-size="11">水下的眼睛</text>
+  <text x="460" y="166" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">48.8°</text>
+  <text x="480" y="56" fill="#94a3b8" font-size="11">圓錐內：看得到水面上的世界</text>
+  <text x="40" y="216" fill="#94a3b8" font-size="11">圓錐外：全反射，</text>
+  <text x="40" y="232" fill="#94a3b8" font-size="11">映出湖底與魚</text>
+  <text x="810" y="64" text-anchor="end" fill="#94a3b8" font-size="11">空氣</text>
+  <text x="810" y="96" text-anchor="end" fill="#94a3b8" font-size="11">水</text>
+</svg>

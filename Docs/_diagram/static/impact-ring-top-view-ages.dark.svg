@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 332" width="840" height="332" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  f1: blue / blue-soft
+  f2: violet / violet-soft
+  f3: pink / pink-soft</desc>
+  <rect x="1" y="1" width="838" height="330" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1" />
+  <rect x="10" y="46" width="260" height="262" rx="8" fill="#14233c" stroke="#60a5fa" />
+  <circle cx="140" cy="164" r="104.0" fill="none" stroke="#334155" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="1 4" />
+  <circle cx="140" cy="164" r="20.8" fill="none" stroke="#f472b6" stroke-width="2" />
+  <circle cx="140" cy="164" r="3" fill="#1d203c" stroke="#a78bfa" />
+  <text x="22" y="68" fill="#e2e8f0" font-size="13" font-weight="600">0.5 秒</text>
+  <text x="22" y="298" fill="#cbd5e1" font-size="11">中線的半徑 0.4 m、白色環帶寬 16 cm</text>
+  <rect x="290" y="46" width="260" height="262" rx="8" fill="#14233c" stroke="#60a5fa" />
+  <circle cx="420" cy="164" r="104.0" fill="none" stroke="#334155" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="1 4" />
+  <circle cx="420" cy="164" r="62.4" fill="none" stroke="#f472b6" stroke-width="2" />
+  <circle cx="420" cy="164" r="3" fill="#1d203c" stroke="#a78bfa" />
+  <text x="302" y="68" fill="#e2e8f0" font-size="13" font-weight="600">1.5 秒</text>
+  <text x="302" y="298" fill="#cbd5e1" font-size="11">中線的半徑 1.2 m、白色環帶寬 8 cm</text>
+  <rect x="570" y="46" width="260" height="262" rx="8" fill="#14233c" stroke="#60a5fa" />
+  <circle cx="700" cy="164" r="104.0" fill="none" stroke="#334155" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="1 4" />
+  <circle cx="700" cy="164" r="95.7" fill="none" stroke="#f472b6" stroke-width="1.25" />
+  <circle cx="700" cy="164" r="3" fill="#1d203c" stroke="#a78bfa" />
+  <text x="582" y="68" fill="#e2e8f0" font-size="13" font-weight="600">2.3 秒</text>
+  <text x="582" y="298" fill="#cbd5e1" font-size="11">中線的半徑 1.8 m、白色環帶寬 1.6 cm</text>
+  <text x="828" y="36" text-anchor="end" fill="#94a3b8" font-size="11">點線：2.5 秒時中線到 2 m，環消失</text>
+</svg>

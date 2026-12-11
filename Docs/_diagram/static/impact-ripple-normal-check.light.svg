@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 244" width="840" height="244" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  cost: amber / amber-soft
+  f4: cyan / cyan-soft</desc>
+  <defs><marker id="ah-line-strong" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#cbd5e1" /></marker></defs>
+  <rect x="1" y="1" width="838" height="242" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+  <text x="140" y="30" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="600">預期</text>
+<rect x="19" y="40" width="242" height="148" fill="#0e7490" fill-opacity="0.3" stroke="none" />
+<path d="M 126.3 122.1 h 8.6 M 129.3 115.1 h 6.9 M 66.4 115.6 h 7.1 M 202.6 58.8 h 5.5 M 45.3 156.1 h 7.5 M 34.4 179.6 h 8.8 M 171.5 129.7 h 4.8 M 28.4 117.9 h 4.3 M 67.6 78.9 h 4.2 M 128.9 105.9 h 8.2 M 141.3 133.1 h 6.5 M 173.4 108.2 h 5.4 M 248.5 181.4 h 8.2 M 183.5 88.9 h 5.1 M 196.6 100.5 h 8.2 M 111.6 176.3 h 8.2 M 25.1 74.5 h 8.6 M 130.3 179.3 h 6 M 41.4 131.6 h 7.9 M 99.5 177.1 h 7.8 M 51.4 79.5 h 4.5 M 38.4 154.4 h 4.9 M 150.3 106.8 h 5 M 188.9 63.8 h 7.2 M 51.1 103.2 h 5.1 M 85.4 178 h 8 M 93.1 166.3 h 5.1 M 113.3 162.2 h 7.2 M 47.5 180.5 h 5.1 M 82.9 151.1 h 5.6 M 45.2 125.3 h 5.2 M 159.7 96.6 h 6.3 M 239.8 111.8 h 6.9 M 219.1 70.9 h 4.8 M 228.5 157.2 h 5.2 M 67.5 146.6 h 8.7 M 69 175.2 h 8.4 M 160.2 103.3 h 4.5 M 33.7 176.9 h 5.2 M 182.8 80.9 h 8.1 M 158.6 85.9 h 4.9 M 186.4 55.4 h 5.1 M 150.3 161.9 h 7.1" stroke="#0f172a" stroke-opacity="0.18" stroke-width="1" fill="none" />
+<defs><clipPath id="irn0L"><rect x="19" y="40" width="130" height="148" /></clipPath><clipPath id="irn0R"><rect x="149" y="40" width="112" height="148" /></clipPath></defs>
+<g clip-path="url(#irn0L)"><circle cx="149" cy="120" r="53" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2" /><circle cx="149" cy="120" r="39" fill="none" stroke="#0f172a" stroke-opacity="0.28" stroke-width="2" /></g>
+<g clip-path="url(#irn0R)"><circle cx="149" cy="120" r="53" fill="none" stroke="#0f172a" stroke-opacity="0.28" stroke-width="2" /><circle cx="149" cy="120" r="39" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2" /></g>
+<circle cx="149" cy="120" r="46" fill="none" stroke="#ffffff" stroke-width="2" />
+<circle cx="33" cy="56" r="6" fill="#ffffff" stroke="#5b6578" stroke-width="1" />
+<path d="M 43 56 H 67" fill="none" stroke="#cbd5e1" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+<text x="71" y="60" fill="#5b6578" font-size="11">陽光</text>
+<text x="140" y="206" text-anchor="middle" fill="#5b6578" font-size="11">向光側亮、背光側暗，</text>
+<text x="140" y="221" text-anchor="middle" fill="#5b6578" font-size="11">白色環帶在亮暗之間</text>
+<text x="420" y="30" text-anchor="middle" fill="#b25209" font-size="11" font-weight="600">錯誤：只有白色環帶</text>
+<rect x="299" y="40" width="242" height="148" fill="#0e7490" fill-opacity="0.3" stroke="none" />
+<path d="M 411.3 135.4 h 7.3 M 388.9 83.3 h 8.1 M 459.7 127.8 h 6.8 M 453.1 65.8 h 6.2 M 341.3 169.2 h 4.3 M 488.4 56.1 h 7.4 M 380.5 101 h 8.2 M 510 115.2 h 4.5 M 526.1 174.8 h 4.6 M 399.8 64.4 h 5.6 M 444.2 68.2 h 7.5 M 487.7 100.5 h 6.1 M 438.5 110.8 h 5.9 M 311.8 144.8 h 8.8 M 523.7 136.2 h 5.8 M 386.3 139.9 h 7.4 M 330.5 78 h 5.8 M 419.5 156.2 h 6.5 M 311.3 157.9 h 6.2 M 421.3 76.2 h 6.1 M 392 151 h 4.5 M 428.2 70.2 h 7.5 M 313.3 83.6 h 5.7 M 447.7 53.1 h 6.3 M 351.8 84.3 h 6.4 M 519.8 111.4 h 8.8 M 342.5 171.7 h 5.8 M 347.4 147.8 h 8.6 M 306.5 82.5 h 7.9 M 381.6 78.9 h 4 M 314 130.2 h 8.9 M 528.7 114.5 h 4.1 M 377.2 153.1 h 8.2 M 448.2 77.2 h 6.6 M 411.9 131.3 h 5.3 M 517.1 167.6 h 4.8 M 370.3 164.8 h 5.4 M 516.4 116.1 h 7.5 M 462.9 75.1 h 5.4 M 362.1 138.9 h 7.5 M 334.5 166.6 h 6.1 M 359 105.2 h 8.9 M 430.4 131 h 8.6" stroke="#0f172a" stroke-opacity="0.18" stroke-width="1" fill="none" />
+<circle cx="429" cy="120" r="46" fill="none" stroke="#ffffff" stroke-width="2" />
+<circle cx="313" cy="56" r="6" fill="#ffffff" stroke="#5b6578" stroke-width="1" />
+<path d="M 323 56 H 347" fill="none" stroke="#cbd5e1" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+<text x="351" y="60" fill="#5b6578" font-size="11">陽光</text>
+<text x="420" y="206" text-anchor="middle" fill="#5b6578" font-size="11">Normal Blend 沒接到</text>
+<text x="420" y="221" text-anchor="middle" fill="#5b6578" font-size="11">Normal block</text>
+<text x="700" y="30" text-anchor="middle" fill="#b25209" font-size="11" font-weight="600">錯誤：細波紋不見了</text>
+<rect x="579" y="40" width="242" height="148" fill="#0e7490" fill-opacity="0.3" stroke="none" />
+<defs><clipPath id="irn2L"><rect x="579" y="40" width="130" height="148" /></clipPath><clipPath id="irn2R"><rect x="709" y="40" width="112" height="148" /></clipPath></defs>
+<g clip-path="url(#irn2L)"><circle cx="709" cy="120" r="53" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2" /><circle cx="709" cy="120" r="39" fill="none" stroke="#0f172a" stroke-opacity="0.28" stroke-width="2" /></g>
+<g clip-path="url(#irn2R)"><circle cx="709" cy="120" r="53" fill="none" stroke="#0f172a" stroke-opacity="0.28" stroke-width="2" /><circle cx="709" cy="120" r="39" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2" /></g>
+<circle cx="709" cy="120" r="46" fill="none" stroke="#ffffff" stroke-width="2" />
+<circle cx="593" cy="56" r="6" fill="#ffffff" stroke="#5b6578" stroke-width="1" />
+<path d="M 603 56 H 627" fill="none" stroke="#cbd5e1" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+<text x="631" y="60" fill="#5b6578" font-size="11">陽光</text>
+<text x="700" y="206" text-anchor="middle" fill="#5b6578" font-size="11">Normal Blend 的 A</text>
+<text x="700" y="221" text-anchor="middle" fill="#5b6578" font-size="11">沒接細波紋</text>
+</svg>

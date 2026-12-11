@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 676 272" width="676" height="272" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  cost: amber / amber-soft
+  f1: blue / blue-soft</desc>
+  <defs><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b25209" /></marker><marker id="ah-line-strong" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#cbd5e1" /></marker></defs>
+  <rect x="1" y="1" width="674" height="270" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+  <path d="M 48 146 H 628" fill="none" stroke="#cbd5e1" stroke-width="2" />
+<text x="628" y="138" text-anchor="end" fill="#5b6578" font-size="11">水面</text>
+<path d="M 48 226 H 628" fill="none" stroke="#cbd5e1" stroke-width="1.4" stroke-dasharray="4 3" />
+<text x="628" y="242" text-anchor="end" fill="#5b6578" font-size="11">湖底</text>
+<path d="M 280 226 C 276 176 282 120 318 116 C 354 120 360 176 356 226 Z" fill="#0f172a" fill-opacity="0.3" stroke="#0f172a" stroke-opacity="0.5" />
+<text x="318" y="218" text-anchor="middle" fill="#5b6578" font-size="11">石頭</text>
+<circle cx="58" cy="56" r="5" fill="#2563eb" stroke="none" />
+<text x="68" y="50" fill="#5b6578" font-size="11">攝影機</text>
+<path d="M 58 56 L 475.9 146" fill="none" stroke="#cbd5e1" stroke-width="1.75" marker-end="url(#ah-line-strong)" />
+<circle cx="475.9" cy="146" r="3.5" fill="#0f172a" stroke="none" />
+<text x="481.9" y="138" fill="#0f172a" font-size="13" font-weight="600">P (水面)</text>
+<path d="M 58 56 L 288 132" fill="none" stroke="#b25209" stroke-width="1.75" marker-end="url(#ah-amber)" stroke-dasharray="4 3" />
+<circle cx="288" cy="132" r="3.5" fill="#b25209" stroke="none" />
+<text x="274" y="160" text-anchor="end" fill="#b25209" font-size="11" font-weight="600">Q (石頭露出水面的部分)</text>
+<text x="48" y="248" fill="#5b6578" font-size="11">實線：P 這個像素的視線，水面的 depth dw　虛線：P 讀取的 u1 那格拍到的 Q，depth d1 &lt; dw</text>
+</svg>

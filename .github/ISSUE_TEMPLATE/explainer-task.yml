@@ -1,0 +1,14 @@
+name: Explainer task
+description: A task for the explainer pages, as a prompt contributors can copy into their agent.
+title: "[Explainer] "
+labels: ["documentation"]
+body:
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Prompt
+      description: Contributors copy this into Claude Code as is. Start with /explainer.
+      placeholder: /explainer Add to the caustics page how the projected texture is derived from the light direction.
+      render: text
+    validations:
+      required: true

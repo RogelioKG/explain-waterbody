@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 262" width="840" height="262" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  cost: amber / amber-soft
+  f4: cyan / cyan-soft</desc>
+  <rect x="1" y="1" width="838" height="260" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1" />
+  <text x="127" y="32" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="600">預期</text>
+<path d="M 32 56 V 166 H 200" fill="none" stroke="#cbd5e1" stroke-width="1.4" />
+<text x="27" y="60" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">1</text>
+<text x="27" y="170" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">0</text>
+<path d="M 36 166 L 38 165.6 L 40 164.8 L 42 163.7 L 44 162.5 L 46 161.1 L 48 159.6 L 50 157.9 L 52 156.2 L 54 155.2 L 56 159.1 L 58 164.7 L 60 160 L 62 150.7 L 64 143.2 L 66 140.7 L 68 138.2 L 70 135.5 L 72 132.8 L 74 130 L 76 127.1 L 78 124.2 L 80 121.1 L 82 118 L 84 122.8 L 86 131.8 L 88 133.5 L 90 119 L 92 101.6 L 94 98.1 L 96 94.6 L 98 91 L 100 87.3 L 102 83.6 L 104 79.8 L 106 76 L 108 72.1 L 110 68.1 L 112 64.1 L 114 60.1 L 116 56 L 118 60.1 L 120 64.1 L 122 68.1 L 124 72.1 L 126 76 L 128 79.8 L 130 83.6 L 132 87.3 L 134 91 L 136 94.6 L 138 98.1 L 140 101.6 L 142 105 L 144 108.4 L 146 111.6 L 148 114.9 L 150 118 L 152 121.1 L 154 124.2 L 156 127.1 L 158 130 L 160 132.8 L 162 135.5 L 164 138.2 L 166 140.7 L 168 143.2 L 170 145.6 L 172 147.9 L 174 150.1 L 176 152.2 L 178 154.3 L 180 156.2 L 182 157.9 L 184 159.6 L 186 161.1 L 188 162.5 L 190 163.7 L 192 164.8 L 194 165.6 L 196 166" fill="none" stroke="#0e7490" stroke-width="2" />
+<text x="36" y="182" fill="#5b6578" font-size="11">岸</text>
+<text x="116" y="182" text-anchor="middle" fill="#5b6578" font-size="11">湖心</text>
+<text x="196" y="182" text-anchor="end" fill="#5b6578" font-size="11">岸</text>
+<text x="58.4" y="70" text-anchor="middle" fill="#5b6578" font-size="11">石頭</text>
+<text x="87.2" y="70" text-anchor="middle" fill="#5b6578" font-size="11">魚</text>
+<text x="116" y="202" text-anchor="middle" fill="#5b6578" font-size="11">岸邊 0 (黑)，湖心 1 (白)</text>
+<text x="116" y="217" text-anchor="middle" fill="#5b6578" font-size="11">石頭與魚的地方往下凹</text>
+<text x="335" y="32" text-anchor="middle" fill="#b25209" font-size="11" font-weight="600">錯誤：整片黑</text>
+<path d="M 240 56 V 166 H 408" fill="none" stroke="#cbd5e1" stroke-width="1.4" />
+<text x="235" y="60" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">1</text>
+<text x="235" y="170" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">0</text>
+<path d="M 244 166 L 246 166 L 248 166 L 250 166 L 252 166 L 254 166 L 256 166 L 258 166 L 260 166 L 262 166 L 264 166 L 266 166 L 268 166 L 270 166 L 272 166 L 274 166 L 276 166 L 278 166 L 280 166 L 282 166 L 284 166 L 286 166 L 288 166 L 290 166 L 292 166 L 294 166 L 296 166 L 298 166 L 300 166 L 302 166 L 304 166 L 306 166 L 308 166 L 310 166 L 312 166 L 314 166 L 316 166 L 318 166 L 320 166 L 322 166 L 324 166 L 326 166 L 328 166 L 330 166 L 332 166 L 334 166 L 336 166 L 338 166 L 340 166 L 342 166 L 344 166 L 346 166 L 348 166 L 350 166 L 352 166 L 354 166 L 356 166 L 358 166 L 360 166 L 362 166 L 364 166 L 366 166 L 368 166 L 370 166 L 372 166 L 374 166 L 376 166 L 378 166 L 380 166 L 382 166 L 384 166 L 386 166 L 388 166 L 390 166 L 392 166 L 394 166 L 396 166 L 398 166 L 400 166 L 402 166 L 404 166" fill="none" stroke="#b25209" stroke-width="2" />
+<text x="244" y="182" fill="#5b6578" font-size="11">岸</text>
+<text x="324" y="182" text-anchor="middle" fill="#5b6578" font-size="11">湖心</text>
+<text x="404" y="182" text-anchor="end" fill="#5b6578" font-size="11">岸</text>
+<text x="324" y="202" text-anchor="middle" fill="#5b6578" font-size="11">Sampling Mode 還是 Linear 01，</text>
+<text x="324" y="217" text-anchor="middle" fill="#5b6578" font-size="11">或 Subtract 的 A、B 接反</text>
+<text x="543" y="32" text-anchor="middle" fill="#b25209" font-size="11" font-weight="600">錯誤：整片白</text>
+<path d="M 448 56 V 166 H 616" fill="none" stroke="#cbd5e1" stroke-width="1.4" />
+<text x="443" y="60" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">1</text>
+<text x="443" y="170" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">0</text>
+<path d="M 452 56 L 454 56 L 456 56 L 458 56 L 460 56 L 462 56 L 464 56 L 466 56 L 468 56 L 470 56 L 472 56 L 474 56 L 476 56 L 478 56 L 480 56 L 482 56 L 484 56 L 486 56 L 488 56 L 490 56 L 492 56 L 494 56 L 496 56 L 498 56 L 500 56 L 502 56 L 504 56 L 506 56 L 508 56 L 510 56 L 512 56 L 514 56 L 516 56 L 518 56 L 520 56 L 522 56 L 524 56 L 526 56 L 528 56 L 530 56 L 532 56 L 534 56 L 536 56 L 538 56 L 540 56 L 542 56 L 544 56 L 546 56 L 548 56 L 550 56 L 552 56 L 554 56 L 556 56 L 558 56 L 560 56 L 562 56 L 564 56 L 566 56 L 568 56 L 570 56 L 572 56 L 574 56 L 576 56 L 578 56 L 580 56 L 582 56 L 584 56 L 586 56 L 588 56 L 590 56 L 592 56 L 594 56 L 596 56 L 598 56 L 600 56 L 602 56 L 604 56 L 606 56 L 608 56 L 610 56 L 612 56" fill="none" stroke="#b25209" stroke-width="2" />
+<text x="452" y="182" fill="#5b6578" font-size="11">岸</text>
+<text x="532" y="182" text-anchor="middle" fill="#5b6578" font-size="11">湖心</text>
+<text x="612" y="182" text-anchor="end" fill="#5b6578" font-size="11">岸</text>
+<text x="532" y="202" text-anchor="middle" fill="#5b6578" font-size="11">Screen Position 的 Mode</text>
+<text x="532" y="217" text-anchor="middle" fill="#5b6578" font-size="11">不是 Raw</text>
+<text x="751" y="32" text-anchor="middle" fill="#b25209" font-size="11" font-weight="600">錯誤：整片同一種灰</text>
+<path d="M 656 56 V 166 H 824" fill="none" stroke="#cbd5e1" stroke-width="1.4" />
+<text x="651" y="60" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">1</text>
+<text x="651" y="170" text-anchor="end" fill="#0f172a" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">0</text>
+<path d="M 660 111 L 662 111 L 664 111 L 666 111 L 668 111 L 670 111 L 672 111 L 674 111 L 676 111 L 678 111 L 680 111 L 682 111 L 684 111 L 686 111 L 688 111 L 690 111 L 692 111 L 694 111 L 696 111 L 698 111 L 700 111 L 702 111 L 704 111 L 706 111 L 708 111 L 710 111 L 712 111 L 714 111 L 716 111 L 718 111 L 720 111 L 722 111 L 724 111 L 726 111 L 728 111 L 730 111 L 732 111 L 734 111 L 736 111 L 738 111 L 740 111 L 742 111 L 744 111 L 746 111 L 748 111 L 750 111 L 752 111 L 754 111 L 756 111 L 758 111 L 760 111 L 762 111 L 764 111 L 766 111 L 768 111 L 770 111 L 772 111 L 774 111 L 776 111 L 778 111 L 780 111 L 782 111 L 784 111 L 786 111 L 788 111 L 790 111 L 792 111 L 794 111 L 796 111 L 798 111 L 800 111 L 802 111 L 804 111 L 806 111 L 808 111 L 810 111 L 812 111 L 814 111 L 816 111 L 818 111 L 820 111" fill="none" stroke="#b25209" stroke-width="2" />
+<text x="660" y="182" fill="#5b6578" font-size="11">岸</text>
+<text x="740" y="182" text-anchor="middle" fill="#5b6578" font-size="11">湖心</text>
+<text x="820" y="182" text-anchor="end" fill="#5b6578" font-size="11">岸</text>
+<text x="740" y="202" text-anchor="middle" fill="#5b6578" font-size="11">Depth Texture 沒開</text>
+</svg>

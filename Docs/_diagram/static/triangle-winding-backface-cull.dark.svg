@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 322" width="840" height="322" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  cost: amber / amber-soft
+  f1: blue / blue-soft
+  f3: pink / pink-soft</desc>
+  <defs><marker id="ah-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#fbbf24" /></marker><marker id="ah-line-strong" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#334155" /></marker></defs>
+  <rect x="1" y="1" width="838" height="320" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1" />
+  <rect x="20" y="166" width="240" height="110" fill="#14233c" stroke="none" />
+  <path d="M 20 166 H 260" fill="none" stroke="#334155" stroke-width="1.4" />
+  <path d="M 100 166 H 160" fill="none" stroke="#60a5fa" stroke-width="2" />
+  <text x="26" y="158" fill="#94a3b8" font-size="11">水面</text>
+  <text x="170" y="158" fill="#94a3b8" font-size="11">同一個三角形</text>
+  <rect x="117" y="66" width="26" height="16" rx="3" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <path d="M 130 82 L 122 92 H 138 Z" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <path d="M 130 100 V 160" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+  <text x="152" y="78" fill="#94a3b8" font-size="11">岸上的攝影機</text>
+  <rect x="117" y="254" width="26" height="16" rx="3" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <path d="M 130 254 L 122 244 H 138 Z" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <path d="M 130 236 V 172" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+  <text x="152" y="266" fill="#cbd5e1" font-size="11">水下的攝影機</text>
+  <rect x="290" y="60" width="260" height="170" rx="6" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <rect x="570" y="60" width="260" height="170" rx="6" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <text x="420" y="50" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">岸上的攝影機看到</text>
+  <text x="700" y="50" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">水下的攝影機看到</text>
+  <path d="M 325 197 L 350 94 L 516 191 Z" fill="#60a5fa" stroke="#60a5fa" fill-opacity=".4" />
+  <path d="M 381 160.667 A 16 16 0 1 1 399 176.667" fill="none" stroke="#020617" stroke-width="2" />
+  <path d="M 390 176.667 L 399 171 L 399 182.333 Z" fill="#020617" />
+  <path d="M 795 197 L 770 94 L 604 191 Z" stroke-dasharray="4 3" fill="none" stroke="#fbbf24" stroke-width="1.4" opacity=".7" />
+  <circle cx="592" cy="82" r="9" fill="none" stroke="#fbbf24" stroke-width="1.75" />
+  <path d="M 587 77 L 597 87 M 597 77 L 587 87" fill="none" stroke="#fbbf24" stroke-width="1.75" />
+  <path d="M 739 160.667 A 16 16 0 1 0 723 176.667" fill="none" stroke="#fbbf24" stroke-width="1.4" marker-end="url(#ah-amber)" />
+  <circle cx="325" cy="197" r="5" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+  <circle cx="350" cy="94" r="5" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+  <circle cx="516" cy="191" r="5" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+  <circle cx="795" cy="197" r="5" fill="#261d34" stroke="#f472b6" stroke-width="1.25" opacity=".6" />
+  <circle cx="770" cy="94" r="5" fill="#261d34" stroke="#f472b6" stroke-width="1.25" opacity=".6" />
+  <circle cx="604" cy="191" r="5" fill="#261d34" stroke="#f472b6" stroke-width="1.25" opacity=".6" />
+  <text x="325" y="219" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">1 4120</text>
+  <text x="350" y="82" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">2 4321</text>
+  <text x="516" y="213" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">3 4121</text>
+  <text x="795" y="219" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">1 4120</text>
+  <text x="770" y="82" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">2 4321</text>
+  <text x="604" y="213" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">3 4121</text>
+  <text x="420" y="258" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="500">順時針：正面，留下</text>
+  <text x="700" y="258" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="600">逆時針：背面，cull</text>
+  <text x="560" y="290" text-anchor="middle" fill="#94a3b8" font-size="11">GPU 看三個 vertex 在畫面上的順序</text>
+</svg>

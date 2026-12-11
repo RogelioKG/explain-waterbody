@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 696 248" width="696" height="248" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  f1: blue / blue-soft
+  f3: pink / pink-soft</desc>
+  <defs><marker id="ah-line-strong" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#334155" /></marker></defs>
+  <rect x="1" y="1" width="694" height="246" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1" />
+  <path d="M 146 73 C 168 73 156 83 178 83" fill="none" stroke="#334155" stroke-width="1.4" />
+<path d="M 146 137 C 168 137 156 99 178 99" fill="none" stroke="#334155" stroke-width="1.4" />
+<path d="M 278 83 C 300 83 300 123 322 123" fill="none" stroke="#334155" stroke-width="1.4" />
+<path d="M 146 213 C 234 213 234 139 322 139" fill="none" stroke="#334155" stroke-width="1.4" />
+<path d="M 522 123 H 618" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+<text x="624" y="127" fill="#e2e8f0" font-size="13" font-weight="600">τ</text>
+<path d="M 522 139 C 546 139 550 179 574 179 H 618" fill="none" stroke="#334155" stroke-width="1.4" marker-end="url(#ah-line-strong)" />
+<text x="624" y="183" fill="#e2e8f0" font-size="13" font-weight="600">1 − τ</text>
+<text x="538" y="115" fill="#94a3b8" font-size="11">接到下圖</text>
+<rect x="26" y="26" width="120" height="56" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="33" y="41" fill="#e2e8f0" font-size="13" font-weight="600">Position</text>
+<text x="33" y="56" fill="#94a3b8" font-size="11">Space：World</text>
+<text x="139" y="77" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="26" y="90" width="120" height="56" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="33" y="105" fill="#e2e8f0" font-size="13" font-weight="600">Camera</text>
+<text x="139" y="141" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Position</text>
+<rect x="26" y="166" width="120" height="56" rx="4" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+<text x="33" y="181" fill="#e2e8f0" font-size="13" font-weight="600">Clarity</text>
+<text x="33" y="196" fill="#cbd5e1" font-size="11">Property：D</text>
+<text x="139" y="217" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="178" y="36" width="100" height="72" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+<text x="185" y="51" fill="#e2e8f0" font-size="13" font-weight="600">Distance</text>
+<text x="185" y="66" fill="#94a3b8" font-size="11">d</text>
+<text x="185" y="87" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">A</text>
+<text x="185" y="103" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">B</text>
+<text x="271" y="87" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+<rect x="322" y="76" width="200" height="76" rx="4" fill="#14233c" stroke="#60a5fa" stroke-width="1.25" />
+<text x="329" y="91" fill="#e2e8f0" font-size="13" font-weight="600">SSG_Absorption</text>
+<text x="329" y="106" fill="#cbd5e1" font-size="11">Sub Graph</text>
+<text x="329" y="127" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Thickness</text>
+<text x="329" y="143" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Clarity</text>
+<text x="515" y="127" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Transmittance</text>
+<text x="515" y="143" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Opacity</text>
+</svg>

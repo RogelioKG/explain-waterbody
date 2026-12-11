@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 226" width="840" height="226" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  f1: blue / blue-soft
+  f3: pink / pink-soft
+  f4: cyan / cyan-soft</desc>
+  <rect x="1" y="1" width="838" height="224" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1" />
+  <text x="138.7" y="32" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">Clarity 5</text>
+<defs><clipPath id="ufc21"><rect x="4" y="42" width="269.3" height="124" rx="6" /></clipPath></defs>
+<g clip-path="url(#ufc21)">
+<rect x="4" y="42" width="269.3" height="53.1" fill="#60a5fa" fill-opacity="0.16" stroke="none" />
+<rect x="4" y="94.1" width="269.3" height="71.9" fill="#e2e8f0" fill-opacity="0.2" stroke="none" />
+<path d="M 4 148 H 273.3" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" />
+<path d="M 4 133.3 H 273.3" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" />
+<path d="M 4 121 H 273.3" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" />
+<path d="M 4 112.1 H 273.3" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" />
+<path d="M 4 104.9 H 273.3" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" />
+<path d="M 4 100.2 H 273.3" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" />
+<ellipse cx="36.3" cy="113" rx="14.4" ry="7.2" fill="#e2e8f0" fill-opacity="0.45" stroke="none" />
+<path d="M 53.2 124.9 C 59.4 116.4 76.3 117.2 80.2 124.9 C 76.3 132.6 59.4 133.4 53.2 124.9 Z M 79.4 124.9 L 86.4 119 L 86.4 130.8 Z" fill="#f472b6" stroke="none" />
+<path d="M 144.9 108.5 C 147.8 104.5 155.7 104.9 157.5 108.5 C 155.7 112.1 147.8 112.4 144.9 108.5 Z M 157.1 108.5 L 160.4 105.7 L 160.4 111.2 Z" fill="#f472b6" stroke="none" />
+<path d="M 215.8 101.3 C 217.3 99.3 221.2 99.5 222.1 101.3 C 221.2 103.1 217.3 103.2 215.8 101.3 Z M 222 101.3 L 223.6 99.9 L 223.6 102.6 Z" fill="#f472b6" stroke="none" />
+<path d="M 97.9 97.7 C 99.1 96 102.4 96.2 103.2 97.7 C 102.4 99.2 99.1 99.3 97.9 97.7 Z M 103 97.7 L 104.4 96.5 L 104.4 98.8 Z" fill="#f472b6" stroke="none" />
+<rect x="4" y="42" width="269.3" height="53.1" fill="#22d3ee" fill-opacity="1.000" stroke="none" />
+<defs><linearGradient id="ufg22" x1="0" y1="0" x2="0" y2="1"><stop offset="0.000" stop-color="#22d3ee" stop-opacity="1.000" /><stop offset="0.025" stop-color="#22d3ee" stop-opacity="1.000" /><stop offset="0.050" stop-color="#22d3ee" stop-opacity="1.000" /><stop offset="0.075" stop-color="#22d3ee" stop-opacity="0.999" /><stop offset="0.100" stop-color="#22d3ee" stop-opacity="0.996" /><stop offset="0.125" stop-color="#22d3ee" stop-opacity="0.988" /><stop offset="0.150" stop-color="#22d3ee" stop-opacity="0.975" /><stop offset="0.175" stop-color="#22d3ee" stop-opacity="0.957" /><stop offset="0.200" stop-color="#22d3ee" stop-opacity="0.937" /><stop offset="0.225" stop-color="#22d3ee" stop-opacity="0.914" /><stop offset="0.250" stop-color="#22d3ee" stop-opacity="0.890" /><stop offset="0.275" stop-color="#22d3ee" stop-opacity="0.866" /><stop offset="0.300" stop-color="#22d3ee" stop-opacity="0.841" /><stop offset="0.325" stop-color="#22d3ee" stop-opacity="0.817" /><stop offset="0.350" stop-color="#22d3ee" stop-opacity="0.794" /><stop offset="0.375" stop-color="#22d3ee" stop-opacity="0.771" /><stop offset="0.400" stop-color="#22d3ee" stop-opacity="0.749" /><stop offset="0.425" stop-color="#22d3ee" stop-opacity="0.728" /><stop offset="0.450" stop-color="#22d3ee" stop-opacity="0.707" /><stop offset="0.475" stop-color="#22d3ee" stop-opacity="0.688" /><stop offset="0.500" stop-color="#22d3ee" stop-opacity="0.669" /><stop offset="0.525" stop-color="#22d3ee" stop-opacity="0.651" /><stop offset="0.550" stop-color="#22d3ee" stop-opacity="0.634" /><stop offset="0.575" stop-color="#22d3ee" stop-opacity="0.618" /><stop offset="0.600" stop-color="#22d3ee" stop-opacity="0.602" /><stop offset="0.625" stop-color="#22d3ee" stop-opacity="0.587" /><stop offset="0.650" stop-color="#22d3ee" stop-opacity="0.573" /><stop offset="0.675" stop-color="#22d3ee" stop-opacity="0.559" /><stop offset="0.700" stop-color="#22d3ee" stop-opacity="0.546" /><stop offset="0.725" stop-color="#22d3ee" stop-opacity="0.533" /><stop offset="0.750" stop-color="#22d3ee" stop-opacity="0.521" /><stop offset="0.775" stop-color="#22d3ee" stop-opacity="0.510" /><stop offset="0.800" stop-color="#22d3ee" stop-opacity="0.499" /><stop offset="0.825" stop-color="#22d3ee" stop-opacity="0.488" /><stop offset="0.850" stop-color="#22d3ee" stop-opacity="0.478" /><stop offset="0.875" stop-color="#22d3ee" stop-opacity="0.468" /><stop offset="0.900" stop-color="#22d3ee" stop-opacity="0.459" /><stop offset="0.925" stop-color="#22d3ee" stop-opacity="0.450" /><stop offset="0.950" stop-color="#22d3ee" stop-opacity="0.441" /><stop offset="0.975" stop-color="#22d3ee" stop-opacity="0.433" /><stop offset="1.000" stop-color="#22d3ee" stop-opacity="0.425" /></linearGradient></defs>
+<rect x="4" y="94.1" width="269.3" height="71.9" fill="url(#ufg22)" stroke="none" />
+<ellipse cx="36.3" cy="113" rx="14.4" ry="7.2" fill="#22d3ee" fill-opacity="0.841" stroke="none" />
+<path d="M 53.2 124.9 C 59.4 116.4 76.3 117.2 80.2 124.9 C 76.3 132.6 59.4 133.4 53.2 124.9 Z M 79.4 124.9 L 86.4 119 L 86.4 130.8 Z" fill="#22d3ee" fill-opacity="0.475" stroke="none" />
+<path d="M 144.9 108.5 C 147.8 104.5 155.7 104.9 157.5 108.5 C 155.7 112.1 147.8 112.4 144.9 108.5 Z M 157.1 108.5 L 160.4 105.7 L 160.4 111.2 Z" fill="#22d3ee" fill-opacity="0.749" stroke="none" />
+<path d="M 215.8 101.3 C 217.3 99.3 221.2 99.5 222.1 101.3 C 221.2 103.1 217.3 103.2 215.8 101.3 Z M 222 101.3 L 223.6 99.9 L 223.6 102.6 Z" fill="#22d3ee" fill-opacity="0.937" stroke="none" />
+<path d="M 97.9 97.7 C 99.1 96 102.4 96.2 103.2 97.7 C 102.4 99.2 99.1 99.3 97.9 97.7 Z M 103 97.7 L 104.4 96.5 L 104.4 98.8 Z" fill="#22d3ee" fill-opacity="0.996" stroke="none" />
+</g>
+<rect x="4" y="42" width="269.3" height="124" rx="6" fill="none" stroke="#334155" stroke-width="1" />
+<text x="138.7" y="183" text-anchor="middle" fill="#94a3b8" font-size="11">1.5 m 起只剩暗影</text>
+<text x="420" y="32" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">Clarity 15</text>
+<defs><clipPath id="ufc23"><rect x="285.3" y="42" width="269.3" height="124" rx="6" /></clipPath></defs>
+<g clip-path="url(#ufc23)">
+<rect x="285.3" y="42" width="269.3" height="53.1" fill="#60a5fa" fill-opacity="0.16" stroke="none" />
+<rect x="285.3" y="94.1" width="269.3" height="71.9" fill="#e2e8f0" fill-opacity="0.2" stroke="none" />
+<path d="M 285.3 148 H 554.6" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" />
+<path d="M 285.3 133.3 H 554.6" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" />
+<path d="M 285.3 121 H 554.6" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" />
+<path d="M 285.3 112.1 H 554.6" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" />
+<path d="M 285.3 104.9 H 554.6" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" />
+<path d="M 285.3 100.2 H 554.6" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" />
+<ellipse cx="317.6" cy="113" rx="14.4" ry="7.2" fill="#e2e8f0" fill-opacity="0.45" stroke="none" />
+<path d="M 334.5 124.9 C 340.7 116.4 357.6 117.2 361.5 124.9 C 357.6 132.6 340.7 133.4 334.5 124.9 Z M 360.7 124.9 L 367.7 119 L 367.7 130.8 Z" fill="#f472b6" stroke="none" />
+<path d="M 426.2 108.5 C 429.1 104.5 437 104.9 438.8 108.5 C 437 112.1 429.1 112.4 426.2 108.5 Z M 438.4 108.5 L 441.7 105.7 L 441.7 111.2 Z" fill="#f472b6" stroke="none" />
+<path d="M 497.1 101.3 C 498.6 99.3 502.5 99.5 503.4 101.3 C 502.5 103.1 498.6 103.2 497.1 101.3 Z M 503.3 101.3 L 504.9 99.9 L 504.9 102.6 Z" fill="#f472b6" stroke="none" />
+<path d="M 379.2 97.7 C 380.4 96 383.7 96.2 384.5 97.7 C 383.7 99.2 380.4 99.3 379.2 97.7 Z M 384.3 97.7 L 385.7 96.5 L 385.7 98.8 Z" fill="#f472b6" stroke="none" />
+<rect x="285.3" y="42" width="269.3" height="53.1" fill="#22d3ee" fill-opacity="1.000" stroke="none" />
+<defs><linearGradient id="ufg24" x1="0" y1="0" x2="0" y2="1"><stop offset="0.000" stop-color="#22d3ee" stop-opacity="1.000" /><stop offset="0.025" stop-color="#22d3ee" stop-opacity="0.999" /><stop offset="0.050" stop-color="#22d3ee" stop-opacity="0.975" /><stop offset="0.075" stop-color="#22d3ee" stop-opacity="0.914" /><stop offset="0.100" stop-color="#22d3ee" stop-opacity="0.841" /><stop offset="0.125" stop-color="#22d3ee" stop-opacity="0.771" /><stop offset="0.150" stop-color="#22d3ee" stop-opacity="0.707" /><stop offset="0.175" stop-color="#22d3ee" stop-opacity="0.651" /><stop offset="0.200" stop-color="#22d3ee" stop-opacity="0.602" /><stop offset="0.225" stop-color="#22d3ee" stop-opacity="0.559" /><stop offset="0.250" stop-color="#22d3ee" stop-opacity="0.521" /><stop offset="0.275" stop-color="#22d3ee" stop-opacity="0.488" /><stop offset="0.300" stop-color="#22d3ee" stop-opacity="0.459" /><stop offset="0.325" stop-color="#22d3ee" stop-opacity="0.433" /><stop offset="0.350" stop-color="#22d3ee" stop-opacity="0.409" /><stop offset="0.375" stop-color="#22d3ee" stop-opacity="0.388" /><stop offset="0.400" stop-color="#22d3ee" stop-opacity="0.369" /><stop offset="0.425" stop-color="#22d3ee" stop-opacity="0.352" /><stop offset="0.450" stop-color="#22d3ee" stop-opacity="0.336" /><stop offset="0.475" stop-color="#22d3ee" stop-opacity="0.321" /><stop offset="0.500" stop-color="#22d3ee" stop-opacity="0.308" /><stop offset="0.525" stop-color="#22d3ee" stop-opacity="0.296" /><stop offset="0.550" stop-color="#22d3ee" stop-opacity="0.285" /><stop offset="0.575" stop-color="#22d3ee" stop-opacity="0.274" /><stop offset="0.600" stop-color="#22d3ee" stop-opacity="0.264" /><stop offset="0.625" stop-color="#22d3ee" stop-opacity="0.255" /><stop offset="0.650" stop-color="#22d3ee" stop-opacity="0.247" /><stop offset="0.675" stop-color="#22d3ee" stop-opacity="0.239" /><stop offset="0.700" stop-color="#22d3ee" stop-opacity="0.231" /><stop offset="0.725" stop-color="#22d3ee" stop-opacity="0.224" /><stop offset="0.750" stop-color="#22d3ee" stop-opacity="0.218" /><stop offset="0.775" stop-color="#22d3ee" stop-opacity="0.212" /><stop offset="0.800" stop-color="#22d3ee" stop-opacity="0.206" /><stop offset="0.825" stop-color="#22d3ee" stop-opacity="0.200" /><stop offset="0.850" stop-color="#22d3ee" stop-opacity="0.195" /><stop offset="0.875" stop-color="#22d3ee" stop-opacity="0.190" /><stop offset="0.900" stop-color="#22d3ee" stop-opacity="0.185" /><stop offset="0.925" stop-color="#22d3ee" stop-opacity="0.181" /><stop offset="0.950" stop-color="#22d3ee" stop-opacity="0.176" /><stop offset="0.975" stop-color="#22d3ee" stop-opacity="0.172" /><stop offset="1.000" stop-color="#22d3ee" stop-opacity="0.168" /></linearGradient></defs>
+<rect x="285.3" y="94.1" width="269.3" height="71.9" fill="url(#ufg24)" stroke="none" />
+<ellipse cx="317.6" cy="113" rx="14.4" ry="7.2" fill="#22d3ee" fill-opacity="0.459" stroke="none" />
+<path d="M 334.5 124.9 C 340.7 116.4 357.6 117.2 361.5 124.9 C 357.6 132.6 340.7 133.4 334.5 124.9 Z M 360.7 124.9 L 367.7 119 L 367.7 130.8 Z" fill="#22d3ee" fill-opacity="0.193" stroke="none" />
+<path d="M 426.2 108.5 C 429.1 104.5 437 104.9 438.8 108.5 C 437 112.1 429.1 112.4 426.2 108.5 Z M 438.4 108.5 L 441.7 105.7 L 441.7 111.2 Z" fill="#22d3ee" fill-opacity="0.369" stroke="none" />
+<path d="M 497.1 101.3 C 498.6 99.3 502.5 99.5 503.4 101.3 C 502.5 103.1 498.6 103.2 497.1 101.3 Z M 503.3 101.3 L 504.9 99.9 L 504.9 102.6 Z" fill="#22d3ee" fill-opacity="0.602" stroke="none" />
+<path d="M 379.2 97.7 C 380.4 96 383.7 96.2 384.5 97.7 C 383.7 99.2 380.4 99.3 379.2 97.7 Z M 384.3 97.7 L 385.7 96.5 L 385.7 98.8 Z" fill="#22d3ee" fill-opacity="0.841" stroke="none" />
+</g>
+<rect x="285.3" y="42" width="269.3" height="124" rx="6" fill="none" stroke="#334155" stroke-width="1" />
+<text x="420" y="183" text-anchor="middle" fill="#94a3b8" font-size="11">3 m 的魚仍看得到</text>
+<text x="701.3" y="32" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">往上看 (預期)</text>
+<defs><clipPath id="ufc25"><rect x="566.7" y="42" width="269.3" height="124" rx="6" /></clipPath></defs>
+<g clip-path="url(#ufc25)">
+<rect x="566.7" y="42" width="269.3" height="124" fill="#22d3ee" stroke="none" />
+<path d="M 707.7 113.9 C 718.1 99.6 746.7 100.9 753.2 113.9 C 746.7 126.9 718.1 128.2 707.7 113.9 Z M 751.9 113.9 L 763.6 104 L 763.6 123.8 Z" fill="#f472b6" fill-opacity="0.229" stroke="none" />
+</g>
+<rect x="566.7" y="42" width="269.3" height="124" rx="6" fill="none" stroke="#334155" stroke-width="1" />
+<text x="701.3" y="183" text-anchor="middle" fill="#94a3b8" font-size="11">看不到水面</text>
+<text x="701.3" y="198" text-anchor="middle" fill="#94a3b8" font-size="11">上方一片深水色</text>
+</svg>

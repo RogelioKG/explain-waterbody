@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 248" width="840" height="248" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  cost: amber / amber-soft
+  f4: cyan / cyan-soft</desc>
+  <rect x="1" y="1" width="838" height="246" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1" />
+  <text x="106.5" y="30" text-anchor="middle" fill="#e2e8f0" font-size="13" font-weight="600">預期</text>
+<rect x="13" y="42" width="187" height="44" fill="#e2e8f0" fill-opacity="0.05" stroke="none" />
+<rect x="13" y="86" width="187" height="106" fill="#22d3ee" fill-opacity="0.35" stroke="none" />
+<path d="M 13 94.5 H 200" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" fill="none" />
+<path d="M 13 107.2 H 200" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" fill="none" />
+<path d="M 13 126.3 H 200" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1.25" fill="none" />
+<path d="M 13 151.7 H 200" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1.4" fill="none" />
+<path d="M 13 181.4 H 200" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1.75" fill="none" />
+<circle cx="106.5" cy="66" r="8" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="106.5" cy="89.2" rx="3" ry="1.2" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="106.5" cy="99.8" rx="6" ry="1.6" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="110.1" cy="142.1" rx="2.7" ry="1.2" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="107" cy="143.3" rx="2.5" ry="1.1" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="106.9" cy="114.4" rx="1.8" ry="0.8" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="70.6" cy="172.7" rx="2.9" ry="1.3" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="123.9" cy="174.1" rx="2.7" ry="1.2" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="154.2" cy="188.5" rx="3.7" ry="1.6" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="81" cy="157.2" rx="2.4" ry="1" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="76.9" cy="149.2" rx="2.4" ry="1" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="87" cy="120.8" rx="1.9" ry="0.8" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="127" cy="140.9" rx="2.4" ry="1" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="106.5" cy="159.4" rx="3" ry="1.3" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="92.9" cy="142.5" rx="2.7" ry="1.2" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="141.8" cy="189.6" rx="3.8" ry="1.7" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="93.4" cy="128.5" rx="2" ry="0.9" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="97.9" cy="170.4" rx="3.4" ry="1.5" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="131.7" cy="135.7" rx="2.5" ry="1.1" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="122.2" cy="117.2" rx="1.8" ry="0.8" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="96" cy="188.4" rx="3" ry="1.3" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="127.5" cy="158.4" rx="2.6" ry="1.1" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="129.8" cy="130.3" rx="2.3" ry="1" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="89.7" cy="121.3" rx="1.7" ry="0.8" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="77.9" cy="173.1" rx="3.2" ry="1.4" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="87.8" cy="141.6" rx="2.5" ry="1.1" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="77.1" cy="159.7" rx="2.8" ry="1.2" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="97.6" cy="117.6" rx="2" ry="0.9" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="89" cy="173.6" rx="3.6" ry="1.6" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="102.4" cy="117.3" rx="1.9" ry="0.9" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="75.9" cy="159.5" rx="3.2" ry="1.4" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="97.1" cy="117.6" rx="1.9" ry="0.8" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="96.4" cy="129.9" rx="1.9" ry="0.8" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="88.1" cy="154.2" rx="2.8" ry="1.2" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="104" cy="134.2" rx="2.5" ry="1.1" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="111.2" cy="145.1" rx="2.7" ry="1.2" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="94.2" cy="114.2" rx="1.9" ry="0.8" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="83.9" cy="174.8" rx="2.9" ry="1.3" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="143.6" cy="168.1" rx="2.7" ry="1.2" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="144.8" cy="185.9" rx="3.6" ry="1.6" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="83.5" cy="139.1" rx="2.1" ry="0.9" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="80" cy="186.9" rx="3.7" ry="1.6" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="120.4" cy="122.4" rx="2" ry="0.9" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="91.4" cy="126.2" rx="2.1" ry="0.9" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="108.9" cy="119.3" rx="2" ry="0.9" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="90.2" cy="157.1" rx="3.1" ry="1.4" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="88.2" cy="116.6" rx="1.7" ry="0.8" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="80" cy="141.4" rx="2.2" ry="1" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="110.4" cy="133.9" rx="2" ry="0.9" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="127.2" cy="133.3" rx="2.5" ry="1.1" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="121.4" cy="160.9" rx="2.9" ry="1.3" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="126.1" cy="182.6" rx="3.9" ry="1.7" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="105.1" cy="159" rx="3" ry="1.3" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="130.9" cy="128.9" rx="1.9" ry="0.8" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="122.8" cy="150.9" rx="2.9" ry="1.3" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="123.6" cy="167.9" rx="3.3" ry="1.4" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="92" cy="183" rx="3.6" ry="1.6" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="142.4" cy="181.8" rx="3.3" ry="1.4" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="138.6" cy="172.5" rx="3.2" ry="1.4" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="97.7" cy="158" rx="2.9" ry="1.3" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="75.5" cy="156.6" rx="2.9" ry="1.3" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<text x="106.5" y="210" text-anchor="middle" fill="#94a3b8" font-size="11">近處細碎的亮點，</text>
+<text x="106.5" y="225" text-anchor="middle" fill="#94a3b8" font-size="11">遠處平滑</text>
+<text x="315.5" y="30" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="600">錯誤：光滑的塑膠</text>
+<rect x="222" y="42" width="187" height="44" fill="#e2e8f0" fill-opacity="0.05" stroke="none" />
+<rect x="222" y="86" width="187" height="106" fill="#22d3ee" fill-opacity="0.35" stroke="none" />
+<path d="M 222 94.5 H 409" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" fill="none" />
+<path d="M 222 107.2 H 409" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" fill="none" />
+<path d="M 222 126.3 H 409" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1.25" fill="none" />
+<path d="M 222 151.7 H 409" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1.4" fill="none" />
+<path d="M 222 181.4 H 409" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1.75" fill="none" />
+<circle cx="315.5" cy="66" r="8" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="315.5" cy="89.2" rx="3" ry="1.2" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="315.5" cy="99.8" rx="6" ry="1.6" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="315.5" cy="117.8" rx="10" ry="2.4" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="315.5" cy="141.1" rx="15" ry="3.4" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="315.5" cy="170.8" rx="21" ry="4.6" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<text x="315.5" y="210" text-anchor="middle" fill="#94a3b8" font-size="11">Normal (Tangent Space)</text>
+<text x="315.5" y="225" text-anchor="middle" fill="#94a3b8" font-size="11">沒接 (第二步)</text>
+<text x="524.5" y="30" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="600">錯誤：遠處仍有波紋</text>
+<rect x="431" y="42" width="187" height="44" fill="#e2e8f0" fill-opacity="0.05" stroke="none" />
+<rect x="431" y="86" width="187" height="106" fill="#22d3ee" fill-opacity="0.35" stroke="none" />
+<path d="M 431 94.5 H 618" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" fill="none" />
+<path d="M 431 107.2 H 618" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" fill="none" />
+<path d="M 431 126.3 H 618" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1.25" fill="none" />
+<path d="M 431 151.7 H 618" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1.4" fill="none" />
+<path d="M 431 181.4 H 618" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1.75" fill="none" />
+<circle cx="524.5" cy="66" r="8" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="528.1" cy="142.1" rx="2.7" ry="1.2" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="525" cy="143.3" rx="2.5" ry="1.1" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="524.9" cy="114.4" rx="1.8" ry="0.8" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="488.6" cy="172.7" rx="2.9" ry="1.3" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="532.4" cy="102.9" rx="1.5" ry="0.7" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="533.8" cy="96.1" rx="1.4" ry="0.6" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="533.5" cy="160.6" rx="2.6" ry="1.1" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="524.9" cy="91.5" rx="1.2" ry="0.5" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="515.1" cy="115" rx="1.6" ry="0.7" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="520.8" cy="143.2" rx="2.7" ry="1.2" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="533.8" cy="148.4" rx="2.6" ry="1.1" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="521.2" cy="161.4" rx="2.7" ry="1.2" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="576" cy="189.8" rx="4" ry="1.7" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="509.4" cy="165.4" rx="2.7" ry="1.2" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="504.7" cy="125.8" rx="2.1" ry="0.9" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="544" cy="137" rx="2.2" ry="1" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="559.5" cy="186.6" rx="2.9" ry="1.3" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="540.2" cy="117.2" rx="1.8" ry="0.8" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="514" cy="188.4" rx="3" ry="1.3" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="545.5" cy="158.4" rx="2.6" ry="1.1" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="520.3" cy="102.5" rx="1.5" ry="0.7" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="491.8" cy="169.7" rx="2.8" ry="1.2" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="512.7" cy="104.3" rx="1.6" ry="0.7" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="526.6" cy="113.6" rx="1.7" ry="0.8" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="532.9" cy="115.1" rx="1.6" ry="0.7" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="495.1" cy="159.7" rx="2.8" ry="1.2" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="515.6" cy="117.6" rx="2" ry="0.9" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="507" cy="173.6" rx="3.6" ry="1.6" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="520.4" cy="117.3" rx="1.9" ry="0.9" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="493.9" cy="159.5" rx="3.2" ry="1.4" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="515.1" cy="117.6" rx="1.9" ry="0.8" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="514.4" cy="129.9" rx="1.9" ry="0.8" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="526.6" cy="102.9" rx="1.4" ry="0.6" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="515.1" cy="155.9" rx="2.7" ry="1.2" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="522.9" cy="186.7" rx="3.6" ry="1.6" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="494.7" cy="179" rx="2.9" ry="1.3" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="555.4" cy="182.5" rx="3.1" ry="1.4" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="533.2" cy="115" rx="1.9" ry="0.8" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="541.2" cy="115.8" rx="1.9" ry="0.8" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="518.7" cy="156.1" rx="2.4" ry="1.1" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="533.2" cy="95.6" rx="1.3" ry="0.6" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="504.7" cy="165.1" rx="3.3" ry="1.4" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="509.5" cy="155.5" rx="2.5" ry="1.1" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="488.8" cy="166.5" rx="2.7" ry="1.2" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="549.1" cy="152.1" rx="2.7" ry="1.2" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="543.4" cy="124.9" rx="1.9" ry="0.8" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="520.9" cy="91.8" rx="1.2" ry="0.5" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="517.5" cy="98.8" rx="1.4" ry="0.6" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="498.4" cy="153.3" rx="2.6" ry="1.1" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="570.6" cy="181" rx="3.5" ry="1.5" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="531.3" cy="163.9" rx="2.6" ry="1.1" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="515.7" cy="95" rx="1.3" ry="0.6" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="562.1" cy="164.8" rx="2.5" ry="1.1" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="523.1" cy="159" rx="3" ry="1.3" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="548.9" cy="128.9" rx="1.9" ry="0.8" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="540.8" cy="150.9" rx="2.9" ry="1.3" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="541.6" cy="167.9" rx="3.3" ry="1.4" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="510" cy="183" rx="3.6" ry="1.6" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="560.4" cy="181.8" rx="3.3" ry="1.4" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="556.6" cy="172.5" rx="3.2" ry="1.4" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="515.7" cy="158" rx="2.9" ry="1.3" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="493.5" cy="156.6" rx="2.9" ry="1.3" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="563.8" cy="189.5" rx="3.8" ry="1.7" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="537.5" cy="135.9" rx="2.3" ry="1" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="544.7" cy="140.9" rx="2.1" ry="0.9" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="484.5" cy="169" rx="3.2" ry="1.4" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="507.4" cy="144.8" rx="2.6" ry="1.1" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="531.9" cy="146.3" rx="2.8" ry="1.2" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="503.5" cy="122.3" rx="1.9" ry="0.8" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="500.9" cy="162.8" rx="2.6" ry="1.1" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<circle cx="553.5" cy="109.1" r="0.9" fill="#272622" stroke="none" />
+<circle cx="595.4" cy="98.3" r="0.9" fill="#272622" stroke="none" />
+<circle cx="554.5" cy="95.6" r="0.9" fill="#272622" stroke="none" />
+<circle cx="512" cy="92.6" r="0.9" fill="#272622" stroke="none" />
+<circle cx="599.5" cy="106.8" r="0.9" fill="#272622" stroke="none" />
+<circle cx="503.6" cy="108.5" r="0.9" fill="#272622" stroke="none" />
+<circle cx="491.3" cy="101.6" r="0.9" fill="#272622" stroke="none" />
+<circle cx="523.9" cy="91.2" r="0.9" fill="#272622" stroke="none" />
+<circle cx="587.6" cy="107.5" r="0.9" fill="#272622" stroke="none" />
+<circle cx="606" cy="104.6" r="0.9" fill="#272622" stroke="none" />
+<circle cx="464.6" cy="94.5" r="0.9" fill="#272622" stroke="none" />
+<circle cx="483.8" cy="98.5" r="0.9" fill="#272622" stroke="none" />
+<circle cx="508.9" cy="93" r="0.9" fill="#272622" stroke="none" />
+<circle cx="523.4" cy="102.6" r="0.9" fill="#272622" stroke="none" />
+<circle cx="585.9" cy="95.4" r="0.9" fill="#272622" stroke="none" />
+<circle cx="515.9" cy="110.9" r="0.9" fill="#272622" stroke="none" />
+<circle cx="439.7" cy="89.7" r="0.9" fill="#272622" stroke="none" />
+<circle cx="441.5" cy="108.4" r="0.9" fill="#272622" stroke="none" />
+<circle cx="537.3" cy="104.5" r="0.9" fill="#272622" stroke="none" />
+<circle cx="577.3" cy="95.2" r="0.9" fill="#272622" stroke="none" />
+<circle cx="458.6" cy="88.4" r="0.9" fill="#272622" stroke="none" />
+<circle cx="438.5" cy="98.6" r="0.9" fill="#272622" stroke="none" />
+<circle cx="477" cy="107.3" r="0.9" fill="#272622" stroke="none" />
+<circle cx="442.5" cy="91.3" r="0.9" fill="#272622" stroke="none" />
+<circle cx="514.8" cy="102.7" r="0.9" fill="#272622" stroke="none" />
+<circle cx="552.6" cy="102.7" r="0.9" fill="#272622" stroke="none" />
+<circle cx="607.5" cy="106.8" r="0.9" fill="#272622" stroke="none" />
+<circle cx="470.1" cy="104" r="0.9" fill="#272622" stroke="none" />
+<circle cx="466.3" cy="99.1" r="0.9" fill="#272622" stroke="none" />
+<circle cx="519.5" cy="88.3" r="0.9" fill="#272622" stroke="none" />
+<circle cx="466.4" cy="104.7" r="0.9" fill="#272622" stroke="none" />
+<circle cx="496.6" cy="94.4" r="0.9" fill="#272622" stroke="none" />
+<circle cx="528.2" cy="104.3" r="0.9" fill="#272622" stroke="none" />
+<circle cx="570.9" cy="102.3" r="0.9" fill="#272622" stroke="none" />
+<circle cx="577.3" cy="97.2" r="0.9" fill="#272622" stroke="none" />
+<circle cx="449.8" cy="109.1" r="0.9" fill="#272622" stroke="none" />
+<circle cx="564.8" cy="109.7" r="0.9" fill="#272622" stroke="none" />
+<circle cx="516.1" cy="91" r="0.9" fill="#272622" stroke="none" />
+<circle cx="598.7" cy="102.6" r="0.9" fill="#272622" stroke="none" />
+<circle cx="537" cy="96.8" r="0.9" fill="#272622" stroke="none" />
+<circle cx="578.2" cy="108.5" r="0.9" fill="#272622" stroke="none" />
+<circle cx="517.9" cy="110" r="0.9" fill="#272622" stroke="none" />
+<circle cx="471.1" cy="103.2" r="0.9" fill="#272622" stroke="none" />
+<circle cx="582.1" cy="104.8" r="0.9" fill="#272622" stroke="none" />
+<circle cx="563.9" cy="103" r="0.9" fill="#272622" stroke="none" />
+<circle cx="596.9" cy="93" r="0.9" fill="#272622" stroke="none" />
+<circle cx="610.9" cy="110.9" r="0.9" fill="#272622" stroke="none" />
+<circle cx="577.1" cy="100.5" r="0.9" fill="#272622" stroke="none" />
+<circle cx="598.7" cy="95.5" r="0.9" fill="#272622" stroke="none" />
+<circle cx="497.1" cy="108" r="0.9" fill="#272622" stroke="none" />
+<circle cx="513.8" cy="89.9" r="0.9" fill="#272622" stroke="none" />
+<circle cx="573.1" cy="100.8" r="0.9" fill="#272622" stroke="none" />
+<circle cx="439.1" cy="99.4" r="0.9" fill="#272622" stroke="none" />
+<circle cx="445.6" cy="106.9" r="0.9" fill="#272622" stroke="none" />
+<circle cx="465.3" cy="106.7" r="0.9" fill="#272622" stroke="none" />
+<text x="524.5" y="210" text-anchor="middle" fill="#94a3b8" font-size="11">沒有隨距離淡掉</text>
+<text x="524.5" y="225" text-anchor="middle" fill="#94a3b8" font-size="11">(第五步)</text>
+<text x="733.5" y="30" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="600">錯誤：一大片模糊的亮</text>
+<rect x="640" y="42" width="187" height="44" fill="#e2e8f0" fill-opacity="0.05" stroke="none" />
+<rect x="640" y="86" width="187" height="106" fill="#22d3ee" fill-opacity="0.35" stroke="none" />
+<path d="M 640 94.5 H 827" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" fill="none" />
+<path d="M 640 107.2 H 827" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1" fill="none" />
+<path d="M 640 126.3 H 827" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1.25" fill="none" />
+<path d="M 640 151.7 H 827" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1.4" fill="none" />
+<path d="M 640 181.4 H 827" stroke="#e2e8f0" stroke-opacity="0.12" stroke-width="1.75" fill="none" />
+<circle cx="733.5" cy="66" r="8" fill="#020617" stroke="#94a3b8" stroke-width="1" />
+<ellipse cx="733.5" cy="136" rx="70" ry="44" fill="#020617" fill-opacity="0.55" stroke="none" />
+<text x="733.5" y="210" text-anchor="middle" fill="#94a3b8" font-size="11">Smoothness 沒接</text>
+<text x="733.5" y="225" text-anchor="middle" fill="#94a3b8" font-size="11">(第一步)</text>
+</svg>

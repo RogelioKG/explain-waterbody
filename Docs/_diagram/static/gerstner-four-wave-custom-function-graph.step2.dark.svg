@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 452" width="840" height="452" font-family="'Public Sans', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif">
+  <desc>palette (色彩登記，主題：urp-water)
+  f2: violet / violet-soft
+  f3: pink / pink-soft
+  f4: cyan / cyan-soft
+  這一步新增: emerald 外圈 (外加在原本的框外)</desc>
+  <rect x="1" y="1" width="838" height="450" rx="12" fill="#0a1122" stroke="#1e293b" stroke-width="1" />
+  <path d="M 138 67 C 176.7 67 185.3 169 224 169" fill="none" stroke="#334155" stroke-width="1.4" />
+  <g>
+    <path d="M 138 127 C 176.7 127 185.3 185 224 185" fill="none" stroke="#334155" stroke-width="1.4" />
+  </g>
+  <path d="M 138 187 C 176.7 187 185.3 201 224 201" fill="none" stroke="#334155" stroke-width="1.4" />
+  <path d="M 138 247 C 176.7 247 185.3 217 224 217" fill="none" stroke="#334155" stroke-width="1.4" />
+  <path d="M 138 307 C 176.7 307 185.3 233 224 233" fill="none" stroke="#334155" stroke-width="1.4" />
+  <path d="M 138 367 C 176.7 367 185.3 249 224 249" fill="none" stroke="#334155" stroke-width="1.4" />
+  <path d="M 424 169 C 457.3 169 464.7 119 498 119" fill="none" stroke="#334155" stroke-width="1.4" />
+  <path d="M 424 185 C 457.3 185 464.7 207 498 207" fill="none" stroke="#334155" stroke-width="1.4" />
+  <path d="M 424 201 C 457.3 201 464.7 295 498 295" fill="none" stroke="#334155" stroke-width="1.4" />
+  <path d="M 618 119 C 654.9 119 663.1 199 700 199" fill="none" stroke="#334155" stroke-width="1.4" />
+  <path d="M 618 207 C 654.9 207 663.1 215 700 215" fill="none" stroke="#334155" stroke-width="1.4" />
+  <path d="M 618 295 C 654.9 295 663.1 231 700 231" fill="none" stroke="#334155" stroke-width="1.4" />
+  <rect x="18" y="24" width="120" height="56" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <text x="25" y="39" fill="#e2e8f0" font-size="13" font-weight="600">Position</text>
+  <text x="25" y="54" fill="#94a3b8" font-size="11">Space: World</text>
+  <text x="131" y="71" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <g>
+    <rect x="18" y="84" width="120" height="56" rx="4" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+    <rect x="15" y="81" width="126" height="62" rx="8" fill="none" stroke="#34d399" stroke-width="1.75" />
+    <text x="25" y="99" fill="#e2e8f0" font-size="13" font-weight="600">WaterTime</text>
+    <text x="25" y="114" fill="#cbd5e1" font-size="11">Property (Global)</text>
+    <text x="131" y="131" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  </g>
+  <rect x="18" y="144" width="120" height="56" rx="4" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+  <text x="25" y="159" fill="#e2e8f0" font-size="13" font-weight="600">Wave0</text>
+  <text x="25" y="174" fill="#cbd5e1" font-size="11">Property (Vector 4)</text>
+  <text x="131" y="191" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="18" y="204" width="120" height="56" rx="4" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+  <text x="25" y="219" fill="#e2e8f0" font-size="13" font-weight="600">Wave1</text>
+  <text x="25" y="234" fill="#cbd5e1" font-size="11">Property (Vector 4)</text>
+  <text x="131" y="251" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="18" y="264" width="120" height="56" rx="4" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+  <text x="25" y="279" fill="#e2e8f0" font-size="13" font-weight="600">Wave2</text>
+  <text x="25" y="294" fill="#cbd5e1" font-size="11">Property (Vector 4)</text>
+  <text x="131" y="311" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="18" y="324" width="120" height="56" rx="4" fill="#261d34" stroke="#f472b6" stroke-width="1.25" />
+  <text x="25" y="339" fill="#e2e8f0" font-size="13" font-weight="600">Wave3</text>
+  <text x="25" y="354" fill="#cbd5e1" font-size="11">Property (Vector 4)</text>
+  <text x="131" y="371" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="224" y="126" width="200" height="152" rx="4" fill="#0d283a" stroke="#22d3ee" stroke-width="1.25" />
+  <text x="231" y="141" fill="#e2e8f0" font-size="13" font-weight="600">GerstnerWaves</text>
+  <text x="231" y="156" fill="#cbd5e1" font-size="11">Custom Function</text>
+  <text x="231" y="173" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">PositionWS</text>
+  <text x="231" y="189" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">WaveTime</text>
+  <text x="231" y="205" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Wave0</text>
+  <text x="231" y="221" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Wave1</text>
+  <text x="231" y="237" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Wave2</text>
+  <text x="231" y="253" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Wave3</text>
+  <text x="417" y="173" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">PositionOut</text>
+  <text x="417" y="189" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">NormalOut</text>
+  <text x="417" y="205" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">TangentOut</text>
+  <rect x="498" y="76" width="120" height="56" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <text x="505" y="91" fill="#e2e8f0" font-size="13" font-weight="600">Transform</text>
+  <text x="505" y="106" fill="#94a3b8" font-size="11">World → Object</text>
+  <text x="505" y="123" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">In</text>
+  <text x="611" y="123" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="498" y="164" width="120" height="56" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <text x="505" y="179" fill="#e2e8f0" font-size="13" font-weight="600">Transform</text>
+  <text x="505" y="194" fill="#94a3b8" font-size="11">World → Object</text>
+  <text x="505" y="211" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">In</text>
+  <text x="611" y="211" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="498" y="252" width="120" height="56" rx="4" fill="#020617" stroke="#334155" stroke-width="1.25" />
+  <text x="505" y="267" fill="#e2e8f0" font-size="13" font-weight="600">Transform</text>
+  <text x="505" y="282" fill="#94a3b8" font-size="11">World → Object</text>
+  <text x="505" y="299" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">In</text>
+  <text x="611" y="299" text-anchor="end" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Out</text>
+  <rect x="700" y="156" width="110" height="88" rx="4" fill="#1d203c" stroke="#a78bfa" stroke-width="1.25" />
+  <text x="707" y="171" fill="#e2e8f0" font-size="13" font-weight="600">Vertex</text>
+  <text x="707" y="186" fill="#cbd5e1" font-size="11">Master Stack</text>
+  <text x="707" y="203" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Position</text>
+  <text x="707" y="219" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Normal</text>
+  <text x="707" y="235" fill="#e2e8f0" font-family="'JetBrains Mono', 'Noto Sans TC', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">Tangent</text>
+  <text x="504" y="152" fill="#94a3b8" font-size="11">Type: Position</text>
+  <text x="504" y="240" fill="#94a3b8" font-size="11">Type: Normal</text>
+  <text x="504" y="328" fill="#94a3b8" font-size="11">Type: Direction</text>
+</svg>
