@@ -259,7 +259,7 @@ function run(cfg) {
     let d = tree[curIdx].d;
     crumbs.unshift(tree[curIdx]);
     for (let i = curIdx - 1; i >= 0 && d > 0; i--) if (tree[i].d < d) { crumbs.unshift(tree[i]); d = tree[i].d; }
-    if (indexHref) crumbs.unshift({ t: 'All Topics', href: indexHref });
+    if (indexHref) crumbs.unshift({ t: 'Explain Waterbody', href: indexHref });
   }
   /* status: 'draft' | 'wip' | 'stale', or { kind, note } */
   const st = typeof cfg.status === 'string' ? { kind: cfg.status } : cfg.status || {};
@@ -544,7 +544,7 @@ function run(cfg) {
     setup() { return { treeNodes, indexHref, hasTree: !!(window.EX_TREE && window.EX_TREE.length && tree.length > 1) }; },
     template: `
 <div @click="$event.target.closest('a') && $emit('pick')">
-  <template v-if="indexHref"><a class="ex-nav-index" :href="indexHref"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>All Topics</a><div class="ex-nav-sep" aria-hidden="true"></div></template>
+  <template v-if="indexHref"><a class="ex-nav-index" :href="indexHref"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>Explain Waterbody</a><div class="ex-nav-sep" aria-hidden="true"></div></template>
   <template v-if="hasTree">
     <p class="ex-nav-h"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h4M3 12h4M3 19h4M10 5h11M14 12h7M14 19h7M7 5v14"/></svg>主題樹</p>
     <ex-tree-list :nodes="treeNodes"></ex-tree-list>
