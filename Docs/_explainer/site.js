@@ -1,1 +1,1 @@
-window.EX_SITE = {};
+window.EX_SITE = {"title": "Explain Waterbody"};
