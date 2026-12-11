@@ -12,7 +12,7 @@
 
 ### 淺水的湖底一片平板
 
-做完 [Reflection](reflection.html)，從岸邊往下看，淺水清澈見底，越深越暗，水下跟著波紋晃，遠處像鏡子。但看得到的湖底是一片均勻的沙色，像室內打光，看不出頭上有太陽。晴天的淺水裡，湖底會有一張亮線織成的網，一直在晃動、變形，水越淺越清楚。
+做完 [Planar Reflection](planar-reflection.html)，從岸邊往下看，淺水清澈見底，越深越暗，水下跟著波紋晃，遠處像鏡子，映著湖岸與石頭。但看得到的湖底是一片均勻的沙色，像室內打光，看不出頭上有太陽。晴天的淺水裡，湖底會有一張亮線織成的網，一直在晃動、變形，水越淺越清楚。
 
 這張網叫[[焦散]] (caustics)：水面的細波紋像一片片歪斜的小透鏡，把穿過水面的陽光聚到某些線上，線上變亮，線和線之間變暗。
 
@@ -109,7 +109,7 @@ $$\mathbf{p}_{\text{bed}} = (0,\ 2,\ 0) + 1.5\,(0,\ -2,\ 2.67) = (0,\ -1,\ 4)$$
    | --- | --- | --- |
    | Swizzle「暫時」 | Mask：**xz** | In ← Add |
    | Fraction「暫時」 | | In ← Swizzle |
-   | Fragment 的 Emission | | ← Fraction (暫時取代 Multiply「Emission × (1 − F_r)」的線) |
+   | Fragment 的 Emission | | ← Fraction (暫時取代 Keyword「PlanarReflection」的線) |
 
    **Fraction** (Math > Range > Fraction) 只留小數部分：$x = 3.7$ 時是 0.7。所以 $x_{\text{bed}}$ 每走 1 公尺，紅色從 0 爬到 1 再跳回 0；$z_{\text{bed}}$ 同樣管綠色。Vector 2 接到 Vector 3 的 Emission 時，Shader Graph 補 0 當藍色。
 
@@ -137,7 +137,7 @@ emission = float3(frac(bedWS.xz), 0);   // 暫時
 | 格子被拉成一條條平行的線 | Swizzle 的 Mask 是 xy | 改成 xz |
 | 攝影機貼近水面看魚，魚的輪廓旁邊的格子斷開、錯位 | Divide 的 A 接成 Scene Depth「$d_s$」(沒有 offset 的深度) | A ← `SSG_RefractionSelect` 的 FinalDepth |
 
-看完刪掉兩個「暫時」的 node，Emission 接回 Multiply「Emission × (1 − F_r)」，按 Save Asset。水面回到原本的樣子。
+看完刪掉兩個「暫時」的 node，Emission 接回 Keyword「PlanarReflection」，按 Save Asset。水面回到原本的樣子。
 
 湖底每一點的 world position 有了，而且攝影機怎麼動都不變，正好拿來當 Voronoi 花紋的座標。下一步就用它的 $x$、$z$ 做出 Voronoi 亮紋。
 
@@ -235,9 +235,9 @@ $\eta$ 就是 Voronoi 亮紋，也是湖底多亮的比例：網眼中間接近 
 
 $C_{\text{scene}}$ 原本接著 Emission 那一串 Multiply，現在接 Emission 的是
 
-$$E = (1 - F_{\text{r}})\,\tau\,(1 - f)\,C_{\text{tint}}\,C_{\text{scene}}$$
+$$E = (1 - F_{\text{r}})\,\tau\,(1 - f)\,C_{\text{tint}}\,C_{\text{scene}} + F_{\text{r}}\,C_{\text{planar}}$$
 
-$\tau$ 是透光率，$f$ 是泡沫，$C_{\text{tint}}$ 是穿過水的染色，$1 - F_{\text{r}}$ 是從水裡出來的光隨角度讓位的比例。$C_{\text{caus}}$ 插在 $C_{\text{scene}}$ 的位置，這幾個乘數原封不動：深處的 Voronoi 亮紋被 $\tau$ 擋掉，泡沫底下沒有 Voronoi 亮紋，低角度看遠處時它跟著湖底一起讓位給倒影，都不必另外做。
+$\tau$ 是透光率，$f$ 是泡沫，$C_{\text{tint}}$ 是穿過水的染色，$1 - F_{\text{r}}$ 是從水裡出來的光隨角度讓位的比例，$F_{\text{r}}\,C_{\text{planar}}$ 是 [Planar Reflection](planar-reflection.html) 加上的倒影。$C_{\text{caus}}$ 插在 $C_{\text{scene}}$ 的位置，這幾個乘數原封不動，倒影那一項也不變：深處的 Voronoi 亮紋被 $\tau$ 擋掉，泡沫底下沒有 Voronoi 亮紋，低角度看遠處時它跟著湖底一起讓位給倒影，都不必另外做。
 
 新的 Property `CausticStrength` 就是 $I$，`CausticPower` 就是 $n$。
 
@@ -644,7 +644,7 @@ public struct CausticLayer
     public float angleOffset;   // Voronoi 的 AngleOffset：格子裡的點怎麼分布
 }
 …
-public float fresnelPower = 4f;         // 越小，越靠近腳邊就開始像鏡子；4 和 URP Lit 的反射一致
+public float planarEdgeFade = 0.05f;    // 畫面邊緣多寬 (畫面的比例) 之內，倒影的偏移逐漸減到 0
 public CausticLayer[] causticLayers =
 {
     new CausticLayer { velocity = new Vector2(0.3f, 0.1f), density = 0.7f, angleOffset = 2f },
@@ -686,7 +686,8 @@ static readonly int[] CausticIds =
 void WriteMaterial()
 {
     …
-    material.SetFloat(FresnelPowerId, settings.FresnelPower);
+    material.SetFloat(PlanarEdgeFadeId, settings.PlanarEdgeFade);
+    …   // 倒影的 keyword
     for (int i = 0; i < WaterSettings.CausticLayerCount; i++)
     {
         material.SetVector(CausticIds[i], settings.GetPackedCaustic(i));
@@ -701,7 +702,7 @@ ID 的名字就是這一章建立的 Property 的 Reference。兩層和細波紋
 
 ### 現在應該看到
 
-- `WaterSettings_Lake` 的 Inspector 在 Fresnel Power 下面多了 Caustic Layers (兩個 Element)、Caustic Power、Caustic Strength 和 Caustic Distortion，值是預設值。
+- `WaterSettings_Lake` 的 Inspector 在 Planar Edge Fade 下面多了 Caustic Layers (兩個 Element)、Caustic Power、Caustic Strength 和 Caustic Distortion，值是預設值。
 - `M_LakeWater` Material 上的 Caustic0、Caustic1、CausticPower、CausticStrength、CausticDistortion 和設定資產一致；直接改 Material，馬上被蓋回。
 - 在設定資產把 Caustic Strength 改成 0：Voronoi 亮紋消失，湖底回到[第一步](#第一步：找出湖底那一點在世界的哪裡)之前的樣子。看完改回 3。
 
@@ -763,9 +764,9 @@ ID 的名字就是這一章建立的 Property 的 Reference。兩層和細波紋
 
 合起來，接 Emission 的值變成
 
-$$E = (1 - F_{\text{r}})\,\tau\,(1 - f)\,C_{\text{tint}}\,(1 + \eta)\,C_{\text{scene}}, \qquad \eta = I\,\min(\delta_0,\ \delta_1)^{n}\,\tau_{\text{sun}}\,\chi$$
+$$E = (1 - F_{\text{r}})\,\tau\,(1 - f)\,C_{\text{tint}}\,(1 + \eta)\,C_{\text{scene}} + F_{\text{r}}\,C_{\text{planar}}, \qquad \eta = I\,\min(\delta_0,\ \delta_1)^{n}\,\tau_{\text{sun}}\,\chi$$
 
-只多了 $1 + \eta$ 一個乘數；透光率、泡沫、Fresnel 都照舊作用在 Voronoi 亮紋上。
+只多了 $1 + \eta$ 一個乘數；透光率、泡沫、Fresnel 都照舊作用在 Voronoi 亮紋上，倒影那一項不變。
 
 ### 檢查點：淺水的湖底有晃動的 Voronoi 亮紋，越深越淡
 
@@ -804,8 +805,8 @@ $$E = (1 - F_{\text{r}})\,\tau\,(1 - f)\,C_{\text{tint}}\,(1 + \eta)\,C_{\text{s
 
 ### 下一步
 
-- 第 11 章 [Official Water Sample](official-sample.html)，拿這幾章做的東西對照 Unity 官方的 Shader Graph 水體 (選讀)。
-- 第 12 章 [Wave Height Query](wave-height-query.html) 讓 C# 問出任一點的水面高度。
+- 第 12 章 [Official Water Sample](official-sample.html)，拿這幾章做的東西對照 Unity 官方的 Shader Graph 水體 (選讀)。
+- 第 13 章 [Wave Height Query](wave-height-query.html) 讓 C# 問出任一點的水面高度。
 
 ### 請回報
 
@@ -866,7 +867,7 @@ $$E = (1 - F_{\text{r}})\,\tau\,(1 - f)\,C_{\text{tint}}\,(1 + \eta)\,C_{\text{s
 <script>
 explainer({
   title: 'Caustics',
-  assumes: ['Unity 編輯器的基本操作 (看完 Unity Learn 的 Basic 與 Creative Core)', { t: 'Vector Math (eye depth)', href: 'vector-math.html' }, { t: 'Depth Coloring (厚度、Beer-Lambert)', href: 'depth-coloring.html' }, { t: 'Flow Normals (隨時間漂移的 UV)', href: 'flow-normals.html' }, { t: 'Refraction (水下畫面、FinalDepth)', href: 'refraction.html' }, { t: 'Reflection (做完的湖)', href: 'reflection.html' }, { t: 'URP Waterbody (總覽)', href: 'urp-water.html' }],
+  assumes: ['Unity 編輯器的基本操作 (看完 Unity Learn 的 Basic 與 Creative Core)', { t: 'Vector Math (eye depth)', href: 'vector-math.html' }, { t: 'Depth Coloring (厚度、Beer-Lambert)', href: 'depth-coloring.html' }, { t: 'Flow Normals (隨時間漂移的 UV)', href: 'flow-normals.html' }, { t: 'Refraction (水下畫面、FinalDepth)', href: 'refraction.html' }, { t: 'Reflection', href: 'reflection.html' }, { t: 'Planar Reflection (做完的湖)', href: 'planar-reflection.html' }, { t: 'URP Waterbody (總覽)', href: 'urp-water.html' }],
   approach: '重新發明：從「淺水的湖底一片平板，看不出底下有陽光」開始，先把 Voronoi 花紋釘在湖底，再一步步讓它像陽光',
   env: 'Windows 11、Unity 6000.3.20f1 (英文介面)、URP 17.3、Shader Graph 17.3',
   terms: {

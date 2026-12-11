@@ -26,7 +26,7 @@
 
 <ex-fig of="impact-ring-anatomy-top-view" at="1" caption="示意：入水 1 秒後從上方看一圈環。右邊放大中線附近的一段" />
 
-環經過的地方，太陽的反光、天空的倒影和水下的東西都跟著彎一下。方塊落水的環，沿著中線還有一圈邊緣銳利的白色環帶；角色的環只有起伏，涉水時每走一段就多一圈，在身後連成一串。從水面上方落進水裡的那一下，還會噴出一小撮白色的水花。
+環經過的地方，太陽的反光、倒影和水下的東西都跟著彎一下。方塊落水的環，沿著中線還有一圈邊緣銳利的白色環帶；角色的環只有起伏，涉水時每走一段就多一圈，在身後連成一串。從水面上方落進水裡的那一下，還會噴出一小撮白色的水花。
 
 做法分成兩半：C# 在東西穿過水面時記下一筆[[入水事件]] (哪裡、什麼時候、多強)，傳給水面 shader；shader 對每個像素算出每一筆事件的環現在擴散到哪裡，改這個像素的 normal 和泡沫遮罩。這些寫成兩個新的 C# 檔 (`WaterImpacts`、`WaterSplash`) 和一個 HLSL 檔 `ImpactRipples.hlsl`；`Buoyancy` 一行都不改。
 
@@ -395,7 +395,7 @@ void ImpactRipples_float(float3 PositionWS, float WaterTime, float4 Shape, float
 
 ### 白色環帶像畫上去的
 
-到這裡，落水處有一圈往外長大、慢慢變細的白色環帶，位置與時機都對了。但它像用筆畫在水面上的一條線：環經過的地方，太陽的反光、天空的倒影、水下的湖底都紋風不動，水面本身沒有起伏。真的漣漪看得見，是因為水面被推起一道隆起，隆起兩側斜的水面把光往別的方向反射、折射。所以下一步讓這一圈有起伏。
+到這裡，落水處有一圈往外長大、慢慢變細的白色環帶，位置與時機都對了。但它像用筆畫在水面上的一條線：環經過的地方，太陽的反光、倒影、水下的湖底都紋風不動，水面本身沒有起伏。真的漣漪看得見，是因為水面被推起一道隆起，隆起兩側斜的水面把光往別的方向反射、折射。所以下一步讓這一圈有起伏。
 
 ## 第三步：讓環成為水面的起伏
 
@@ -514,8 +514,8 @@ $$\mathbf{n}_{\text{out}} = \operatorname{normalize}\big(n_x + n_{\text{imp},x},
 
 細波紋的 normal 現在接到兩個地方 ([Reflection「收成 SSG_Fresnel」](reflection.html#收成-SSG_Fresnel))，兩處都改接 $\mathbf{n}_{\text{out}}$：
 
-1. Normal block：Lit 打光與反射用它，太陽的亮點和天空的倒影才會跟著環彎。
-2. Transform 的 In ([Refraction 第六步](refraction.html#第六步：讓大浪也偏折)放在主 graph 的那個)：它的輸出 $\mathbf{n}_{\text{ws}}$ 接 `SSG_RefractionUV`、`SSG_Fresnel`、`SSG_SunPath` 的 NormalWS，所以水下的湖底跟著環扭曲，反射比例也用 Lit 算反射的同一個 normal ([Reflection「normal 用含細波紋的那一個」](reflection.html#normal-用含細波紋的那一個))，湖底的 Voronoi 亮紋也跟著環晃動 ([Caustics 第六步](caustics.html#第六步：讓-Voronoi-亮紋跟著細波紋與大浪晃動))。
+1. Normal block：Lit 打光用它，太陽的亮點才會跟著環彎；[Planar Reflection](planar-reflection.html) 關掉時，Lit 從 probe 取的倒影也用它。
+2. Transform 的 In ([Refraction 第六步](refraction.html#第六步：讓大浪也偏折)放在主 graph 的那個)：它的輸出 $\mathbf{n}_{\text{ws}}$ 接 `SSG_RefractionUV`、`SSG_Fresnel`、`SSG_PlanarReflectionUV`、`SSG_SunPath` 的 NormalWS，所以水下的湖底跟著環扭曲，倒影跟著環晃 ([Planar Reflection 第六步](planar-reflection.html#第六步：讓倒影跟著波紋晃))，反射比例也用 Lit 算反射的同一個 normal ([Reflection「normal 用含細波紋的那一個」](reflection.html#normal-用含細波紋的那一個))，湖底的 Voronoi 亮紋也跟著環晃動 ([Caustics 第六步](caustics.html#第六步：讓-Voronoi-亮紋跟著細波紋與大浪晃動))。
 
 ### 改 graph
 
@@ -531,7 +531,7 @@ $$\mathbf{n}_{\text{out}} = \operatorname{normalize}\big(n_x + n_{\text{imp},x},
    | --- | --- | --- |
    | Normal Blend | Mode：**Default** | A ← Normal Strength (細波紋，接 Normal block 的那個)；B ← Custom Function 的 NormalTS |
    | Fragment 的 Normal (Tangent Space) | | ← Normal Blend (取代原本的線) |
-   | Transform (接 `SSG_RefractionUV`、`SSG_Fresnel`、`SSG_SunPath` 的 NormalWS 的那個) | | In ← Normal Blend (取代原本的線) |
+   | Transform (接 `SSG_RefractionUV`、`SSG_Fresnel`、`SSG_PlanarReflectionUV`、`SSG_SunPath` 的 NormalWS 的那個) | | In ← Normal Blend (取代原本的線) |
 
 3. 按 Save Asset
 
@@ -540,7 +540,7 @@ $$\mathbf{n}_{\text{out}} = \operatorname{normalize}\big(n_x + n_{\text{imp},x},
 照 [Flow Normals「先把太陽轉到低角度」](flow-normals.html#先把太陽轉到低角度)把 Directional Light 轉到 (20, 90, 0)、站在湖的 $+x$ 側面向 $-x$ 看，比較容易看清楚；看完改回原本的值。
 
 - 方塊落水：落水處的環有了起伏，面向太陽的那一側亮、背向的一側暗，亮暗兩道跟著環往外擴散；白色環帶在兩道之間。
-- 環經過的地方，天空的倒影與太陽的碎亮點被推開、彎成弧；俯視時，環底下的湖底跟著晃一下。
+- 環經過的地方，倒影與太陽的碎亮點被推開、彎成弧；俯視時，環底下的湖底跟著晃一下。
 - 環越往外越淡，消失前已經看不太出起伏。
 - 沒有環的地方，和上一步完全一樣。
 
@@ -1025,7 +1025,7 @@ public class WaterSplash : MonoBehaviour
 做對時你會看到：
 
 - 按 Play：方塊落水的瞬間噴起一撮白色小方片；落水處冒出一圈有起伏的環，沿著中線是白色環帶，2.5 秒內擴散到約 2 公尺、越來越淡後消失。把方塊的 Position Y 改回放手時的高度，可以再看一次。
-- 環經過的地方，太陽的反光與天空的倒影被推開、彎成弧，水下的湖底跟著晃。
+- 環經過的地方，太陽的反光與倒影被推開、彎成弧，水下的湖底跟著晃。
 - 角色走進湖裡：腳碰到水時噴一小撮水花、冒一圈；涉水時身後連成一串環，站著不動就停；走到頭沒入水面時一圈，之後不再冒；往回走、頭露出水面時再一圈。角色的環都只有起伏，沒有白色環帶。
 - 第二次按 Play，水面上不會出現上一次 Play 留下的環。
 - 調效果用 Scene 視窗；最後用角色的攝影機在 Game 視窗確認一次。
@@ -1133,7 +1133,7 @@ public class WaterSplash : MonoBehaviour
 <script>
 explainer({
   title: 'Interactive Ripples',
-  assumes: ['Unity 編輯器的基本操作 (看完 Unity Learn 的 Basic 與 Creative Core)', 'C# 基礎', { t: 'Shader Graph (Custom Function)', href: 'shader-graph.html' }, { t: 'Flow Normals (細波紋的 normal、Normal Blend)', href: 'flow-normals.html' }, { t: 'Reflection (泡沫遮罩 f、SSG_RefractionUV 與 SSG_Fresnel 的接法)', href: 'reflection.html' }, { t: 'Wave Height Query (WaterBody.TryFind、GetSurfaceHeight)', href: 'wave-height-query.html' }, { t: 'Buoyancy (湖上的方塊、Rigidbody)', href: 'buoyancy.html' }, { t: 'URP Waterbody (總覽)', href: 'urp-water.html' }],
+  assumes: ['Unity 編輯器的基本操作 (看完 Unity Learn 的 Basic 與 Creative Core)', 'C# 基礎', { t: 'Shader Graph (Custom Function)', href: 'shader-graph.html' }, { t: 'Flow Normals (細波紋的 normal、Normal Blend)', href: 'flow-normals.html' }, { t: 'Reflection (泡沫遮罩 f、SSG_RefractionUV 與 SSG_Fresnel 的接法)', href: 'reflection.html' }, { t: 'Planar Reflection (SSG_PlanarReflectionUV)', href: 'planar-reflection.html' }, { t: 'Wave Height Query (WaterBody.TryFind、GetSurfaceHeight)', href: 'wave-height-query.html' }, { t: 'Buoyancy (湖上的方塊、Rigidbody)', href: 'buoyancy.html' }, { t: 'URP Waterbody (總覽)', href: 'urp-water.html' }],
   approach: '重新發明：從「方塊掉進水裡，水面卻沒反應」出發，先在 C# 記下入水事件交給 shader，再依序畫出擴散的白色環帶、讓環改 normal 成為起伏、讓更多種穿過水面的方式記事件，最後加上水花',
   env: 'Windows 11、Unity 6000.3.20f1 (英文介面)、URP 17.3',
   terms: {

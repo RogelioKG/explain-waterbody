@@ -1,5 +1,5 @@
 explainer.fig('impact-ripples-graph', /* html */ `
-<svg viewBox="0 0 840 460" aria-label="入水漣漪的 graph：Position (World)、WaterTime、ImpactRipple、ImpactFoamWidth 接進 Custom Function ImpactRipples；它的 Foam 和 SSG_Foam 的 Foam 取 Maximum，接到泡沫色 Lerp 的 T 與 One Minus；第三步再把它的 NormalTS 和細波紋的 Normal Strength 用 Normal Blend 疊起來，接到 Normal block 與 Transform (它的輸出接 SSG_RefractionUV 與 SSG_Fresnel)">
+<svg viewBox="0 0 840 460" aria-label="入水漣漪的 graph：Position (World)、WaterTime、ImpactRipple、ImpactFoamWidth 接進 Custom Function ImpactRipples；它的 Foam 和 SSG_Foam 的 Foam 取 Maximum，接到泡沫色 Lerp 的 T 與 One Minus；第三步再把它的 NormalTS 和細波紋的 Normal Strength 用 Normal Blend 疊起來，接到 Normal block 與 Transform (它的輸出接 SSG_RefractionUV、SSG_Fresnel、SSG_PlanarReflectionUV、SSG_SunPath)">
   <path class="ln" d="M148,63 C171.4,63 176.6,103 200,103" />
   <path class="ln" d="M148,133 C171.4,133 176.6,119 200,119" />
   <path class="ln" :class="{ 'is-new': fresh(1) }" d="M148,203 C171.4,203 176.6,135 200,135" />
@@ -86,6 +86,6 @@ explainer.fig('impact-ripples-graph', /* html */ `
   <text class="t-b" x="647" y="368">Transform</text>
   <text class="t-s" x="647" y="385">Refraction 的 (已有)</text>
   <text class="t-m" x="647" y="402">In</text>
-  <text class="t-s" x="647" y="430">Out → 兩個 NormalWS</text>
+  <text class="t-s" x="647" y="430">Out → 四個 NormalWS</text>
   </g>
 </svg>`)
